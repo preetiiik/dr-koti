@@ -1,6 +1,6 @@
 import { useLanguage } from "../i18n/LanguageContext";
 import Reveal from "./Reveal";
-import { PhoneIcon, PinIcon, Icon } from "./Icons";
+import { PhoneIcon, PinIcon, WhatsAppIcon, Icon } from "./Icons";
 import { CallLink, MapsLink, WhatsAppLink } from "./ContactLinks";
 import { CLINIC, mapsEmbed } from "../config/clinic";
 
@@ -34,8 +34,8 @@ export default function Visit() {
               <div><h3>{t("Clinic hours")}</h3><p>{t(CLINIC.hours)}</p></div>
             </div>
             <div className="visit__actions">
-              <MapsLink className="btn btn--primary"><span>{t("Get Directions")}</span></MapsLink>
-              <WhatsAppLink className="btn btn--ghost"><span>{t("WhatsApp Us")}</span></WhatsAppLink>
+              <MapsLink className="btn btn--primary"><PinIcon /><span>{t("Get Directions")}</span></MapsLink>
+              <WhatsAppLink className="btn btn--ghost"><WhatsAppIcon /><span>{t("WhatsApp Us")}</span></WhatsAppLink>
             </div>
           </Reveal>
           <Reveal variant="right" className="map" id="mapBox">

@@ -75,11 +75,14 @@ export default function Header() {
   const cls = "header" + (scrolled ? " is-scrolled" : "");
 
   return (
-    <header className={cls} id="top">
+    <header className={cls}>
       <div className="container header__row">
         <a href="#top" className="brand" aria-label={t("Koti Ayurvedalaya, home")}>
           <img src={logo} alt={t("Koti Ayurvedalaya")} width="2172" height="724" />
         </a>
+        <span className="nav__portrait header__mobile-portrait">
+          <img src={portraitLogo} alt={t("Portrait with a golden halo")} width="1280" height="1280" />
+        </span>
         <nav className={"nav" + (menuOpen ? " is-open" : "")} id="nav" aria-label={t("Main")} ref={navRef}>
           {LINKS.map(([id, label]) => (
             <a key={id} href={"#" + id} className={current === id ? "is-current" : ""} onClick={() => setMenuOpen(false)}>
@@ -99,6 +102,7 @@ export default function Header() {
             </button>
           </div>
         </nav>
+        <div className="header__controls">
         <LanguageSwitcher />
         <button
           type="button"
@@ -112,6 +116,7 @@ export default function Header() {
         >
           <span /><span /><span />
         </button>
+        </div>
       </div>
     </header>
   );

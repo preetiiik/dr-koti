@@ -24,7 +24,7 @@
   --cream: #FFF3E6;
   --sand: #F7EBDD;
   --ink: #354238;
-  --muted: #5D6257;
+  --muted: #485246;
   --line: #DCD3C3;
   --white: #FFFAF4;
   --font-head: "Fraunces", Georgia, serif;
@@ -614,6 +614,14 @@ svg {
   object-fit: cover;
   transform: scale(2.6);
   transform-origin: 49% 49%;
+}
+
+.header__mobile-portrait {
+  display: none;
+}
+
+.header__controls {
+  display: contents;
 }
 
 .menu-toggle {
@@ -1779,6 +1787,23 @@ details[open] summary::after {
   margin-bottom: 18px;
 }
 
+.footer .footer__contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer__contact > svg {
+  width: 20px;
+  height: 20px;
+  margin-top: 3px;
+  color: var(--accent);
+}
+
+.footer__contact > span {
+  min-width: 0;
+}
+
 .footer h3 {
   color: var(--leaf-light);
   font-size: .78rem;
@@ -1814,6 +1839,7 @@ details[open] summary::after {
 .footer__legal p {
   margin-bottom: 6px;
 }
+
 
 .footer__legal {
   text-align: center;
@@ -2674,7 +2700,8 @@ details[open] summary::after {
 }
 
 .cta--herbal {
-  background: var(--cta-background) center / cover no-repeat;
+  background: linear-gradient(90deg, #FFF3E6FA 0%, #FFF3E6EB 48%, #FFF3E633 100%),
+    var(--cta-background) center / cover no-repeat;
   text-align: left;
   border-color: var(--line);
   padding-block: clamp(80px, 9vw, 130px);
@@ -2698,7 +2725,7 @@ details[open] summary::after {
 }
 
 .cta--herbal p {
-  color: #465844;
+  color: var(--ink);
 }
 
 .cta--herbal .btn--light {
@@ -2712,6 +2739,7 @@ details[open] summary::after {
 
 @media (max-width: 640px) {
   .cta--herbal {
+    background-image: linear-gradient(#FFF3E6EB, #FFF3E6EB), var(--cta-background);
     background-position: 70% center;
   }
   .cta__copy {
@@ -3269,9 +3297,9 @@ details[open] summary::after {
     gap: 12px;
   }
   .hero--heritage .hero__vishnu-bg {
-    left: 73%;
+    left: 50%;
     width: 70%;
-    opacity: .16;
+    opacity: .24;
   }
   .hero--heritage .hero-art--c {
     top: 2px;
@@ -3280,10 +3308,8 @@ details[open] summary::after {
   }
   .hero--heritage .hero__visual {
     width: min(100%, 380px);
-  }
-  .hero--heritage .hero__visual {
     grid-row: 1;
-    margin-top: 0;
+    margin-top: clamp(96px, 28vw, 144px);
     margin-bottom: 32px;
   }
   .hero--heritage .hero__copy {
@@ -3409,6 +3435,34 @@ html:lang(kn) .section h2, html:lang(hi) .section h2 {
   .header .container {
     width: calc(100% - 40px);
   }
+  .header__row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 12px;
+  }
+  .header .brand {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+  }
+  .header__controls {
+    display: flex;
+    align-items: center;
+    justify-self: end;
+    grid-column: 3;
+    grid-row: 1;
+    gap: 6px;
+  }
+  .header__mobile-portrait {
+    display: block;
+    width: 44px;
+    height: 44px;
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .header .nav__portrait-frame {
+    display: none;
+  }
   .header .language-switcher {
     margin-left: auto;
   }
@@ -3477,25 +3531,93 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
 }
 
 @media (max-width: 640px) {
+  .section {
+    padding-block: 40px;
+  }
+  .section__head {
+    margin-bottom: 32px;
+  }
+  .hero--heritage {
+    padding-bottom: 24px;
+  }
+  .stats {
+    padding: 16px 0 24px;
+  }
+  .about__grid, .approach__grid, .learn__grid, .faq__grid {
+    gap: 32px;
+  }
+  .services {
+    padding-block: 56px;
+  }
+  .services .wave {
+    height: 32px;
+  }
+  .service__art--mortar {
+    display: none;
+  }
+  .cta--herbal {
+    padding-block: 40px;
+  }
+  .footer {
+    padding-top: 40px;
+    text-align: center;
+  }
+  .footer__logo {
+    margin-inline: auto;
+  }
+  .footer .footer__contact {
+    justify-content: center;
+  }
+  .footer__grid {
+    gap: 28px;
+    padding-bottom: 28px;
+  }
   .header__row {
-    gap: 10px;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 8px;
+    min-height: 80px;
+    padding-block: 12px;
+  }
+  .header .container {
+    width: calc(100% - 24px);
   }
   .header .brand img {
-    width: clamp(110px, 32vw, 150px);
+    width: clamp(90px, 28vw, 150px);
   }
   .language-switcher {
-    padding-inline: 7px;
+    padding-inline: 8px;
     gap: 3px;
   }
   .language-switcher select {
-    width: 69px;
+    width: 78px;
+    min-width: 78px;
+    padding-inline: 0;
     font-size: .8rem;
   }
   .language-switcher svg {
     width: 16px;
     height: 16px;
   }
+  .header .language-switcher svg {
+    display: none;
+  }
+  .header .menu-toggle {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    padding: 10px 9px;
+  }
   html:lang(kn) .hero--heritage .hero__title, html:lang(hi) .hero--heritage .hero__title {
     font-size: clamp(2rem, 8.5vw, 3rem);
+  }
+}
+
+@media (max-width: 380px) {
+  .header__row {
+    gap: 6px;
+  }
+  .header__mobile-portrait {
+    width: 40px;
+    height: 40px;
   }
 }
