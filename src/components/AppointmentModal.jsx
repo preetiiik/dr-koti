@@ -5,7 +5,6 @@ import logoLight from "../assets/koti-ayurvedalaya-logo.png";
 import { Icon } from "./Icons";
 import { CONCERNS } from "../data/services";
 import { digits, hasWhatsApp, waUrl } from "../config/clinic";
-import { reduceMotion } from "../hooks/useMedia";
 
 const EMPTY = { name: "", phone: "", age: "Child", date: "", concern: "", message: "" };
 

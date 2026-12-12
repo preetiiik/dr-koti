@@ -11,12 +11,12 @@ export default function CTA() {
     <section className="cta cta--herbal" style={{ "--cta-background": `url("${herbalBackground}")` }}>
       <Reveal variant="zoom" className="container cta__inner">
         <div className="cta__copy">
-        <h2>{t("Take the first step towards ")}<em>{t("better health")}</em></h2>
-        <p>{t("Book a consultation with Dr Manjunath Koti today.")}</p>
-        <button type="button" className="btn btn--light btn--lg" onClick={() => open()}>
-          <span>{t("Book an Appointment")}</span>
-          <ArrowRight />
-        </button>
+          <h2>{t("Take the first step towards ")}<em>{t("better health")}</em></h2>
+          <p>{t("Book a consultation with Dr Manjunath Koti today.")}</p>
+          <button type="button" className="btn btn--light btn--lg" onClick={() => open()}>
+            <span>{t("Book an Appointment")}</span>
+            <ArrowRight />
+          </button>
         </div>
       </Reveal>
     </section>

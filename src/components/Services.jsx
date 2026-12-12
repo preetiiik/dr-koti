@@ -8,7 +8,7 @@ import { ArrowRight } from "./Icons";
 import { useAppointment } from "./AppointmentContext";
 import { SERVICES, TABS } from "../data/services";
 
-function ServiceCard({ s, shown, entering, order }) {
+function ServiceCard({ s, entering, order }) {
   const { t } = useLanguage();
   const { open } = useAppointment();
   const [revealRef, revealed] = useReveal();
@@ -21,7 +21,6 @@ function ServiceCard({ s, shown, entering, order }) {
     s.featured && "service--featured",
     (revealed || entering) && "is-visible",
     entering && "is-entering",
-    !shown && "is-hidden",
   ].filter(Boolean).join(" ");
 
   return (
@@ -117,13 +116,12 @@ export default function Services() {
 
         <div className="service-grid" id="serviceGrid" role="tabpanel">
           {visibleServices.map((s, order) => (
-              <ServiceCard
-                key={s.id + ":" + (touched ? filter : "init")}
-                s={s}
-                shown
-                entering={touched}
-                order={order}
-              />
+            <ServiceCard
+              key={s.id + ":" + (touched ? filter : "init")}
+              s={s}
+              entering={touched}
+              order={order}
+            />
           ))}
         </div>
         {isMobile && !expanded && filteredServices.length > 3 && (

@@ -1,8 +1,8 @@
 import { useEffect } from "react";
 import { finePointer, reduceMotion } from "./useMedia";
 
-/** 3D tilt on hover for fine pointers. `deps` re-binds when the element changes. */
-export default function useTilt(ref, deps = []) {
+/** 3D tilt on hover for fine pointers. */
+export default function useTilt(ref) {
   useEffect(() => {
     const card = ref.current;
     if (!card || !finePointer || reduceMotion) return;
@@ -21,6 +21,5 @@ export default function useTilt(ref, deps = []) {
       card.removeEventListener("mousemove", move);
       card.removeEventListener("mouseleave", leave);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, deps);
+  }, [ref]);
 }

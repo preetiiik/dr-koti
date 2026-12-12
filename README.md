@@ -1,54 +1,43 @@
-# Koti Ayurvedalaya – React website
+# Koti Ayurvedalaya
 
-React 18 + Vite version of the Koti Ayurvedalaya site (same design, animations and content as the original HTML build).
+React 18 and Vite website for Koti Ayurvedalaya.
 
-## Run
+## Development
 
-```bash
+```sh
 npm install
-npm run dev       # http://localhost:5173
-npm run build     # production build in dist/
-npm run preview   # serve the production build
+npm run dev
+npm run build
+npm run preview
 ```
 
-## Before going live – clinic details
+The production build is written to `dist/`.
 
-Open `src/config/clinic.js` and fill in:
+## Clinic details
 
-| Key | Example |
-| --- | --- |
-| `phone` | `"+91 98765 43210"` |
-| `whatsapp` | `"919876543210"` (country code + number, digits only). Appointment requests are sent here |
-| `address` | full clinic address near Google Road |
-| `hours` | `"Mon–Sat: 9:30 AM – 7:00 PM"` |
-| `mapsQuery` | address or clinic name for the map and "Get Directions" |
-| `instagram` / `facebook` | page links |
-| `splashMs`, `popupDelayMs` | splash duration and appointment pop-up delay (ms) |
+Edit `src/config/clinic.js` to update the address, primary and secondary phone numbers, clinic hours, map query, WhatsApp number, and social links. Contact details update across the website automatically.
 
-Phone, address, hours, map, call and WhatsApp buttons update everywhere automatically.
+The WhatsApp setting requires the country code and number, using digits only. Set it before accepting appointment requests through WhatsApp.
 
-## Photos / video
+`popupDelayMs` controls the automatic appointment popup delay from each page load. `splashMs` controls the opening splash duration. Both values are in milliseconds.
 
-- Doctor photo: in `src/components/About.jsx`, replace the `photo-slot` div with an `<img>` (put the file in `src/assets/` and import it).
-- Video: in `src/components/Learn.jsx`, replace the `video__slot` contents with a YouTube/Instagram embed.
+## Content and images
 
-## Logo and colours
+- Service cards, age-group filters, and booking concerns: `src/data/services.js`.
+- Service images and hero artwork: `public/images/`.
+- Main logo and favicon: `src/assets/koti-ayurvedalaya-logo.png`.
+- Navbar portrait: `src/assets/nav-portrait-logo.png`.
+- Section backgrounds: `src/assets/`.
+- Doctor video placeholder: `src/components/Learn.jsx`.
 
-- `src/assets/logo.png`, `src/assets/logo-light.png`, `public/favicon.png`: replace using the same names.
-- Colour variables are at the top of `src/index.css`.
+The mobile services list initially shows three cards and reveals the rest through View more.
 
-## Structure
+## Languages and styles
 
-```
-src/
-  App.jsx                 splash, modal state, parallax
-  config/clinic.js        clinic settings
-  data/services.js        services, tabs, concerns
-  hooks/                  useReveal, useTilt, useMedia
-  components/             one file per section + AppointmentModal, Header, Footer...
-  index.css               original stylesheet
-```
+English is the default. Kannada and Hindi translations are in `src/i18n/translations.json`. The language selector remembers the visitor's choice.
 
-## Hosting
+Theme colours, responsive layouts, spacing, and animations are in `src/index.css`.
 
-Run `npm run build` and upload the `dist/` folder to Netlify, Vercel, GitHub Pages, Hostinger, etc.
+## Deployment
+
+Run `npm run build` and deploy the contents of `dist/` to your static hosting provider.

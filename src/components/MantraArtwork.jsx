@@ -35,7 +35,7 @@ export default function MantraArtwork() {
             </g>
           ))}
         </svg>
-        <img className="mantra-art__foreground" src={`${import.meta.env.BASE_URL}images/guru-mantra-foreground.png`} alt="" width="1024" height="1024" fetchPriority="high" decoding="async" />
+        <img className="mantra-art__foreground" src={`${import.meta.env.BASE_URL}images/guru-mantra-foreground.png`} alt="" width="1024" height="1024" fetchpriority="high" decoding="async" />
       </div>
     </div>
   );

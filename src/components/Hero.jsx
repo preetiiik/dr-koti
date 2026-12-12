@@ -5,8 +5,8 @@ import { ArrowRight, PhoneIcon } from "./Icons";
 import { useAppointment } from "./AppointmentContext";
 import { CallLink } from "./ContactLinks";
 
-const W = ({ d, children, accent }) => (
-  <span className={"hero-word" + (accent ? " hero__accent" : "")} style={{ "--d": d }}>{children}</span>
+const W = ({ d, children }) => (
+  <span className="hero-word" style={{ "--d": d }}>{children}</span>
 );
 
 export default function Hero() {
