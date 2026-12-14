@@ -65,6 +65,12 @@ export default function Services() {
     return () => media.removeEventListener("change", update);
   }, []);
 
+  useEffect(() => {
+    const selectFromHero = (event) => { setFilter(event.detail); setTouched(true); setExpanded(false); };
+    window.addEventListener("hero-services", selectFromHero);
+    return () => window.removeEventListener("hero-services", selectFromHero);
+  }, []);
+
   const moveSlider = () => {
     const tab = tabRefs.current[filter];
     const slider = sliderRef.current;

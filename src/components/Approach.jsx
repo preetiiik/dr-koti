@@ -8,7 +8,7 @@ import { useAppointment } from "./AppointmentContext";
 const STEPS = [
   ["01", "Consultation", "Dr Koti listens to your concerns and reviews your health history."],
   ["02", "Assessment", "Lab tests are suggested where needed, through our associated laboratory."],
-  ["03", "Your personal plan", "Medicines prepared in our clinic, plus diet and lifestyle advice."],
+  ["03", "Your personal plan", "Personalised medicine preparation, plus diet and lifestyle advice."],
   ["04", "Ongoing support", "Follow-up visits and physiotherapy exercises where suitable."],
 ];
 
@@ -25,6 +25,12 @@ export default function Approach() {
     const update = () => {
       const vh = window.innerHeight;
       const r = timeline.current.getBoundingClientRect();
+      const lastDot = stepRefs.current[stepRefs.current.length - 1]?.querySelector(".tstep__dot");
+      if (lastDot) {
+        const line = fill.current.parentElement;
+        const dotCenter = lastDot.getBoundingClientRect().top + lastDot.offsetHeight / 2;
+        line.style.height = Math.max(0, dotCenter - line.getBoundingClientRect().top) + "px";
+      }
       const p = Math.min(1, Math.max(0, (vh * 0.6 - r.top) / r.height));
       fill.current.style.transform = "scaleY(" + p + ")";
       const next = stepRefs.current.map((el) => el.getBoundingClientRect().top + 40 < vh * 0.65);
@@ -49,8 +55,8 @@ export default function Approach() {
       <div className="container approach__grid">
         <div className="approach__intro">
           <Reveal as="p" className="eyebrow eyebrow--light">{t("Our Approach")}</Reveal>
-          <Reveal as="h2" delay=".05s">{t("Prepared with care, ")}<em>{t("in our own clinic")}</em></Reveal>
-          <Reveal as="p" delay=".1s">{t("Our Ayurvedic medicines are prepared in-house, so we know exactly how each one is made. This hands-on approach helps Dr Koti plan care that suits you.")}</Reveal>
+          <Reveal as="h2" delay=".05s">{t("Prepared with care, ")}<em>{t("personalised for you")}</em></Reveal>
+          <Reveal as="p" delay=".1s">{t("Our Ayurvedic medicines are personally prepared for each patient. This hands-on approach helps Dr Koti plan care that suits you.")}</Reveal>
           <Reveal as="button" type="button" className="btn btn--lime btn--lg" delay=".15s" onClick={() => open()}>
             <span>{t("Book a Consultation")}</span>
             <ArrowRight />

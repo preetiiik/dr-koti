@@ -7,8 +7,8 @@ import LanguageSwitcher from "./LanguageSwitcher";
 import { useAppointment } from "./AppointmentContext";
 
 const LINKS = [
-  ["about", "About"],
   ["services", "Services"],
+  ["about", "About"],
   ["approach", "Our Approach"],
   ["faq", "FAQ"],
   ["visit", "Visit Us"],

@@ -7,7 +7,7 @@ import bambooBackground from "../assets/bamboo-spa-background.png";
 
 const ITEMS = [
   ["Do I need an appointment?", "We recommend booking ahead so the doctor can give you enough time. Please also call us before visiting, as we have recently moved to a new clinic."],
-  ["Where are your medicines made?", "Our Ayurvedic medicines are prepared in-house by the clinic."],
+  ["How are your medicines prepared?", "Our Ayurvedic medicines are personally prepared to suit each patient's needs."],
   ["Do you treat children?", "Yes. We see children for concerns such as recurrent respiratory infections, low birth weight, developmental delays and memory or learning concerns."],
   ["Which languages does the doctor speak?", "Consultations are available in Kannada, Hindi and English."],
   ["Can I continue my current medicines?", "Please bring a list of all medicines you take and any recent reports. The doctor will review them with you. Do not stop any prescribed medicine without speaking to your doctor."],

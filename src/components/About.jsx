@@ -39,8 +39,8 @@ export default function About() {
         <div className="about__copy">
           <Reveal as="p" className="eyebrow">{t("Meet the Doctor")}</Reveal>
           <Reveal as="h2" delay=".05s">{t("Dr Manjunath Koti")}</Reveal>
-          <Reveal as="p" className="lead" delay=".1s">{t("For 23 years, Dr Koti has guided patients through Ayurvedic care that is personal, patient and rooted in tradition.")}</Reveal>
-          <Reveal as="p" delay=".15s">{t("Every consultation begins with listening. The doctor looks at your history, lifestyle and concerns before suggesting a plan, which can include medicines prepared in our own clinic, diet and lifestyle advice, and physiotherapy exercises where suitable.")}</Reveal>
+          <Reveal as="p" className="lead" delay=".1s">{t("For 23 years, Dr Koti has guided patients through personalised Ayurvedic care, combining years of experience with traditional Ayurvedic wisdom.")}</Reveal>
+          <Reveal as="p" delay=".15s">{t("Every consultation begins with understanding the patient's medical history, lifestyle and health concerns. Dr Koti personally prepares medicines using carefully selected raw materials, following classical Ayurvedic texts and customising ingredient proportions to each patient's needs. His approach also includes dietary advice, lifestyle guidance and physiotherapy exercises where suitable.")}</Reveal>
           <div className="features">
             {FEATURES.map((f) => (
               <Reveal key={f.title} className="feature" delay={f.delay}>

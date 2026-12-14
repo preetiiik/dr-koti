@@ -20,16 +20,21 @@ import Footer from "./components/Footer";
 import Floating from "./components/Floating";
 import AppointmentModal from "./components/AppointmentModal";
 
+const APPOINTMENT_SESSION_KEY = "koti_appointment_seen";
+
 export default function App() {
   const [splashHidden, setSplashHidden] = useState(false);
   const [splashGone, setSplashGone] = useState(false);
   const [modal, setModal] = useState({ open: false, closing: false, concern: "" });
   const popupTimer = useRef(null);
+  const appointmentSeen = useRef(false);
   const lastFocus = useRef(null);
 
   /* ---------- Appointment modal ---------- */
   const open = useCallback((concern) => {
     clearTimeout(popupTimer.current);
+    appointmentSeen.current = true;
+    try { sessionStorage.setItem(APPOINTMENT_SESSION_KEY, "1"); } catch { /* Storage may be unavailable. */ }
     setModal((m) => {
       if (m.open) return { ...m, concern: concern || m.concern };
       lastFocus.current = document.activeElement;
@@ -54,10 +59,21 @@ export default function App() {
     document.body.classList.toggle("modal-open", modal.open || modal.closing);
   }, [modal.open, modal.closing]);
 
-  /* Start a fresh popup countdown on every page load, including refreshes. */
+  /* Show the automatic popup at most once per browsing session. */
   useEffect(() => {
-    popupTimer.current = setTimeout(() => open(), CLINIC.popupDelayMs);
-    return () => clearTimeout(popupTimer.current);
+    try { appointmentSeen.current = sessionStorage.getItem(APPOINTMENT_SESSION_KEY) === "1"; } catch { /* Use the in-memory guard. */ }
+    const schedulePopup = () => {
+      if (appointmentSeen.current) return;
+      popupTimer.current = setTimeout(() => {
+        if (!appointmentSeen.current) open();
+      }, CLINIC.popupDelayMs);
+    };
+    if (document.readyState === "complete") schedulePopup();
+    else window.addEventListener("load", schedulePopup, { once: true });
+    return () => {
+      window.removeEventListener("load", schedulePopup);
+      clearTimeout(popupTimer.current);
+    };
   }, [open]);
 
   /* ---------- Splash screen ---------- */
@@ -118,11 +134,11 @@ export default function App() {
       <Notice />
       <Header />
       <main>
-        <Hero />
+        <Hero ready={splashGone} />
         <Stats ready={splashGone} />
-        <About />
-        <Doshas />
         <Services />
+        <Doshas />
+        <About />
         <Approach />
         <Learn />
         <FAQ />

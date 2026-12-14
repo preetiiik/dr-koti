@@ -5,14 +5,15 @@ export const CLINIC = {
   phone: "+91 6366651951",
   secondaryPhone: "+91 6366651303",
   whatsapp: "",    // e.g. "919876543210"     (country code + number, digits only)
-  address: "Ganesh Colony, Hubballi, 4th Cross Road, Adarsh Nagar, Hubli-580024, Karnataka",
+  address: "TF-33, Pride Icon, Gokul Rd, Chaitanya Nagar, Rajendra Nagar, Hubballi, Karnataka 580030",
   hours: "11 AM–4 PM, 5 PM–8 PM",
   mapsQuery: "",   // what to search on Google Maps, usually the address or "Koti Ayurvedalaya, City"
+  mapsPlaceUrl: "https://www.google.com/maps/place/Koti+Ayurvedalaya/@15.3498351,75.1131316,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb8d7521dfd83d5:0xace87f6ac04e2bc1!8m2!3d15.3498351!4d75.1131316!16s%2Fg%2F11p7hbr725?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
   instagram: "",   // full Instagram profile link
   facebook: "",    // full Facebook page link
 
-  splashMs: 2400,     // how long the splash screen stays (milliseconds)
-  popupDelayMs: 15000, // delay from page opening to the automatic appointment popup
+  splashMs: 5000,     // how long the splash screen stays (milliseconds)
+  popupDelayMs: 60000, // delay after page load before the automatic appointment popup
 };
 
 export const digits = (s) => (s || "").replace(/\D/g, "");
@@ -32,9 +33,9 @@ export const waUrl = (text) =>
   "https://wa.me/" + waNumber + (text ? "?text=" + encodeURIComponent(text) : "");
 
 export const mapsQuery = CLINIC.mapsQuery || CLINIC.address;
-export const mapsHref = mapsQuery
+export const mapsHref = CLINIC.mapsPlaceUrl || (mapsQuery
   ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(mapsQuery)
-  : null;
+  : null);
 export const mapsEmbed = mapsQuery
   ? "https://www.google.com/maps?q=" + encodeURIComponent(mapsQuery) + "&output=embed"
   : null;

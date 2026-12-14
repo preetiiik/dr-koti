@@ -44,7 +44,7 @@ export default function Stats({ ready = true }) {
         <Stat end={23} label={t("Years of legacy")} delay="0s" ready={ready} />
         <Stat end={11} plus label={t("Areas of care")} delay=".1s" ready={ready} />
         <Stat end={3} label={t("Languages spoken")} delay=".2s" ready={ready} />
-        <Stat word={t("In-house")} label={t("Medicine preparation")} delay=".3s" ready={ready} />
+        <Stat word={t("Personalised")} label={t("Medicine preparation")} delay=".3s" ready={ready} />
       </div>
     </section>
   );

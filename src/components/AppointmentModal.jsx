@@ -28,7 +28,7 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
     setSent(false);
     setErrors({ name: false, phone: false });
     setErrorText("");
-    setValues((v) => ({ ...v, concern: concern || v.concern }));
+    setValues((v) => ({ ...v, concern: concern || v.concern, age: concern === "Knee and joint pain" ? "Middle age - 41 to 60 yrs." : concern === "Recurrent respiratory infections (child)" ? "Child" : v.age }));
     const t = setTimeout(() => nameRef.current && nameRef.current.focus({ preventScroll: true }), 80);
     return () => clearTimeout(t);
   }, [isOpen, concern]);
@@ -92,7 +92,7 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
           <p>{t("Share your details and our team will contact you to confirm a time with Dr Manjunath Koti.")}</p>
           <ul className="ticks">
             <li>{t("23 years of Ayurvedic care")}</li>
-            <li>{t("Medicines prepared in-house")}</li>
+            <li>{t("Personalised medicine preparation")}</li>
             <li>{t("Kannada · Hindi · English")}</li>
           </ul>
           <AyurvedaArtwork kind="oil" className="modal__art" />

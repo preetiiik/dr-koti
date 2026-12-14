@@ -9,7 +9,7 @@ export const SERVICES = [{
   imageAlt: "A person holding a painful knee",
   title: "Knee & Joint Pain",
   concern: "Knee and joint pain",
-  text: "Our main area of focus for adults aged about 35 to 75. Ayurvedic treatment with medicines prepared in our clinic, together with physiotherapy guidance and suggested exercises to support comfortable, everyday movement."
+  text: "Our main area of focus for adults aged about 35 to 75. Ayurvedic treatment with personalised medicine preparation, together with physiotherapy guidance and suggested exercises to support comfortable, everyday movement."
 }, {
   id: "resp",
   group: "children",
@@ -42,11 +42,11 @@ export const SERVICES = [{
   group: "children",
   tag: "Children",
   image: "k-swarnabindu.png",
-  imageAlt: "A golden dropper above a boy's face for K-Swarnabindu consultation",
+  imageAlt: "A golden dropper above a boy's face for Swarnabindu consultation",
   imageFit: "contain",
   mediaTheme: "herbal",
-  title: "K-Swarnabindu",
-  concern: "K-Swarnabindu",
+  title: "Swarnabindu",
+  concern: "Swarnabindu",
   text: "Personalised consultation for children's immunity, growth, appetite and digestion concerns, with Ayurvedic care and guidance based on the doctor's assessment."
 }, {
   id: "memory",
@@ -67,16 +67,6 @@ export const SERVICES = [{
   title: "Acne & Hair Loss",
   concern: "Acne and hair loss",
   text: "Ayurvedic care for skin and hair concerns, looking at diet, lifestyle and underlying factors."
-}, {
-  id: "pcod",
-  group: "young",
-  tag: "Teens & Young Adults",
-  clay: true,
-  image: "PCOS .png",
-  imageAlt: "PCOD and PCOS care",
-  title: "PCOD / PCOS",
-  concern: "PCOD / PCOS",
-  text: "Consultation and ongoing support for PCOD and PCOS-related concerns in young women."
 }, {
   id: "menstrual",
   group: "young",
@@ -125,4 +115,4 @@ export const SERVICES = [{
   concern: "Infertility consultation",
   text: "Private, respectful consultation and Ayurvedic care for couples facing infertility-related concerns."
 }];
-export const CONCERNS = ["Knee and joint pain", "Diabetes care", "Kidney stone treatment", "Thyroid care", "PCOD / PCOS", "Menstrual health", "Acne and hair loss", "Recurrent respiratory infections (child)", "Low birth weight care", "Developmental delays", "K-Swarnabindu", "Memory and learning concerns", "Infertility consultation", "Other"];
+export const CONCERNS = ["Knee and joint pain", "Diabetes care", "Kidney stone treatment", "Thyroid care", "Menstrual health", "Acne and hair loss", "Recurrent respiratory infections (child)", "Low birth weight care", "Developmental delays", "Swarnabindu", "Memory and learning concerns", "Infertility consultation", "Other"];
