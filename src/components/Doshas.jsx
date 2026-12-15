@@ -86,7 +86,6 @@ export default function Doshas() {
           <div><h3>{t("Care begins with understanding you.")}</h3><p>{t("Explore your constitution with Dr Koti through a personal consultation.")}</p></div>
           <button type="button" className="btn btn--primary" onClick={() => open()}><span>{t("Talk to Dr Koti")}</span><ArrowRight /></button>
         </Reveal>
-        <p className="doshas__source">{t("Explore the traditional concept of prakriti with the ")}<a href="https://ayurved.uk.gov.in/service/prakriti-parikshan/" target="_blank" rel="noreferrer">{t("Uttarakhand Department of Ayurveda & Unani")}</a>.</p>
       </div>
     </section>
   );

@@ -35,7 +35,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="container footer__legal">
-        <p>© {new Date().getFullYear()}{t(" Koti Ayurvedalaya. All rights reserved.")}</p>
+        <p>© {new Date().getFullYear()}{t(" Koti Ayurvedalaya. All Rights Reserved.")}</p>
         <p>{t("Powered by")} <a href="https://spitel.com" target="_blank" rel="noopener noreferrer">Spitel Pvt. Ltd.</a></p>
       </div>
     </footer>
