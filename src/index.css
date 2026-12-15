@@ -2689,6 +2689,14 @@ details[open] summary::after {
 }
 
 @media (max-width: 640px) {
+  .stat {
+    display: grid;
+    grid-template-rows: 3.4rem auto;
+    align-content: start;
+  }
+  .stat strong {
+    align-self: center;
+  }
   .learn__grid {
     gap: 32px;
   }
@@ -3629,12 +3637,13 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
   }
   .footer__logo {
     margin-inline: 0;
+    transform: translateX(-24px);
   }
   .footer .footer__contact {
     justify-content: flex-start;
   }
   .footer__legal {
-    text-align: left;
+    text-align: center;
   }
   .footer__grid {
     gap: 28px;
