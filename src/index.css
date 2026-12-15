@@ -1421,14 +1421,33 @@ body.is-ready .scribble path {
 /* ---------- Learn ---------- */
 
 .online-consultation.section {
-  padding-block: clamp(40px, 5vw, 64px);
-  background: linear-gradient(#FFF3E6C9, #FFF3E6C9), var(--online-background) center / cover no-repeat;
+  padding-block: clamp(64px, 7vw, 110px);
+  background: linear-gradient(90deg, #fff4e6 0%, #fff4e6fa 38%, #fff4e6d9 52%, #fff4e600 76%), url('/images/online-consultation1.png') right center / cover no-repeat;
 }
 
+.online-consultation__label { color: var(--leaf); }
+.online-consultation__label svg { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+.online-consultation__label::after { content: ""; width: 28px; height: 1px; background: currentColor; }
+.online-consultation__inner h2,
 .online-consultation__inner > p:not(.eyebrow) {
-  max-width: 850px;
+  max-width: 55%;
+}
+
+.online-consultation__inner h2 em { color: var(--clay-light); }
+.online-consultation__inner > p:not(.eyebrow) {
   margin: 20px 0 28px;
-  color: var(--muted);
+  color: var(--heading);
+}
+
+@media (max-width: 640px) {
+  .online-consultation.section {
+    padding-block: 48px;
+    background-image: linear-gradient(90deg, #fff4e6f7, #fff4e6d9), url('/images/online-consultation1.png');
+  }
+  .online-consultation__inner h2,
+  .online-consultation__inner > p:not(.eyebrow) {
+    max-width: 100%;
+  }
 }
 
 .learn__grid {
