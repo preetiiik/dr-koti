@@ -1,6 +1,6 @@
 import { useLanguage } from "../i18n/LanguageContext";
 import { CLINIC, phoneContacts } from "../config/clinic";
-import { PhoneIcon, PinIcon } from "./Icons";
+import { Icon, PhoneIcon, PinIcon } from "./Icons";
 
 function NoticeContent({ duplicate = false }) {
   const { t } = useLanguage();
@@ -13,13 +13,16 @@ function NoticeContent({ duplicate = false }) {
         <a className="notice__link" href="#visit">{t(CLINIC.address)}</a>
       )}
       <span className="notice__separator" aria-hidden="true">•</span>
-      <PhoneIcon /><strong>{t("Contact:")}</strong>
+      <PhoneIcon />
       {phoneContacts.map(({ number, href }, index) => (
         <span key={number}>
           {index > 0 && <span aria-hidden="true"> / </span>}
           {duplicate ? <span className="notice__link">{number}</span> : <a className="notice__link" href={href}>{number}</a>}
         </span>
       ))}
+      <span className="notice__separator" aria-hidden="true">•</span>
+      <Icon d="M3 5h18v14H3zM3 6l9 7 9-7" />
+      {duplicate ? <span className="notice__link">{CLINIC.email}</span> : <a className="notice__link" href={`mailto:${CLINIC.email}`}>{CLINIC.email}</a>}
       <span className="notice__separator" aria-hidden="true">•</span>
     </div>
   );

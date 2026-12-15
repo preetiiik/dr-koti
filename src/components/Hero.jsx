@@ -2,7 +2,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { useLanguage } from "../i18n/LanguageContext";
 import AyurvedaArtwork from "./AyurvedaArtwork";
 import MantraArtwork from "./MantraArtwork";
-import { ArrowRight, PhoneIcon } from "./Icons";
+import { ArrowRight, PhoneIcon, Icon } from "./Icons";
+import { CLINIC } from "../config/clinic";
 import { useAppointment } from "./AppointmentContext";
 import { CallLink } from "./ContactLinks";
 
@@ -29,12 +30,12 @@ export default function Hero({ ready = true }) {
       setSlide(next);
       setTransitioning(false);
       transitionTimer.current = null;
-    }, 400);
+    }, 200);
   }, []);
   useEffect(() => () => clearTimeout(transitionTimer.current), []);
   useEffect(() => {
     if (!ready || paused || interacting || transitioning || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = setTimeout(() => changeSlide((slide + 1) % 3), 10000);
+    const timer = setTimeout(() => changeSlide((slide + 1) % 3), 5000);
     return () => clearTimeout(timer);
   }, [ready, paused, interacting, transitioning, slide, changeSlide]);
 
@@ -50,16 +51,16 @@ export default function Hero({ ready = true }) {
       {current ? <>
         <div key={current.image} className="hero__slide-image" style={{ backgroundImage: `url("${import.meta.env.BASE_URL}images/${current.image}")` }} aria-hidden="true" />
         <div className="container hero__service-content" key={slide}>
-          <p className="hero__eyebrow">{t(current.label)}</p>
-          <h1 className="hero__title">{t(current.title)} <em>{t(current.accent)}</em></h1>
-          <p className="lead hero__description--desktop">{t(current.description)}</p>
-          <p className="lead hero__description--mobile">{t(current.mobile)}</p>
-          <div className="hero__tags">{current.tags.map((tag) => <span key={tag}>{t(tag)}</span>)}</div>
-          <div className="hero__actions">
+          <p className="hero__eyebrow hero-in" style={{ "--d": ".1s" }}>{t(current.label)}</p>
+          <h1 className="hero__title hero-in" style={{ "--d": ".2s" }}>{t(current.title)} <em>{t(current.accent)}</em></h1>
+          <p className="lead hero__description--desktop hero-in" style={{ "--d": ".4s" }}>{t(current.description)}</p>
+          <p className="lead hero__description--mobile hero-in" style={{ "--d": ".4s" }}>{t(current.mobile)}</p>
+          <div className="hero__tags hero-in" style={{ "--d": ".5s" }}>{current.tags.map((tag) => <span key={tag}>{t(tag)}</span>)}</div>
+          <div className="hero__actions hero-in" style={{ "--d": ".6s" }}>
             <button type="button" className="btn btn--primary btn--lg" onClick={() => open(current.concern)}><span>{t("Book a Consultation")}</span><ArrowRight /></button>
             <a className="btn btn--ghost btn--lg" href="#services" onClick={() => window.dispatchEvent(new CustomEvent("hero-services", { detail: current.filter }))}><span>{t(current.link)}</span></a>
           </div>
-          <p className="hero__trust">{t("23 Years of Trusted Care")}</p>
+          <p className="hero__trust hero-in" style={{ "--d": ".7s" }}>{t("23 Years of Trusted Care")}</p>
         </div>
       </> : <>
       <img
@@ -118,6 +119,11 @@ export default function Hero({ ready = true }) {
       </div>
 
       </>}
+      <div className="hero__social" aria-label="Social media">
+        <a href={CLINIC.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Icon><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".8" /></Icon></a>
+        {CLINIC.facebook ? <a href={CLINIC.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Icon d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" /></a> : <span aria-label="Facebook link not available"><Icon d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" /></span>}
+        {CLINIC.twitter ? <a href={CLINIC.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></a> : <span aria-label="Twitter link not available"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></span>}
+      </div>
       <div className="hero__controls" aria-label={t("Choose a slide")}>
         {slides.map((_, index) => <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
         <button type="button" className="hero__pause" onClick={() => setPaused((value) => !value)} aria-label={t(paused ? "Play slides" : "Pause slides")}>{paused ? <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5v11L13 8z" /></svg> : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" /></svg>}</button>
