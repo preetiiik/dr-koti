@@ -2705,6 +2705,13 @@ details[open] summary::after {
   width: 230px;
   height: auto;
   max-width: 100%;
+  transform: translateX(-32px);
+}
+
+@media (min-width: 981px) {
+  .footer__grid > :first-child > p {
+    max-width: 440px;
+  }
 }
 
 .modal__logo {
