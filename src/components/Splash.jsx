@@ -13,7 +13,7 @@ export default function Splash({ hidden }) {
         <AyurvedaArtwork kind="oil" className="splash__art splash__art--2" />
         <AyurvedaArtwork kind="lotus" className="splash__art splash__art--3" />
         <img className="splash__logo" src={logo} alt="" width="2172" height="724" />
-        <p className="splash__tag">{t("Dr Manjunath Koti · 23 Years of Ayurvedic Care")}</p>
+        <p className="splash__tag">{t("Dr. Manjunath Koti · 23 Years of Ayurvedic Care")}</p>
         <span className="splash__bar"><span /></span>
       </div>
     </div>

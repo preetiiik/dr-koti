@@ -6,9 +6,9 @@ import { Icon } from "./Icons";
 import { CONCERNS } from "../data/services";
 import { digits, hasWhatsApp, waUrl } from "../config/clinic";
 
-const EMPTY = { name: "", phone: "", age: "Child", date: "", concern: "", message: "" };
+const EMPTY = { name: "", phone: "", age: "Child", date: "", concern: "", message: "", consultationType: "In-clinic" };
 
-export default function AppointmentModal({ isOpen, closing, concern, onClose }) {
+export default function AppointmentModal({ isOpen, closing, concern, consultationType, onClose }) {
   const { t } = useLanguage();
   const [values, setValues] = useState(EMPTY);
   const [errors, setErrors] = useState({ name: false, phone: false });
@@ -28,10 +28,10 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
     setSent(false);
     setErrors({ name: false, phone: false });
     setErrorText("");
-    setValues((v) => ({ ...v, concern: concern || v.concern, age: concern === "Knee and joint pain" ? "Middle age - 41 to 60 yrs." : concern === "Recurrent respiratory infections (child)" ? "Child" : v.age }));
+    setValues((v) => ({ ...v, consultationType: consultationType || v.consultationType, concern: concern || v.concern, age: concern === "Knee and joint pain" ? "Middle age - 41 to 60 yrs." : concern === "Recurrent respiratory infections (child)" ? "Child" : v.age }));
     const t = setTimeout(() => nameRef.current && nameRef.current.focus({ preventScroll: true }), 80);
     return () => clearTimeout(t);
-  }, [isOpen, concern]);
+  }, [isOpen, concern, consultationType]);
 
   // Escape + focus trap
   useEffect(() => {
@@ -68,6 +68,7 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
       "New appointment request: Koti Ayurvedalaya",
       "Name: " + values.name.trim(),
       "Phone: " + values.phone.trim(),
+      "Consultation type: " + values.consultationType,
       "Age group: " + values.age,
       "Concern: " + (values.concern || "Not specified"),
       "Preferred date: " + (values.date || "Any"),
@@ -89,7 +90,7 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
         <div className="modal__side">
           <img className="modal__logo" src={logoLight} alt="" width="2172" height="724" />
           <h2 id="apptTitle">{t("Book an Appointment")}</h2>
-          <p>{t("Share your details and our team will contact you to confirm a time with Dr Manjunath Koti.")}</p>
+          <p>{t("Share your details and our team will contact you to confirm a time with Dr. Manjunath Koti.")}</p>
           <ul className="ticks">
             <li>{t("23 years of Ayurvedic care")}</li>
             <li>{t("Personalised medicine preparation")}</li>
@@ -107,6 +108,13 @@ export default function AppointmentModal({ isOpen, closing, concern, onClose }) 
               <div className={"field" + (errors.phone ? " has-error" : "")}>
                 <label htmlFor="f-phone">{t("Phone number")}</label>
                 <input id="f-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" placeholder={t("10-digit mobile number")} required value={values.phone} onChange={set("phone")} />
+              </div>
+              <div className="field">
+                <label htmlFor="f-consultation-type">{t("Consultation type")}</label>
+                <select id="f-consultation-type" name="consultationType" value={values.consultationType} onChange={set("consultationType")}>
+                  <option value="In-clinic">{t("In-clinic consultation")}</option>
+                  <option value="Online">{t("Online consultation")}</option>
+                </select>
               </div>
               <div className="field-row">
                 <div className="field">

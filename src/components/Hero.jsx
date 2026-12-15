@@ -40,7 +40,7 @@ export default function Hero({ ready = true }) {
 
   const slides = [
     null,
-    { image: "hero1.png", label: "CHILDREN'S AYURVEDIC CARE", title: "Gentle care for", accent: "your little ones", description: "From newborns to school-going children, Dr Manjunath Koti offers personal Ayurvedic care for frequent coughs and colds, low birth weight, growth and development, and memory and learning, along with Swarnabindu. Medicines are personally prepared for each patient.", mobile: "Personal Ayurvedic care for children, from newborns to school-age, with personalised medicine preparation.", tags: ["Respiratory Care", "Low Birth Weight", "Development", "Memory & Learning", "Swarnabindu"], concern: "Recurrent respiratory infections (child)", link: "View Children's Services", filter: "children" },
+    { image: "hero1.png", label: "CHILDREN'S AYURVEDIC CARE", title: "Gentle care for", accent: "your little ones", description: "From newborns to school-going children, Dr. Manjunath Koti offers personal Ayurvedic care for frequent coughs and colds, low birth weight, growth and development, and memory and learning, along with Swarnabindu. Medicines are personally prepared for each patient.", mobile: "Personal Ayurvedic care for children, from newborns to school-age, with personalised medicine preparation.", tags: ["Respiratory Care", "Low Birth Weight", "Development", "Memory & Learning", "Swarnabindu"], concern: "Recurrent respiratory infections (child)", link: "View Children's Services", filter: "children" },
     { image: "hero2.png", label: "ADULT & WOMEN'S HEALTH", title: "Ayurvedic care for", accent: "every stage of life", description: "Personal, doctor-led care for knee and joint pain, diabetes, thyroid, menstrual health, acne and hair loss, and infertility consultation. Medicines are personally prepared for each patient, with physiotherapy guidance where suitable.", mobile: "Doctor-led Ayurvedic care for joints, diabetes, thyroid, women's health and more.", tags: ["Knee & Joint Pain", "Diabetes", "Thyroid", "Menstrual Health", "Skin & Hair", "Fertility"], concern: "Knee and joint pain", link: "View All Services", filter: "all" },
   ];
   const current = slides[slide];
@@ -99,7 +99,7 @@ export default function Hero({ ready = true }) {
             <p className="hero__principle-phrase" lang="sa-Latn">"Purusham Purusham Parikshayet"</p>
             <span className="hero__principle-divider" aria-hidden="true" />
           </div>
-          <p className="lead hero-in" style={{ "--d": ".75s" }}>{t("With 23 years of clinical experience and expertise in Ayurvedic medicine preparation, Dr Manjunath Koti personally formulates and prepares medicines using carefully selected raw materials. Guided by classical Ayurvedic texts, each formulation is tailored to the individual health needs of every patient.")}</p>
+          <p className="lead hero-in" style={{ "--d": ".75s" }}>{t("With 23 years of clinical experience and expertise in Ayurvedic medicine preparation, Dr. Manjunath Koti personally formulates and prepares medicines using carefully selected raw materials. Guided by classical Ayurvedic texts, each formulation is tailored to the individual health needs of every patient.")}</p>
           <div className="hero__actions hero-in" style={{ "--d": ".9s" }}>
             <button type="button" className="btn btn--primary btn--lg" onClick={() => open()}>
               <span>{t("Book an Appointment")}</span>

@@ -100,7 +100,7 @@ export default function Services() {
         <div className="section__head">
           <Reveal as="p" className="eyebrow">{t("Our Services")}</Reveal>
           <Reveal as="h2" delay=".05s">{t("Ayurvedic care for ")}<em>{t("every stage")}</em>{t(" of life")}</Reveal>
-          <Reveal as="p" delay=".1s">{t("Choose an age group to see the areas we care for. Dr Koti assesses each patient personally before recommending treatment.")}</Reveal>
+          <Reveal as="p" delay=".1s">{t("Choose an age group to see the areas we care for. Dr. Koti assesses each patient personally before recommending treatment.")}</Reveal>
         </div>
 
         <Reveal className="tabs" delay=".15s" role="tablist" aria-label={t("Services by age group")}>

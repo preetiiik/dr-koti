@@ -1420,6 +1420,17 @@ body.is-ready .scribble path {
 
 /* ---------- Learn ---------- */
 
+.online-consultation.section {
+  padding-block: clamp(40px, 5vw, 64px);
+  background: linear-gradient(#FFF3E6C9, #FFF3E6C9), var(--online-background) center / cover no-repeat;
+}
+
+.online-consultation__inner > p:not(.eyebrow) {
+  max-width: 850px;
+  margin: 20px 0 28px;
+  color: var(--muted);
+}
+
 .learn__grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -3036,7 +3047,7 @@ details[open] summary::after {
 }
 
 .header .brand img {
-  width: 180px;
+  width: 210px;
   height: auto;
   transition: none;
 }
@@ -3477,7 +3488,7 @@ html:lang(kn) .section h2, html:lang(hi) .section h2 {
     width: calc(100% - 40px);
   }
   .header .brand img {
-    width: 135px;
+    width: 150px;
   }
   .header .nav {
     gap: 14px;

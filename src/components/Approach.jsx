@@ -6,7 +6,7 @@ import { ArrowRight } from "./Icons";
 import { useAppointment } from "./AppointmentContext";
 
 const STEPS = [
-  ["01", "Consultation", "Dr Koti listens to your concerns and reviews your health history."],
+  ["01", "Consultation", "Dr. Koti listens to your concerns and reviews your health history."],
   ["02", "Assessment", "Lab tests are suggested where needed, through our associated laboratory."],
   ["03", "Your personal plan", "Personalised medicine preparation, plus diet and lifestyle advice."],
   ["04", "Ongoing support", "Follow-up visits and physiotherapy exercises where suitable."],
@@ -56,7 +56,7 @@ export default function Approach() {
         <div className="approach__intro">
           <Reveal as="p" className="eyebrow eyebrow--light">{t("Our Approach")}</Reveal>
           <Reveal as="h2" delay=".05s">{t("Prepared with care, ")}<em>{t("personalised for you")}</em></Reveal>
-          <Reveal as="p" delay=".1s">{t("Our Ayurvedic medicines are personally prepared for each patient. This hands-on approach helps Dr Koti plan care that suits you.")}</Reveal>
+          <Reveal as="p" delay=".1s">{t("Our Ayurvedic medicines are personally prepared for each patient. This hands-on approach helps Dr. Koti plan care that suits you.")}</Reveal>
           <Reveal as="button" type="button" className="btn btn--lime btn--lg" delay=".15s" onClick={() => open()}>
             <span>{t("Book a Consultation")}</span>
             <ArrowRight />

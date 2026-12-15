@@ -4,7 +4,7 @@ import Reveal from "./Reveal";
 import { Icon } from "./Icons";
 
 const FEATURES = [
-  { title: "Doctor-led care", text: "One-to-one consultations with Dr Koti.", delay: ".2s",
+  { title: "Doctor-led care", text: "One-to-one consultations with Dr. Koti.", delay: ".2s",
     icon: <Icon d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"><circle cx="12" cy="7" r="4" /></Icon> },
   { title: "For the whole family", text: "Children, young adults and seniors.", delay: ".28s",
     icon: <Icon d="M3 21v-1a6 6 0 0 1 12 0v1M15 21v-1a4 4 0 0 1 6-3.5"><circle cx="9" cy="7" r="3" /><circle cx="17" cy="9" r="2.5" /></Icon> },
@@ -38,9 +38,9 @@ export default function About() {
         </Reveal>
         <div className="about__copy">
           <Reveal as="p" className="eyebrow">{t("Meet the Doctor")}</Reveal>
-          <Reveal as="h2" delay=".05s">{t("Dr Manjunath Koti")}</Reveal>
-          <Reveal as="p" className="lead" delay=".1s">{t("For 23 years, Dr Koti has guided patients through personalised Ayurvedic care, combining years of experience with traditional Ayurvedic wisdom.")}</Reveal>
-          <Reveal as="p" delay=".15s">{t("Every consultation begins with understanding the patient's medical history, lifestyle and health concerns. Dr Koti personally prepares medicines using carefully selected raw materials, following classical Ayurvedic texts and customising ingredient proportions to each patient's needs. His approach also includes dietary advice, lifestyle guidance and physiotherapy exercises where suitable.")}</Reveal>
+          <Reveal as="h2" delay=".05s">{t("Dr. Manjunath Koti")}</Reveal>
+          <Reveal as="p" className="lead" delay=".1s">{t("For 23 years, Dr. Koti has guided patients through personalised Ayurvedic care, combining years of experience with traditional Ayurvedic wisdom.")}</Reveal>
+          <Reveal as="p" delay=".15s">{t("Every consultation begins with understanding the patient's medical history, lifestyle and health concerns. Dr. Koti personally prepares medicines using carefully selected raw materials, following classical Ayurvedic texts and customising ingredient proportions to each patient's needs. His approach also includes dietary advice, lifestyle guidance and physiotherapy exercises where suitable.")}</Reveal>
           <div className="features">
             {FEATURES.map((f) => (
               <Reveal key={f.title} className="feature" delay={f.delay}>

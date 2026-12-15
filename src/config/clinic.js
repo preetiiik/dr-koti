@@ -13,7 +13,7 @@ export const CLINIC = {
   facebook: "",    // full Facebook page link
 
   splashMs: 5000,     // how long the splash screen stays (milliseconds)
-  popupDelayMs: 60000, // delay after page load before the automatic appointment popup
+  popupDelayMs: 90000, // delay after page load before the automatic appointment popup
 };
 
 export const digits = (s) => (s || "").replace(/\D/g, "");

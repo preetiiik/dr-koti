@@ -10,9 +10,9 @@ export default function Learn() {
     <section className="learn section">
       <div className="container learn__grid">
         <div className="learn__copy">
-          <Reveal as="p" className="eyebrow">{t("Learn With Dr Koti")}</Reveal>
+          <Reveal as="p" className="eyebrow">{t("Learn With Dr. Koti")}</Reveal>
           <Reveal as="h2" delay=".05s">{t("Health tips, ")}<em>{t("straight from the doctor")}</em></Reveal>
-          <Reveal as="p" delay=".1s">{t("Dr Manjunath Koti shares short videos in Kannada, Hindi and English on common health concerns, Ayurvedic care and simple everyday habits. Follow us to watch them.")}</Reveal>
+          <Reveal as="p" delay=".1s">{t("Dr. Manjunath Koti shares short videos in Kannada, Hindi and English on common health concerns, Ayurvedic care and simple everyday habits. Follow us to watch them.")}</Reveal>
           <Reveal className="social" delay=".15s">
             <SocialLink url={CLINIC.instagram} className="social__link">
               <Icon>

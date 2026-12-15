@@ -12,6 +12,7 @@ import About from "./components/About";
 import Doshas from "./components/Doshas";
 import Services from "./components/Services";
 import Approach from "./components/Approach";
+import OnlineConsultation from "./components/OnlineConsultation";
 import Learn from "./components/Learn";
 import FAQ from "./components/FAQ";
 import Visit from "./components/Visit";
@@ -31,14 +32,14 @@ export default function App() {
   const lastFocus = useRef(null);
 
   /* ---------- Appointment modal ---------- */
-  const open = useCallback((concern) => {
+  const open = useCallback((concern, consultationType) => {
     clearTimeout(popupTimer.current);
     appointmentSeen.current = true;
     try { sessionStorage.setItem(APPOINTMENT_SESSION_KEY, "1"); } catch { /* Storage may be unavailable. */ }
     setModal((m) => {
       if (m.open) return { ...m, concern: concern || m.concern };
       lastFocus.current = document.activeElement;
-      return { open: true, closing: false, concern: concern || "" };
+      return { open: true, closing: false, concern: concern || "", consultationType: consultationType || "" };
     });
   }, []);
 
@@ -140,6 +141,7 @@ export default function App() {
         <Doshas />
         <About />
         <Approach />
+        <OnlineConsultation />
         <Learn />
         <FAQ />
         <Visit />
@@ -147,7 +149,7 @@ export default function App() {
       </main>
       <Footer />
       <Floating />
-      <AppointmentModal isOpen={modal.open} closing={modal.closing} concern={modal.concern} onClose={close} />
+      <AppointmentModal isOpen={modal.open} closing={modal.closing} concern={modal.concern} consultationType={modal.consultationType} onClose={close} />
     </AppointmentContext.Provider>
   );
 }

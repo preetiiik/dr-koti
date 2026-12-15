@@ -83,8 +83,8 @@ export default function Doshas() {
         </div>
         <Reveal className="doshas__consult">
           <AyurvedaArtwork kind="mortar" className="doshas__mortar" />
-          <div><h3>{t("Care begins with understanding you.")}</h3><p>{t("Explore your constitution with Dr Koti through a personal consultation.")}</p></div>
-          <button type="button" className="btn btn--primary" onClick={() => open()}><span>{t("Talk to Dr Koti")}</span><ArrowRight /></button>
+          <div><h3>{t("Care begins with understanding you.")}</h3><p>{t("Explore your constitution with Dr. Koti through a personal consultation.")}</p></div>
+          <button type="button" className="btn btn--primary" onClick={() => open()}><span>{t("Talk to Dr. Koti")}</span><ArrowRight /></button>
         </Reveal>
       </div>
     </section>

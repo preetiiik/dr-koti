@@ -13,7 +13,7 @@ export default function Footer() {
           <a href="#top" aria-label={t("Koti Ayurvedalaya, home")}>
             <img className="footer__logo" src={logoLight} alt={t("Koti Ayurvedalaya")} width="2172" height="724" />
           </a>
-          <p>{t("Ayurvedic clinic with an associated laboratory, led by Dr Manjunath Koti. Caring for families for 23 years.")}</p>
+          <p>{t("Ayurvedic clinic with an associated laboratory, led by Dr. Manjunath Koti. Caring for families for 23 years.")}</p>
         </div>
         <div>
           <h3>{t("Quick links")}</h3>
