@@ -2689,6 +2689,35 @@ details[open] summary::after {
 }
 
 @media (max-width: 640px) {
+  .learn__grid {
+    gap: 32px;
+  }
+  .learn__grid .video {
+    margin: 12px 12px 0;
+  }
+  .learn__grid .video::before {
+    inset: -10px 10px 10px -10px;
+    transform: rotate(-2deg);
+  }
+  .stat strong.stat__word {
+    font-size: clamp(1rem, 5vw, 1.5rem);
+    overflow-wrap: anywhere;
+  }
+  .splash__inner {
+    width: 100%;
+  }
+  .splash__art--1 {
+    top: -70px;
+    left: 20px;
+  }
+  .splash__art--2 {
+    bottom: -65px;
+    right: 20px;
+  }
+  .splash__art--3 {
+    top: -65px;
+    right: 20px;
+  }
   .brand img {
     width: 150px;
     height: auto;
@@ -3596,13 +3625,16 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
   }
   .footer {
     padding-top: 40px;
-    text-align: center;
+    text-align: left;
   }
   .footer__logo {
-    margin-inline: auto;
+    margin-inline: 0;
   }
   .footer .footer__contact {
-    justify-content: center;
+    justify-content: flex-start;
+  }
+  .footer__legal {
+    text-align: left;
   }
   .footer__grid {
     gap: 28px;
