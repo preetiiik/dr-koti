@@ -35,7 +35,7 @@ export default function Hero({ ready = true }) {
   useEffect(() => () => clearTimeout(transitionTimer.current), []);
   useEffect(() => {
     if (!ready || paused || interacting || transitioning || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = setTimeout(() => changeSlide((slide + 1) % 3), 5000);
+    const timer = setTimeout(() => changeSlide(slide === 0 || slide === 3 ? 1 : slide + 1), 5000);
     return () => clearTimeout(timer);
   }, [ready, paused, interacting, transitioning, slide, changeSlide]);
 
@@ -43,6 +43,7 @@ export default function Hero({ ready = true }) {
     null,
     { image: "hero1.png", label: "CHILDREN'S AYURVEDIC CARE", title: "Gentle care for", accent: "your little ones", description: "From newborns to school-going children, Dr. Manjunath Koti offers personal Ayurvedic care for frequent coughs and colds, low birth weight, growth and development, and memory and learning, along with Swarnabindu. Medicines are personally prepared for each patient.", mobile: "Personal Ayurvedic care for children, from newborns to school-age, with personalised medicine preparation.", tags: ["Respiratory Care", "Low Birth Weight", "Development", "Memory & Learning", "Swarnabindu"], concern: "Recurrent respiratory infections (child)", link: "View Children's Services", filter: "children" },
     { image: "hero2.png", label: "ADULT & WOMEN'S HEALTH", title: "Ayurvedic care for", accent: "every stage of life", description: "Personal, doctor-led care for knee and joint pain, diabetes, thyroid, menstrual health, acne and hair loss, and infertility consultation. Medicines are personally prepared for each patient, with physiotherapy guidance where suitable.", mobile: "Doctor-led Ayurvedic care for joints, diabetes, thyroid, women's health and more.", tags: ["Knee & Joint Pain", "Diabetes", "Thyroid", "Menstrual Health", "Skin & Hair", "Fertility"], concern: "Knee and joint pain", link: "View All Services", filter: "all" },
+    { image: "hero3.png", label: "AYURVEDIC CARE", title: "Relief from Knee & Joint Pain", accent: "with Personalised Ayurvedic Care", description: "Holistic, doctor-led treatment to reduce knee and joint pain, improve mobility, and support long-term joint health with Ayurvedic medicines, physiotherapy guidance and suitable exercises.", mobile: "Holistic, doctor-led treatment to reduce knee and joint pain, improve mobility, and support long-term joint health with Ayurvedic medicines, physiotherapy guidance and suitable exercises.", tags: ["Ayurvedic Treatment", "Physiotherapy Guidance", "Personalised Exercises", "Mobility Support"], concern: "Knee and joint pain", link: "View All Services", filter: "all" },
   ];
   const current = slides[slide];
 
@@ -125,7 +126,7 @@ export default function Hero({ ready = true }) {
         {CLINIC.twitter ? <a href={CLINIC.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></a> : <span aria-label="Twitter link not available"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></span>}
       </div>
       <div className="hero__controls" aria-label={t("Choose a slide")}>
-        {slides.map((_, index) => <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
+        {slides.map((_, index) => index === 0 && slide !== 0 ? null : <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
         <button type="button" className="hero__pause" onClick={() => setPaused((value) => !value)} aria-label={t(paused ? "Play slides" : "Pause slides")}>{paused ? <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5v11L13 8z" /></svg> : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" /></svg>}</button>
       </div>
     </section>
