@@ -2,7 +2,7 @@ import { useLanguage } from "../i18n/LanguageContext";
 import logoLight from "../assets/koti-ayurvedalaya-logo.png";
 import { CallLink, MapsLink, WhatsAppLink } from "./ContactLinks";
 import { CLINIC } from "../config/clinic";
-import { PhoneIcon, PinIcon, WhatsAppIcon } from "./Icons";
+import { Icon, PhoneIcon, PinIcon, WhatsAppIcon } from "./Icons";
 
 export default function Footer() {
   const { t } = useLanguage();
@@ -30,6 +30,7 @@ export default function Footer() {
           <ul>
             <li><MapsLink className="footer__contact"><PinIcon /><span>{t(CLINIC.address)}</span></MapsLink></li>
             <li className="footer__contact"><PhoneIcon /><CallLink showNumber>{t("[Phone number]")}</CallLink></li>
+            <li><a className="footer__contact" href={`mailto:${CLINIC.email}`}><Icon d={["M3 6h18v12H3z", "M3 6l9 7 9-7"]} /><span>{CLINIC.email}</span></a></li>
             <li><WhatsAppLink className="footer__contact"><WhatsAppIcon /><span>{t("WhatsApp")}</span></WhatsAppLink></li>
           </ul>
         </div>

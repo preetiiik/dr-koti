@@ -3737,9 +3737,11 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
 }
 
 /* Three-slide hero */
-.hero--carousel { position: relative; overflow: hidden; padding-bottom: 100px; }
-.hero--carousel > :not(.hero__controls):not(.hero__social) { transition: opacity .2s ease; }
-.hero--carousel.is-transitioning > :not(.hero__controls):not(.hero__social) { opacity: 0; }
+.hero--carousel { position: relative; display: grid; overflow: hidden; padding-bottom: 100px; }
+.hero__slide { grid-area: 1 / 1; min-width: 0; visibility: hidden; pointer-events: none; }
+.hero__slide.is-active { visibility: visible; pointer-events: auto; }
+.hero__slide { transition: opacity .2s ease; }
+.hero--carousel.is-transitioning .hero__slide { opacity: 0; }
 .hero__controls { position: absolute; z-index: 3; bottom: 30px; left: 50%; transform: translateX(-50%); display: flex; align-items: center; gap: 10px; }
 .hero__social { position: absolute; z-index: 4; top: 16px; right: 24px; display: flex; flex-direction: column; gap: 10px; }
 .hero__social a, .hero__social span { display: grid; place-items: center; width: 42px; height: 42px; border-radius: 50%; background: var(--leaf); color: white; }
@@ -3759,6 +3761,10 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
 }
 .hero__controls button { width: 12px; height: 12px; padding: 0; border: 1px solid #42634a; border-radius: 50%; background: transparent; cursor: pointer; }
 .hero__controls button.is-active { background: #42634a; }
+.hero__arrow { position: absolute; z-index: 5; top: min(38%, 400px); transform: translateY(-50%); width: 40px; height: 40px; display: grid; place-items: center; border: 1px solid #607C65; border-radius: 50%; background: var(--cream); color: var(--forest); cursor: pointer; }
+.hero__arrow--previous { left: 12px; }
+.hero__arrow--next { right: 12px; }
+.hero__arrow svg { width: 18px; height: 18px; }
 .hero__controls .hero__pause { width: 30px; height: 30px; border: 0; color: #42634a; font-size: 13px; }
 .hero--service-slide { min-height: 650px; display: flex; align-items: center; }
 .hero__slide-image { position: absolute; inset: 0; background-size: cover; background-position: center; animation: heroSlideFade .4s ease both; }
@@ -3786,7 +3792,7 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
   .hero__slide-image::after { background: linear-gradient(to bottom, transparent 95px, #f8ecd5 300px); }
   .hero--heritage .hero__service-content .hero__title { font-size: clamp(2.55rem, 10vw, 3.4rem); }
   .hero--adult-slide .hero__slide-image { background-position: 78% top; }
-  .hero--heritage.hero--adult-slide .hero__service-content .hero__title { font-size: clamp(1.8rem, 7vw, 2.8rem); }
+  .hero--heritage .hero--adult-slide .hero__service-content .hero__title { font-size: clamp(1.8rem, 7vw, 2.8rem); }
   .hero__description--desktop { display: none; }
   .hero__description--mobile { display: block; }
   .hero--heritage .hero__service-content .hero__actions .btn { width: auto; }
