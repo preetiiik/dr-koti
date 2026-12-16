@@ -19,6 +19,18 @@ const socialIcons = [
   { name: "LinkedIn", url: CLINIC.linkedin, icon: <Icon><path fill="currentColor" stroke="none" d="M4.5 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4zM2.7 9h3.6v12H2.7zM9 9h3.5v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.8 0 4.5 2.5 4.5 5.8V21h-3.6v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9z" /></Icon> },
 ];
 
+function SocialLinks() {
+  return (
+    <div className="hero__social" aria-label="Social media">
+      {socialIcons.map(({ name, url, icon }) => url ? (
+        <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name}>{icon}</a>
+      ) : (
+        <span key={name} aria-label={name + " link not available"}>{icon}</span>
+      ))}
+    </div>
+  );
+}
+
 export default function Hero({ ready = true }) {
   const { t } = useLanguage();
   const { open } = useAppointment();
@@ -129,13 +141,7 @@ export default function Hero({ ready = true }) {
 
       </>}
       </div>)}
-      <div className="hero__social" aria-label="Social media">
-        {socialIcons.map(({ name, url, icon }) => url ? (
-          <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name}>{icon}</a>
-        ) : (
-          <span key={name} aria-label={name + " link not available"}>{icon}</span>
-        ))}
-      </div>
+      <SocialLinks />
       <button type="button" className="hero__arrow hero__arrow--previous" onClick={() => changeSlide((slide + slides.length - 1) % slides.length)} aria-label={t("Previous slide")}><Icon d="M15 18l-6-6 6-6" /></button>
       <button type="button" className="hero__arrow hero__arrow--next" onClick={() => changeSlide((slide + 1) % slides.length)} aria-label={t("Next slide")}><Icon d="M9 18l6-6-6-6" /></button>
       <div className="hero__controls" aria-label={t("Choose a slide")}>

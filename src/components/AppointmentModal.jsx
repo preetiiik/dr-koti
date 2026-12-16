@@ -144,7 +144,6 @@ export default function AppointmentModal({ isOpen, closing, concern, consultatio
               </div>
               <p className="form__error" id="formError" role="alert">{t(errorText)}</p>
               <button type="submit" className="btn btn--primary btn--block btn--lg"><span>{t("Request Appointment")}</span></button>
-              <p className="form__hint">{t("Your email app will open with your request. Please send the email to the clinic.")}</p>
             </form>
           ) : (
             <div className="form__success" id="formSuccess">

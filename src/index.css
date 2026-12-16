@@ -1833,6 +1833,11 @@ details[open] summary::after {
   min-width: 0;
 }
 
+.contact-phone-row { display: block; white-space: nowrap; }
+@media (max-width: 380px) {
+  .contact-phone-row { font-size: .85rem; }
+}
+
 .footer h3 {
   color: var(--leaf-light);
   font-size: .78rem;

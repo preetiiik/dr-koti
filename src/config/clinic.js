@@ -7,7 +7,7 @@ export const CLINIC = {
   email: "kotiayurvedalaya@gmail.com",
   whatsapp: "",    // e.g. "919876543210"     (country code + number, digits only)
   address: "TF-33, Pride Icon, Gokul Rd, Chaitanya Nagar, Rajendra Nagar, Hubballi, Karnataka 580030",
-  hours: "11 AM–4 PM, 5 PM–8 PM",
+  hours: "Monday to Saturday: 11 AM–4 PM, 5 PM–8 PM. Sunday: By Appointment.",
   mapsQuery: "Koti Ayurvedalaya",
   mapsPlaceUrl: "https://www.google.com/maps/place/Koti+Ayurvedalaya/@15.3498403,75.1105567,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb8d7521dfd83d5:0xace87f6ac04e2bc1!8m2!3d15.3498351!4d75.1131316!16s%2Fg%2F11p7hbr725?hl=en-US&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
   instagram: "https://www.instagram.com/koti_ayurvedalaya/?utm_source=qr&r=nametag",
