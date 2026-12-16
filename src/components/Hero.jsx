@@ -11,6 +11,14 @@ const W = ({ d, children }) => (
   <span className="hero-word" style={{ "--d": d }}>{children}</span>
 );
 
+const socialIcons = [
+  { name: "Instagram", url: CLINIC.instagram, icon: <Icon><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none" /></Icon> },
+  { name: "Facebook", url: CLINIC.facebook, icon: <Icon><path fill="currentColor" stroke="none" d="M13.5 22v-9h3l.5-3.5h-3.5V7.3c0-1 .3-1.7 1.8-1.7H17V2.4c-.3 0-1.3-.2-2.6-.2-2.6 0-4.4 1.6-4.4 4.6v2.7H7V13h3v9z" /></Icon> },
+  { name: "X", url: CLINIC.twitter, icon: <Icon><path d="M4 3h4.5L20 21h-4.5L4 3zM20 3l-7 8M11 13l-7 8" /></Icon> },
+  { name: "YouTube", url: CLINIC.youtube, icon: <Icon><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor" stroke="none" /><path d="M10 9l5 3-5 3z" fill="#f00" stroke="none" /></Icon> },
+  { name: "LinkedIn", url: CLINIC.linkedin, icon: <Icon><path fill="currentColor" stroke="none" d="M4.5 3a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4zM2.7 9h3.6v12H2.7zM9 9h3.5v1.6h.1c.5-.9 1.7-1.9 3.6-1.9 3.8 0 4.5 2.5 4.5 5.8V21h-3.6v-5.8c0-1.4 0-3.2-2-3.2s-2.3 1.5-2.3 3.1V21H9z" /></Icon> },
+];
+
 export default function Hero({ ready = true }) {
   const { t } = useLanguage();
   const { open } = useAppointment();
@@ -35,20 +43,19 @@ export default function Hero({ ready = true }) {
   useEffect(() => () => clearTimeout(transitionTimer.current), []);
   useEffect(() => {
     if (!ready || paused || interacting || transitioning || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const timer = setTimeout(() => changeSlide(slide === 0 || slide === 3 ? 1 : slide + 1), 5000);
+    const timer = setTimeout(() => changeSlide((slide + 1) % 3), 5000);
     return () => clearTimeout(timer);
   }, [ready, paused, interacting, transitioning, slide, changeSlide]);
 
   const slides = [
     null,
-    { image: "hero1.png", label: "CHILDREN'S AYURVEDIC CARE", title: "Gentle care for", accent: "your little ones", description: "From newborns to school-going children, Dr. Manjunath Koti offers personal Ayurvedic care for frequent coughs and colds, low birth weight, growth and development, and memory and learning, along with Swarnabindu. Medicines are personally prepared for each patient.", mobile: "Personal Ayurvedic care for children, from newborns to school-age, with personalised medicine preparation.", tags: ["Respiratory Care", "Low Birth Weight", "Development", "Memory & Learning", "Swarnabindu"], concern: "Recurrent respiratory infections (child)", link: "View Children's Services", filter: "children" },
     { image: "hero2.png", label: "ADULT & WOMEN'S HEALTH", title: "Ayurvedic care for", accent: "every stage of life", description: "Personal, doctor-led care for knee and joint pain, diabetes, thyroid, menstrual health, acne and hair loss, and infertility consultation. Medicines are personally prepared for each patient, with physiotherapy guidance where suitable.", mobile: "Doctor-led Ayurvedic care for joints, diabetes, thyroid, women's health and more.", tags: ["Knee & Joint Pain", "Diabetes", "Thyroid", "Menstrual Health", "Skin & Hair", "Fertility"], concern: "Knee and joint pain", link: "View All Services", filter: "all" },
     { image: "hero3.png", label: "AYURVEDIC CARE", title: "Relief from Knee & Joint Pain", accent: "with Personalised Ayurvedic Care", description: "Holistic, doctor-led treatment to reduce knee and joint pain, improve mobility, and support long-term joint health with Ayurvedic medicines, physiotherapy guidance and suitable exercises.", mobile: "Holistic, doctor-led treatment to reduce knee and joint pain, improve mobility, and support long-term joint health with Ayurvedic medicines, physiotherapy guidance and suitable exercises.", tags: ["Ayurvedic Treatment", "Physiotherapy Guidance", "Personalised Exercises", "Mobility Support"], concern: "Knee and joint pain", link: "View All Services", filter: "all" },
   ];
   const current = slides[slide];
 
   return (
-    <section className={"hero hero--heritage hero--carousel" + (current ? " hero--service-slide" : "") + (slide === 2 ? " hero--adult-slide" : "") + (transitioning ? " is-transitioning" : "")} aria-roledescription="carousel" aria-label={t("Featured care")} onFocus={() => setInteracting(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
+    <section className={"hero hero--heritage hero--carousel" + (current ? " hero--service-slide" : "") + (slide === 1 ? " hero--adult-slide" : "") + (transitioning ? " is-transitioning" : "")} aria-roledescription="carousel" aria-label={t("Featured care")} onFocus={() => setInteracting(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
       {current ? <>
         <div key={current.image} className="hero__slide-image" style={{ backgroundImage: `url("${import.meta.env.BASE_URL}images/${current.image}")` }} aria-hidden="true" />
         <div className="container hero__service-content" key={slide}>
@@ -121,12 +128,14 @@ export default function Hero({ ready = true }) {
 
       </>}
       <div className="hero__social" aria-label="Social media">
-        <a href={CLINIC.instagram} target="_blank" rel="noopener noreferrer" aria-label="Instagram"><Icon><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".8" /></Icon></a>
-        {CLINIC.facebook ? <a href={CLINIC.facebook} target="_blank" rel="noopener noreferrer" aria-label="Facebook"><Icon d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" /></a> : <span aria-label="Facebook link not available"><Icon d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z" /></span>}
-        {CLINIC.twitter ? <a href={CLINIC.twitter} target="_blank" rel="noopener noreferrer" aria-label="Twitter"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></a> : <span aria-label="Twitter link not available"><Icon d="M22 5.9a8 8 0 0 1-2.4.7 4.2 4.2 0 0 0 1.8-2.3 8.4 8.4 0 0 1-2.7 1 4.2 4.2 0 0 0-7.2 3.8A12 12 0 0 1 3 4.8a4.2 4.2 0 0 0 1.3 5.6 4.2 4.2 0 0 1-1.9-.5c0 2 1.4 3.7 3.4 4.1a4.2 4.2 0 0 1-1.9.1 4.2 4.2 0 0 0 3.9 2.9A8.5 8.5 0 0 1 2 18.7a12 12 0 0 0 18.4-10.1v-.5A8.6 8.6 0 0 0 22 5.9z" /></span>}
+        {socialIcons.map(({ name, url, icon }) => url ? (
+          <a key={name} href={url} target="_blank" rel="noopener noreferrer" aria-label={name}>{icon}</a>
+        ) : (
+          <span key={name} aria-label={name + " link not available"}>{icon}</span>
+        ))}
       </div>
       <div className="hero__controls" aria-label={t("Choose a slide")}>
-        {slides.map((_, index) => index === 0 && slide !== 0 ? null : <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
+        {slides.map((_, index) => <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
         <button type="button" className="hero__pause" onClick={() => setPaused((value) => !value)} aria-label={t(paused ? "Play slides" : "Pause slides")}>{paused ? <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5v11L13 8z" /></svg> : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" /></svg>}</button>
       </div>
     </section>

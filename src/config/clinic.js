@@ -4,15 +4,17 @@
 export const CLINIC = {
   phone: "+91 6366651951",
   secondaryPhone: "+91 6366651303",
-  email: "kotiayurveda@gmail.com",
+  email: "kotiayurvedalaya@gmail.com",
   whatsapp: "",    // e.g. "919876543210"     (country code + number, digits only)
   address: "TF-33, Pride Icon, Gokul Rd, Chaitanya Nagar, Rajendra Nagar, Hubballi, Karnataka 580030",
   hours: "11 AM–4 PM, 5 PM–8 PM",
   mapsQuery: "Koti Ayurvedalaya",
   mapsPlaceUrl: "https://www.google.com/maps/place/Koti+Ayurvedalaya/@15.3498403,75.1105567,17z/data=!3m1!4b1!4m6!3m5!1s0x3bb8d7521dfd83d5:0xace87f6ac04e2bc1!8m2!3d15.3498351!4d75.1131316!16s%2Fg%2F11p7hbr725?hl=en-US&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
-  instagram: "https://www.instagram.com/drkotisayurvedalaya/",
+  instagram: "https://www.instagram.com/koti_ayurvedalaya/?utm_source=qr&r=nametag",
   facebook: "",    // full Facebook page link
   twitter: "",     // full Twitter/X profile link
+  youtube: "https://youtube.com/@drkotisayurvedalaya?si=kZTOEY5mrSb4lF5O",
+  linkedin: "",    // full LinkedIn profile or page link
 
   splashMs: 5000,     // how long the splash screen stays (milliseconds)
   popupDelayMs: 90000, // delay after page load before the automatic appointment popup

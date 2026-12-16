@@ -1,8 +1,6 @@
 import { useLanguage } from "../i18n/LanguageContext";
 import { useEffect, useRef, useState } from "react";
 import logo from "../assets/koti-ayurvedalaya-logo.png";
-import portraitLogo from "../assets/nav-portrait-logo.png";
-import AyurvedaArtwork from "./AyurvedaArtwork";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { useAppointment } from "./AppointmentContext";
 
@@ -80,9 +78,6 @@ export default function Header() {
         <a href="#top" className="brand" aria-label={t("Koti Ayurvedalaya, home")}>
           <img src={logo} alt={t("Koti Ayurvedalaya")} width="2172" height="724" />
         </a>
-        <span className="nav__portrait header__mobile-portrait">
-          <img src={portraitLogo} alt={t("Portrait with a golden halo")} width="1280" height="1280" />
-        </span>
         <nav className={"nav" + (menuOpen ? " is-open" : "")} id="nav" aria-label={t("Main")} ref={navRef}>
           {LINKS.map(([id, label]) => (
             <a key={id} href={"#" + id} className={current === id ? "is-current" : ""} onClick={() => setMenuOpen(false)}>
@@ -90,13 +85,6 @@ export default function Header() {
             </a>
           ))}
           <div className="nav__booking">
-            <span className="nav__portrait-frame">
-              <AyurvedaArtwork kind="lotus" className="nav__lotus" />
-              <span className="nav__portrait">
-                <img src={portraitLogo} alt={t("Portrait with a golden halo")} width="1280" height="1280" />
-              </span>
-              <AyurvedaArtwork kind="lotus" className="nav__lotus" />
-            </span>
             <button type="button" className="btn btn--primary nav__cta" onClick={() => { setMenuOpen(false); open(); }}>
               <span>{t("Book Appointment")}</span>
             </button>

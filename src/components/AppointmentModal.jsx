@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import logoLight from "../assets/koti-ayurvedalaya-logo.png";
 import { Icon } from "./Icons";
 import { CONCERNS } from "../data/services";
-import { digits, hasWhatsApp, waUrl } from "../config/clinic";
+import { CLINIC, digits } from "../config/clinic";
 
 const EMPTY = { name: "", phone: "", age: "Child", date: "", concern: "", message: "", consultationType: "In-clinic" };
 
@@ -75,9 +75,8 @@ export default function AppointmentModal({ isOpen, closing, concern, consultatio
       values.message.trim() ? "Message: " + values.message.trim() : "",
     ].filter(Boolean).join("\n");
 
-    if (hasWhatsApp) window.open(waUrl(msg), "_blank", "noopener");
+    window.location.href = `mailto:${CLINIC.email}?subject=${encodeURIComponent("Appointment request: Koti Ayurvedalaya")}&body=${encodeURIComponent(msg)}`;
     setSent(true);
-    setValues(EMPTY);
   };
 
   return (
@@ -145,13 +144,14 @@ export default function AppointmentModal({ isOpen, closing, concern, consultatio
               </div>
               <p className="form__error" id="formError" role="alert">{t(errorText)}</p>
               <button type="submit" className="btn btn--primary btn--block btn--lg"><span>{t("Request Appointment")}</span></button>
-              <p className="form__hint">{t("Your request opens in WhatsApp so you can send it to the clinic.")}</p>
+              <p className="form__hint">{t("Your email app will open with your request. Please send the email to the clinic.")}</p>
             </form>
           ) : (
             <div className="form__success" id="formSuccess">
               <span className="form__check"><Icon d="M5 12l5 5 9-10" /></span>
               <h3>{t("Thank you!")}</h3>
-              <p>{t("Please send the message in WhatsApp. Our team will call you to confirm your appointment.")}</p>
+              <p>{t("Please send the email from your email app. Our team will call you to confirm your appointment.")}</p>
+              <button type="button" className="btn btn--ghost" onClick={() => setSent(false)}><span>{t("Back")}</span></button>
               <button type="button" className="btn btn--ghost" onClick={onClose}><span>{t("Close")}</span></button>
             </div>
           )}
