@@ -1427,7 +1427,6 @@ body.is-ready .scribble path {
 
 .online-consultation__label { color: var(--leaf); }
 .online-consultation__label svg { width: 32px; height: 32px; fill: none; stroke: currentColor; stroke-width: 1.7; }
-.online-consultation__label::after { content: ""; width: 28px; height: 1px; background: currentColor; }
 .online-consultation__inner h2,
 .online-consultation__inner > p:not(.eyebrow) {
   max-width: 55%;
@@ -2856,7 +2855,7 @@ details[open] summary::after {
 }
 
 .faq__intro--spa h2 em {
-  color: #4d682a;
+  color: var(--clay-light);
 }
 
 .faq__intro--spa p {
