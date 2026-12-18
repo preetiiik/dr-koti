@@ -98,7 +98,7 @@ export default function Services() {
       </svg>
       <div className="container">
         <div className="section__head">
-          <Reveal as="p" className="eyebrow">{t("Our Services")}</Reveal>
+          <Reveal as="p" className="eyebrow">{t("Our Specialities")}</Reveal>
           <Reveal as="h2" delay=".05s">{t("Ayurvedic care for ")}<em>{t("every stage")}</em>{t(" of life")}</Reveal>
           <Reveal as="p" delay=".1s">{t("Choose an age group to see the areas we care for. Dr. Koti assesses each patient personally before recommending treatment.")}</Reveal>
         </div>

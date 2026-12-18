@@ -3812,3 +3812,72 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
   .hero--heritage .hero__service-content .lead { max-width: 100%; }
 }
 
+
+.youtube-play { fill: var(--surface); }
+.hero__social .youtube-play { fill: #ff0000; }
+
+/* Keep the desktop artwork in view even when the hero copy is taller. */
+@media (min-width: 901px) {
+  .hero--heritage .hero__visual {
+    align-self: start;
+    width: min(100%, 540px, calc(90vh - 180px));
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 981px) {
+  .hero--carousel { padding-top: 24px; padding-bottom: 65px; }
+  .hero--heritage .hero__title {
+    font-size: clamp(2.5rem, 7vh, 4.3rem);
+    line-height: 1.02;
+    margin-bottom: 14px;
+  }
+  .hero__principle { margin-bottom: 12px; }
+  .hero__principle-phrase { font-size: clamp(1.1rem, 2.5vh, 1.55rem); }
+  .hero__principle-divider { margin-top: 8px; }
+  .hero--heritage .lead { font-size: clamp(.9rem, 1.8vh, 1.1rem); line-height: 1.45; }
+  .hero--heritage .hero__actions { margin-top: 18px; }
+  .hero--heritage .btn--lg { min-height: 50px; }
+}
+
+@media (min-width: 981px) {
+  .hero--service-slide { min-height: 0; }
+  .hero__slide-image {
+    background-color: #f8ecd5;
+    background-size: auto 100%;
+    background-repeat: no-repeat;
+    background-position: right center;
+  }
+  .hero__eyebrow { margin-bottom: 10px; }
+  .hero--heritage .hero__service-content .hero__title {
+    font-size: clamp(2rem, 5.5vh, 3.7rem);
+    line-height: 1.05;
+    margin-bottom: 12px;
+  }
+  .hero--heritage .hero__service-content .lead { font-size: clamp(.9rem, 1.8vh, 1rem); line-height: 1.45; }
+  .hero__tags { margin-top: 12px; }
+  .hero--heritage .hero__service-content .hero__actions { margin-top: 14px; }
+  .hero__trust { margin-top: 10px; }
+}
+
+@media (min-width: 981px) {
+  .hero__copy .hero__title .line { display: inline; }
+  .hero__copy .hero__title .line:nth-child(2)::after { content: "\a"; white-space: pre; }
+  .hero__copy .hero__title .line:nth-child(1)::after,
+  .hero__copy .hero__title .line:nth-child(3)::after { content: " "; white-space: pre; }
+}
+
+@media (min-width: 981px) {
+  .hero__copy .hero__title { margin-bottom: 22px; }
+  .hero__copy .hero__principle { margin-bottom: 20px; }
+  .hero--heritage .hero__copy .lead { font-size: calc(clamp(.9rem, 1.8vh, 1.1rem) + 2px); }
+  .hero--heritage .hero__copy .hero__actions { margin-top: 24px; }
+}
+
+@media (min-width: 981px) {
+  .hero--heritage .hero__service-content .hero__title { margin-bottom: 22px; }
+  .hero--heritage .hero__service-content .lead { font-size: calc(clamp(.9rem, 1.8vh, 1.1rem) + 2px); }
+  .hero__tags { margin-top: 20px; }
+  .hero--heritage .hero__service-content .hero__actions { margin-top: 24px; }
+}
+
