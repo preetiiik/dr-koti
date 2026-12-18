@@ -3495,16 +3495,6 @@ html:lang(kn) .eyebrow, html:lang(hi) .eyebrow, html:lang(kn) .service__tag, htm
   letter-spacing: .02em;
 }
 
-html:lang(kn) .hero--heritage .hero__title, html:lang(hi) .hero--heritage .hero__title {
-  font-size: clamp(2.5rem, 4.1vw, 4.1rem);
-  line-height: 1.45;
-  letter-spacing: -.02em;
-}
-
-html:lang(kn) .hero--heritage .hero__title em, html:lang(hi) .hero--heritage .hero__title em {
-  font-style: normal;
-}
-
 html:lang(kn) .hero--heritage .hero__actions, html:lang(hi) .hero--heritage .hero__actions {
   flex-wrap: wrap;
 }
@@ -3725,9 +3715,6 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
     flex-shrink: 0;
     padding: 10px 9px;
   }
-  html:lang(kn) .hero--heritage .hero__title, html:lang(hi) .hero--heritage .hero__title {
-    font-size: clamp(2rem, 8.5vw, 3rem);
-  }
 }
 
 @media (max-width: 380px) {
@@ -3931,3 +3918,6 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
   .hero--carousel { min-height: max(0px, calc(100svh - var(--hero-header-height, 150px))); padding-bottom: 76px; }
   .hero__controls { bottom: 16px; }
 }
+
+/* Allow Kannada and Hindi glyphs to extend beyond the animated line box. */
+html:lang(kn) .hero__title .line, html:lang(hi) .hero__title .line { overflow: visible; }
