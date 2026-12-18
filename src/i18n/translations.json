@@ -1,5 +1,8 @@
 {
-  "Back to Specialities": { "kn": "???????????? ?????????", "hi": "????????? ?? ???? ????" },
+  "Back to Specialities": {
+    "kn": "ವಿಶೇಷತೆಗಳಿಗೆ ಹಿಂತಿರುಗಿ",
+    "hi": "विशेषताओं पर वापस जाएं"
+  },
   "Website language": {
     "kn": "ವೆಬ್‌ಸೈಟ್ ಭಾಷೆ",
     "hi": "वेबसाइट की भाषा"
@@ -259,6 +262,10 @@
   "Our Specialities": {
     "kn": "ನಮ್ಮ ವಿಶೇಷತೆಗಳು",
     "hi": "हमारी विशेषताएँ"
+  },
+    "Specialities": {
+    "kn": "ವಿಶೇಷತೆಗಳು",
+    "hi": "विशेषताएँ"
   },
   "Ayurvedic care for": {
     "kn": "ಆಯುರ್ವೇದ ಆರೈಕೆ",
@@ -1111,5 +1118,1817 @@
   "Monday to Saturday: 11 AM–3 PM, 5 PM–8 PM. Sunday: By Appointment.": {
     "kn": "ಸೋಮವಾರದಿಂದ ಶನಿವಾರದವರೆಗೆ: ಬೆಳಗ್ಗೆ 11 ರಿಂದ ಸಂಜೆ 3, ಸಂಜೆ 5 ರಿಂದ ರಾತ್ರಿ 8. ಭಾನುವಾರ: ಮುಂಗಡ ಸಮಯದ ಮೂಲಕ.",
     "hi": "सोमवार से शनिवार: सुबह 11 से शाम 3 बजे, शाम 5 से रात 8 बजे। रविवार: अपॉइंटमेंट से।"
+  },
+  "Abdominal bloating": {
+    "kn": "ಹೊಟ್ಟೆ ಉಬ್ಬುವುದು",
+    "hi": "पेट फूलना"
+  },
+  "Academic pressure and emotional stress": {
+    "kn": "ಶೈಕ್ಷಣಿಕ ಒತ್ತಡ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಒತ್ತಡ",
+    "hi": "शैक्षणिक दबाव और भावनात्मक तनाव"
+  },
+  "Acne and hair loss are common concerns among teenagers and young adults. Hormonal changes, genetic factors, nutritional deficiencies, stress and certain health conditions can contribute to skin breakouts, excessive hair fall and changes in hair density.": {
+    "kn": "ಮೊಡವೆ ಮತ್ತು ಕೂದಲು ಉದುರುವುದು ಹದಿಹರೆಯದವರು ಮತ್ತು ಯುವ ವಯಸ್ಕರಲ್ಲಿ ಸಾಮಾನ್ಯ ಕಾಳಜಿಯಾಗಿದೆ. ಹಾರ್ಮೋನುಗಳ ಬದಲಾವಣೆಗಳು, ಆನುವಂಶಿಕ ಅಂಶಗಳು, ಪೌಷ್ಟಿಕಾಂಶದ ಕೊರತೆಗಳು, ಒತ್ತಡ ಮತ್ತು ಕೆಲವು ಆರೋಗ್ಯ ಪರಿಸ್ಥಿತಿಗಳು ಚರ್ಮದ ಒಡೆಯುವಿಕೆ, ಅತಿಯಾದ ಕೂದಲು ಉದುರುವಿಕೆ ಮತ್ತು ಕೂದಲಿನ ಸಾಂದ್ರತೆಯ ಬದಲಾವಣೆಗಳಿಗೆ ಕಾರಣವಾಗಬಹುದು.",
+    "hi": "मुँहासे और बालों का झड़ना किशोरों और युवा वयस्कों के बीच आम चिंता का विषय है। हार्मोनल परिवर्तन, आनुवांशिक कारक, पोषक तत्वों की कमी, तनाव और कुछ स्वास्थ्य स्थितियाँ त्वचा पर दाने, अत्यधिक बाल झड़ने और बालों के घनत्व में परिवर्तन में योगदान कर सकती हैं।"
+  },
+  "Acne marks and scars": {
+    "kn": "ಮೊಡವೆ ಗುರುತುಗಳು ಮತ್ತು ಚರ್ಮವು",
+    "hi": "मुँहासे के निशान और निशान"
+  },
+  "Addressing contributing dietary and lifestyle factors": {
+    "kn": "ಕೊಡುಗೆ ನೀಡುವ ಆಹಾರ ಮತ್ತು ಜೀವನಶೈಲಿ ಅಂಶಗಳನ್ನು ತಿಳಿಸುವುದು",
+    "hi": "योगदान देने वाले आहार और जीवनशैली कारकों को संबोधित करना"
+  },
+  "Addressing contributing factors associated with excessive hair fall": {
+    "kn": "ಅತಿಯಾದ ಕೂದಲು ಉದುರುವಿಕೆಗೆ ಸಂಬಂಧಿಸಿದ ಕೊಡುಗೆ ಅಂಶಗಳನ್ನು ತಿಳಿಸುವುದು",
+    "hi": "अत्यधिक बालों के झड़ने से जुड़े कारकों को संबोधित करना"
+  },
+  "Addressing contributing lifestyle and dietary factors": {
+    "kn": "ಕೊಡುಗೆ ನೀಡುವ ಜೀವನಶೈಲಿ ಮತ್ತು ಆಹಾರದ ಅಂಶಗಳನ್ನು ತಿಳಿಸುವುದು",
+    "hi": "योगदान देने वाली जीवनशैली और आहार संबंधी कारकों को संबोधित करना"
+  },
+  "Age-Appropriate Care": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಆರೈಕೆ",
+    "hi": "आयु-उपयुक्त देखभाल"
+  },
+  "Age-appropriate nutritional recommendations to support overall health and development.": {
+    "kn": "ಒಟ್ಟಾರೆ ಆರೋಗ್ಯ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯನ್ನು ಬೆಂಬಲಿಸಲು ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಪೌಷ್ಟಿಕಾಂಶದ ಶಿಫಾರಸುಗಳು.",
+    "hi": "समग्र स्वास्थ्य और विकास का समर्थन करने के लिए आयु-उपयुक्त पोषण संबंधी सिफारिशें।"
+  },
+  "Age-appropriate nutritional recommendations.": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಪೌಷ್ಟಿಕಾಂಶದ ಶಿಫಾರಸುಗಳು.",
+    "hi": "आयु-उपयुक्त पोषण संबंधी सिफ़ारिशें।"
+  },
+  "Age-related degenerative changes": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಕ್ಷೀಣಗೊಳ್ಳುವ ಬದಲಾವಣೆಗಳು",
+    "hi": "उम्र से संबंधित अपक्षयी परिवर्तन"
+  },
+  "Age-related fertility changes": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಫಲವತ್ತತೆ ಬದಲಾವಣೆಗಳು",
+    "hi": "उम्र से संबंधित प्रजनन क्षमता में परिवर्तन"
+  },
+  "Agni": {
+    "kn": "ಅಗ್ನಿ",
+    "hi": "अग्नि"
+  },
+  "Assessing the suitability of Swarnabindu for children up to 16 years, with preparation, dosage and frequency determined individually in consultation with their paediatrician.": {
+    "kn": "16 ವರ್ಷದೊಳಗಿನ ಮಕ್ಕಳಿಗೆ ಸ್ವರ್ಣಬಿಂದುವಿನ ಸೂಕ್ತತೆಯನ್ನು ನಿರ್ಣಯಿಸುವುದು, ತಯಾರಿಕೆ, ಡೋಸೇಜ್ ಮತ್ತು ಆವರ್ತನವನ್ನು ಅವರ ಮಕ್ಕಳ ವೈದ್ಯರೊಂದಿಗೆ ಸಮಾಲೋಚಿಸಿ ಪ್ರತ್ಯೇಕವಾಗಿ ನಿರ್ಧರಿಸಲಾಗುತ್ತದೆ.",
+    "hi": "16 वर्ष तक के बच्चों के लिए स्वर्णबिंदु की उपयुक्तता का आकलन, तैयारी, खुराक और आवृत्ति के साथ उनके बाल रोग विशेषज्ञ के परामर्श से व्यक्तिगत रूप से निर्धारित किया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya the approach focuses on understanding the individual's health history, body constitution, dietary habits, lifestyle and underlying concerns to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ ವಿಧಾನವು ವ್ಯಕ್ತಿಯ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ, ಜೀವನಶೈಲಿ ಮತ್ತು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ಆಧಾರವಾಗಿರುವ ಕಾಳಜಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में दृष्टिकोण व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए व्यक्ति के स्वास्थ्य इतिहास, शारीरिक संरचना, आहार संबंधी आदतों, जीवनशैली और अंतर्निहित चिंताओं को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, Swarnabindu consultations are available for children up to 16 years of age, with personalised guidance based on the child's age, body constitution, health condition and developmental requirements.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಸ್ವರ್ಣಬಿಂದು ಸಮಾಲೋಚನೆಗಳು 16 ವರ್ಷ ವಯಸ್ಸಿನ ಮಕ್ಕಳಿಗೆ ಲಭ್ಯವಿದ್ದು, ಮಗುವಿನ ವಯಸ್ಸು, ದೇಹ ರಚನೆ, ಆರೋಗ್ಯ ಸ್ಥಿತಿ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯತೆಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ನೀಡಲಾಗುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, 16 वर्ष तक के बच्चों के लिए स्वर्णबिंदु परामर्श उपलब्ध हैं, जिसमें बच्चे की उम्र, शारीरिक संरचना, स्वास्थ्य स्थिति और विकास संबंधी आवश्यकताओं के आधार पर व्यक्तिगत मार्गदर्शन दिया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya, knee and joint pain management is a major area of focus, combining personalised Ayurvedic care with physiotherapy guidance, suitable exercises and lifestyle recommendations.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಮೊಣಕಾಲು ಮತ್ತು ಕೀಲು ನೋವು ನಿರ್ವಹಣೆಯು ಗಮನದ ಪ್ರಮುಖ ಕ್ಷೇತ್ರವಾಗಿದೆ, ಫಿಸಿಯೋಥೆರಪಿ ಮಾರ್ಗದರ್ಶನ, ಸೂಕ್ತವಾದ ವ್ಯಾಯಾಮಗಳು ಮತ್ತು ಜೀವನಶೈಲಿ ಶಿಫಾರಸುಗಳೊಂದಿಗೆ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆಯನ್ನು ಸಂಯೋಜಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, घुटने और जोड़ों के दर्द का प्रबंधन फोकस का एक प्रमुख क्षेत्र है, जिसमें फिजियोथेरेपी मार्गदर्शन, उपयुक्त व्यायाम और जीवनशैली की सिफारिशों के साथ व्यक्तिगत आयुर्वेदिक देखभाल का संयोजन किया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the approach focuses on understanding each individual's menstrual history, body constitution, dietary habits, lifestyle and underlying health concerns to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಈ ವಿಧಾನವು ಪ್ರತಿಯೊಬ್ಬ ವ್ಯಕ್ತಿಯ ಋತುಚಕ್ರದ ಇತಿಹಾಸ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ, ಜೀವನಶೈಲಿ ಮತ್ತು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ಆಧಾರವಾಗಿರುವ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, दृष्टिकोण व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए प्रत्येक व्यक्ति के मासिक धर्म के इतिहास, शारीरिक संरचना, आहार संबंधी आदतों, जीवन शैली और अंतर्निहित स्वास्थ्य चिंताओं को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits and respiratory concerns to provide personalised supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಈ ವಿಧಾನವು ಮಗುವಿನ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಉಸಿರಾಟದ ಕಾಳಜಿಯನ್ನು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಬೆಂಬಲ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ಗಮನಹರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, दृष्टिकोण व्यक्तिगत सहायक देखभाल प्रदान करने के लिए बच्चे के स्वास्थ्य इतिहास, शारीरिक संरचना, आहार संबंधी आदतों और श्वसन संबंधी चिंताओं को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits, sleep patterns and learning concerns to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಈ ವಿಧಾನವು ಮಗುವಿನ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ, ನಿದ್ರೆಯ ಮಾದರಿಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ಕಲಿಕೆಯ ಕಾಳಜಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए दृष्टिकोण बच्चे के स्वास्थ्य इतिहास, शारीरिक संरचना, आहार संबंधी आदतों, नींद के पैटर्न और सीखने की चिंताओं को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, blood sugar levels, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಬೆಂಬಲದ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ರೋಗಿಯ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆಯ ಮಟ್ಟಗಳು, ದೇಹದ ಸಂವಿಧಾನ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಜೀವನಶೈಲಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ವಿಧಾನವು ಕೇಂದ್ರೀಕರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए दृष्टिकोण रोगी के स्वास्थ्य इतिहास, रक्त शर्करा के स्तर, शारीरिक संरचना, आहार संबंधी आदतों और जीवनशैली को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, kidney stone size and location, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಈ ವಿಧಾನವು ರೋಗಿಯ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲಿನ ಗಾತ್ರ ಮತ್ತು ಸ್ಥಳ, ದೇಹದ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಜೀವನಶೈಲಿಯನ್ನು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯನ್ನು ಒದಗಿಸಲು ಗಮನಹರಿಸುತ್ತದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए दृष्टिकोण रोगी के स्वास्थ्य इतिहास, गुर्दे की पथरी के आकार और स्थान, शरीर के गठन, आहार की आदतों और जीवन शैली को समझने पर केंद्रित है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the focus is on providing private, respectful and personalised Ayurvedic guidance to couples by understanding their individual health history, reproductive concerns and lifestyle.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ದಂಪತಿಗಳಿಗೆ ಅವರ ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಇತಿಹಾಸ, ಸಂತಾನೋತ್ಪತ್ತಿ ಕಾಳಜಿ ಮತ್ತು ಜೀವನಶೈಲಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ ಮೂಲಕ ಖಾಸಗಿ, ಗೌರವಾನ್ವಿತ ಮತ್ತು ವೈಯಕ್ತೀಕರಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವತ್ತ ಗಮನಹರಿಸಲಾಗಿದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, जोड़ों को उनके व्यक्तिगत स्वास्थ्य इतिहास, प्रजनन संबंधी चिंताओं और जीवनशैली को समझकर निजी, सम्मानजनक और व्यक्तिगत आयुर्वेदिक मार्गदर्शन प्रदान करने पर ध्यान केंद्रित किया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the focus is on understanding each baby's health condition, birth history, feeding patterns and developmental needs through personalised Ayurvedic guidance alongside essential paediatric care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ಪ್ರತಿ ಮಗುವಿನ ಆರೋಗ್ಯ ಸ್ಥಿತಿ, ಜನ್ಮ ಇತಿಹಾಸ, ಆಹಾರದ ಮಾದರಿಗಳು ಮತ್ತು ಅಗತ್ಯ ಮಕ್ಕಳ ಆರೈಕೆಯ ಜೊತೆಗೆ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನದ ಮೂಲಕ ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಗಮನಹರಿಸಲಾಗಿದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, आवश्यक बाल चिकित्सा देखभाल के साथ-साथ व्यक्तिगत आयुर्वेदिक मार्गदर्शन के माध्यम से प्रत्येक बच्चे की स्वास्थ्य स्थिति, जन्म इतिहास, भोजन पैटर्न और विकासात्मक आवश्यकताओं को समझने पर ध्यान केंद्रित किया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the focus is on understanding each child's physical, mental and developmental needs through personalised Ayurvedic guidance and supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಪೋಷಕ ಆರೈಕೆಯ ಮೂಲಕ ಪ್ರತಿ ಮಗುವಿನ ದೈಹಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಲಾಗಿದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक देखभाल के माध्यम से प्रत्येक बच्चे की शारीरिक, मानसिक और विकासात्मक आवश्यकताओं को समझने पर ध्यान केंद्रित किया जाता है।"
+  },
+  "At Dr. Koti Ayurvedalaya, the focus is on understanding the patient's thyroid condition, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.": {
+    "kn": "ಡಾ. ಕೋಟಿ ಆಯುರ್ವೇದಾಲಯದಲ್ಲಿ, ರೋಗಿಯ ಥೈರಾಯ್ಡ್ ಸ್ಥಿತಿ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಜೀವನಶೈಲಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ವೈಯಕ್ತಿಕ ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುವತ್ತ ಗಮನ ಹರಿಸಲಾಗಿದೆ.",
+    "hi": "डॉ. कोटि आयुर्वेदालय में, व्यक्तिगत आयुर्वेदिक सहायक देखभाल प्रदान करने के लिए रोगी की थायरॉयड स्थिति, शारीरिक संरचना, आहार संबंधी आदतों और जीवनशैली को समझने पर ध्यान केंद्रित किया जाता है।"
+  },
+  "Attention-related difficulties": {
+    "kn": "ಗಮನಕ್ಕೆ ಸಂಬಂಧಿಸಿದ ತೊಂದರೆಗಳು",
+    "hi": "ध्यान संबंधी कठिनाइयाँ"
+  },
+  "Autoimmune thyroid conditions": {
+    "kn": "ಆಟೋಇಮ್ಯೂನ್ ಥೈರಾಯ್ಡ್ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "ऑटोइम्यून थायराइड की स्थिति"
+  },
+  "Ayurvedic Perspective": {
+    "kn": "ಆಯುರ್ವೇದ ದೃಷ್ಟಿಕೋನ",
+    "hi": "आयुर्वेदिक परिप्रेक्ष्य"
+  },
+  "Bala": {
+    "kn": "ಬಲ",
+    "hi": "बल"
+  },
+  "Blackheads and whiteheads": {
+    "kn": "ಬ್ಲ್ಯಾಕ್ ಹೆಡ್ಸ್ ಮತ್ತು ವೈಟ್ ಹೆಡ್ಸ್",
+    "hi": "ब्लैकहेड्स और व्हाइटहेड्स"
+  },
+  "Blocked fallopian tubes": {
+    "kn": "ಫಾಲೋಪಿಯನ್ ಟ್ಯೂಬ್‌ಗಳನ್ನು ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ",
+    "hi": "फैलोपियन ट्यूब अवरुद्ध होना"
+  },
+  "Blood in the urine": {
+    "kn": "ಮೂತ್ರದಲ್ಲಿ ರಕ್ತ",
+    "hi": "पेशाब में खून आना"
+  },
+  "Blurred vision": {
+    "kn": "ಮಂದ ದೃಷ್ಟಿ",
+    "hi": "धुंधली दृष्टि"
+  },
+  "Burning sensation during urination": {
+    "kn": "ಮೂತ್ರ ವಿಸರ್ಜನೆಯ ಸಮಯದಲ್ಲಿ ಸುಡುವ ಸಂವೇದನೆ",
+    "hi": "पेशाब के दौरान जलन होना"
+  },
+  "Certain dietary habits and medical conditions": {
+    "kn": "ಕೆಲವು ಆಹಾರ ಪದ್ಧತಿಗಳು ಮತ್ತು ವೈದ್ಯಕೀಯ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "कुछ आहार संबंधी आदतें और चिकित्सीय स्थितियाँ"
+  },
+  "Certain lifestyle and underlying health conditions": {
+    "kn": "ಕೆಲವು ಜೀವನಶೈಲಿ ಮತ್ತು ಆಧಾರವಾಗಿರುವ ಆರೋಗ್ಯ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "निश्चित जीवनशैली और अंतर्निहित स्वास्थ्य स्थितियाँ"
+  },
+  "Certain medications": {
+    "kn": "ಕೆಲವು ಔಷಧಿಗಳು",
+    "hi": "कुछ दवाएँ"
+  },
+  "Certain metabolic disorders": {
+    "kn": "ಕೆಲವು ಚಯಾಪಚಯ ಅಸ್ವಸ್ಥತೆಗಳು",
+    "hi": "कुछ चयापचय संबंधी विकार"
+  },
+  "Children experiencing difficulty breathing, unusually rapid breathing, bluish lips or severe weakness should receive immediate medical attention. Ayurvedic supportive care should not replace necessary paediatric treatment or prescribed medicines.": {
+    "kn": "ಉಸಿರಾಟದ ತೊಂದರೆ, ಅಸಾಧಾರಣ ವೇಗದ ಉಸಿರಾಟ, ನೀಲಿ ತುಟಿಗಳು ಅಥವಾ ತೀವ್ರ ದೌರ್ಬಲ್ಯವನ್ನು ಅನುಭವಿಸುವ ಮಕ್ಕಳು ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆ ಪಡೆಯಬೇಕು. ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯು ಅಗತ್ಯ ಮಕ್ಕಳ ಚಿಕಿತ್ಸೆ ಅಥವಾ ಸೂಚಿಸಿದ ಔಷಧಿಗಳನ್ನು ಬದಲಿಸಬಾರದು.",
+    "hi": "जिन बच्चों को सांस लेने में कठिनाई, असामान्य रूप से तेजी से सांस लेना, होठों का नीला पड़ना या गंभीर कमजोरी महसूस हो रही है, उन्हें तत्काल चिकित्सा सहायता मिलनी चाहिए। आयुर्वेदिक सहायक देखभाल को आवश्यक बाल चिकित्सा उपचार या निर्धारित दवाओं का स्थान नहीं लेना चाहिए।"
+  },
+  "Cloudy or foul-smelling urine": {
+    "kn": "ಮೋಡ ಅಥವಾ ದುರ್ವಾಸನೆಯ ಮೂತ್ರ",
+    "hi": "बादलयुक्त या दुर्गंधयुक्त मूत्र"
+  },
+  "Common Health Concerns": {
+    "kn": "ಸಾಮಾನ್ಯ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳು",
+    "hi": "सामान्य स्वास्थ्य संबंधी चिंताएँ"
+  },
+  "Common Signs and Concerns": {
+    "kn": "ಸಾಮಾನ್ಯ ಚಿಹ್ನೆಗಳು ಮತ್ತು ಕಾಳಜಿಗಳು",
+    "hi": "सामान्य संकेत और चिंताएँ"
+  },
+  "Common Symptoms": {
+    "kn": "ಸಾಮಾನ್ಯ ರೋಗಲಕ್ಷಣಗಳು",
+    "hi": "सामान्य लक्षण"
+  },
+  "Compassionate care and personalised guidance throughout your fertility journey.": {
+    "kn": "ನಿಮ್ಮ ಫಲವತ್ತತೆ ಪ್ರಯಾಣದ ಉದ್ದಕ್ಕೂ ಸಹಾನುಭೂತಿಯ ಆರೈಕೆ ಮತ್ತು ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಮಾರ್ಗದರ್ಶನ.",
+    "hi": "आपकी प्रजनन यात्रा के दौरान दयालु देखभाल और व्यक्तिगत मार्गदर्शन।"
+  },
+  "Complications during pregnancy or birth": {
+    "kn": "ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಅಥವಾ ಹೆರಿಗೆಯ ಸಮಯದಲ್ಲಿ ತೊಡಕುಗಳು",
+    "hi": "गर्भावस्था या जन्म के दौरान जटिलताएँ"
+  },
+  "Constipation or digestive disturbances": {
+    "kn": "ಮಲಬದ್ಧತೆ ಅಥವಾ ಜೀರ್ಣಕಾರಿ ಅಡಚಣೆಗಳು",
+    "hi": "कब्ज या पाचन संबंधी गड़बड़ी"
+  },
+  "Consult Dr. Manjunath Koti for Ayurvedic guidance based on your individual condition and diagnostic reports.": {
+    "kn": "ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಸ್ಥಿತಿ ಮತ್ತು ರೋಗನಿರ್ಣಯದ ವರದಿಗಳ ಆಧಾರದ ಮೇಲೆ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपनी व्यक्तिगत स्थिति और नैदानिक ​​रिपोर्ट के आधार पर आयुर्वेदिक मार्गदर्शन के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for individualised guidance on thyroid-related concerns.": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಸಂಬಂಧಿತ ಕಾಳಜಿಗಳ ಬಗ್ಗೆ ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "थायराइड संबंधी चिंताओं पर व्यक्तिगत मार्गदर्शन के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic care and physiotherapy guidance.": {
+    "kn": "ವೈಯಕ್ತೀಕರಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ ಮತ್ತು ಭೌತಚಿಕಿತ್ಸೆಯ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "व्यक्तिगत आयुर्वेदिक देखभाल और फिजियोथेरेपी मार्गदर्शन के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic guidance and supportive care for your child's growth and development.": {
+    "kn": "ನಿಮ್ಮ ಮಗುವಿನ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಳವಣಿಗೆಗೆ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಪೋಷಕ ಆರೈಕೆಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपने बच्चे की वृद्धि और विकास के लिए व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक देखभाल के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic guidance and supportive care for your menstrual health concerns.": {
+    "kn": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ನಿಮ್ಮ ಋತುಚಕ್ರದ ಆರೋಗ್ಯ ಕಾಳಜಿಗಾಗಿ ಬೆಂಬಲ ಆರೈಕೆಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपने मासिक धर्म संबंधी स्वास्थ्य संबंधी चिंताओं के लिए व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक देखभाल के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic guidance and supportive care for your skin and hair concerns.": {
+    "kn": "ವೈಯಕ್ತೀಕರಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ನಿಮ್ಮ ಚರ್ಮ ಮತ್ತು ಕೂದಲಿನ ಕಾಳಜಿಗಾಗಿ ಪೋಷಕ ಆರೈಕೆಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपनी त्वचा और बालों की चिंताओं के लिए व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक देखभाल के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic guidance and supportive developmental care.": {
+    "kn": "ವೈಯಕ್ತೀಕರಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಬೆಂಬಲ ಅಭಿವೃದ್ಧಿ ಆರೈಕೆಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक विकासात्मक देखभाल के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised Ayurvedic guidance and supportive diabetes management.": {
+    "kn": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಬೆಂಬಲಿತ ಮಧುಮೇಹ ನಿರ್ವಹಣೆಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "व्यक्तिगत आयुर्वेदिक मार्गदर्शन और सहायक मधुमेह प्रबंधन के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for personalised guidance on your child's memory, concentration and learning concerns.": {
+    "kn": "ನಿಮ್ಮ ಮಗುವಿನ ಸ್ಮರಣಶಕ್ತಿ, ಏಕಾಗ್ರತೆ ಮತ್ತು ಕಲಿಕೆಯ ಕಾಳಜಿಗಳ ಕುರಿತು ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನಕ್ಕಾಗಿ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपने बच्चे की याददाश्त, एकाग्रता और सीखने की चिंताओं पर व्यक्तिगत मार्गदर्शन के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti for private and respectful Ayurvedic supportive care for fertility-related concerns.": {
+    "kn": "ಖಾಸಗಿ ಮತ್ತು ಗೌರವಾನ್ವಿತ ಆಯುರ್ವೇದ ಬೆಂಬಲದ ಆರೈಕೆಗಾಗಿ ಸಂತಾನಶಕ್ತಿ-ಸಂಬಂಧಿತ ಕಾಳಜಿಗಾಗಿ ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "प्रजनन संबंधी चिंताओं के लिए निजी और सम्मानजनक आयुर्वेदिक सहायक देखभाल के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Consult Dr. Manjunath Koti to understand the suitability of Swarnabindu for your child's individual health requirements.": {
+    "kn": "ನಿಮ್ಮ ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಅಗತ್ಯತೆಗಳಿಗೆ ಸ್ವರ್ಣಬಿಂದುವಿನ ಸೂಕ್ತತೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "hi": "अपने बच्चे की व्यक्तिगत स्वास्थ्य आवश्यकताओं के लिए स्वर्णबिंदु की उपयुक्तता को समझने के लिए डॉ. मंजूनाथ कोटि से परामर्श लें।"
+  },
+  "Couples should seek fertility assessment after 12 months of unsuccessful attempts to conceive, or after six months if the female partner is aged 35 or above. Earlier assessment is recommended for known reproductive health concerns, irregular periods or previous fertility-related conditions.": {
+    "kn": "12 ತಿಂಗಳ ವಿಫಲ ಪ್ರಯತ್ನಗಳ ನಂತರ ದಂಪತಿಗಳು ಫಲವತ್ತತೆಯ ಮೌಲ್ಯಮಾಪನವನ್ನು ಪಡೆಯಬೇಕು ಅಥವಾ ಆರು ತಿಂಗಳ ನಂತರ ಸ್ತ್ರೀ ಪಾಲುದಾರರು 35 ಅಥವಾ ಅದಕ್ಕಿಂತ ಹೆಚ್ಚಿನ ವಯಸ್ಸಿನವರಾಗಿದ್ದರೆ. ತಿಳಿದಿರುವ ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳು, ಅನಿಯಮಿತ ಅವಧಿಗಳು ಅಥವಾ ಹಿಂದಿನ ಫಲವತ್ತತೆಗೆ ಸಂಬಂಧಿಸಿದ ಪರಿಸ್ಥಿತಿಗಳಿಗೆ ಹಿಂದಿನ ಮೌಲ್ಯಮಾಪನವನ್ನು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ.",
+    "hi": "गर्भधारण के असफल प्रयासों के 12 महीनों के बाद, या यदि महिला साथी की उम्र 35 वर्ष या उससे अधिक है, तो छह महीने के बाद जोड़ों को प्रजनन क्षमता का मूल्यांकन कराना चाहिए। ज्ञात प्रजनन स्वास्थ्य चिंताओं, अनियमित मासिक धर्म या पिछली प्रजनन संबंधी स्थितियों के लिए पहले मूल्यांकन की सिफारिश की जाती है।"
+  },
+  "Dandruff and scalp-related concerns": {
+    "kn": "ಡ್ಯಾಂಡ್ರಫ್ ಮತ್ತು ನೆತ್ತಿಯ ಸಂಬಂಧಿತ ಕಾಳಜಿ",
+    "hi": "डैंड्रफ और स्कैल्प संबंधी चिंताएं"
+  },
+  "Delayed age-appropriate developmental milestones": {
+    "kn": "ವಿಳಂಬಿತ ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಬೆಳವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳು",
+    "hi": "आयु-उपयुक्त विकासात्मक मील के पत्थर में देरी"
+  },
+  "Delayed developmental milestones": {
+    "kn": "ವಿಳಂಬಿತ ಅಭಿವೃದ್ಧಿ ಮೈಲಿಗಲ್ಲುಗಳು",
+    "hi": "विलंबित विकासात्मक मील के पत्थर"
+  },
+  "Delayed or missed periods": {
+    "kn": "ತಡವಾದ ಅಥವಾ ತಪ್ಪಿದ ಅವಧಿಗಳು",
+    "hi": "मासिक धर्म में देरी या चूक होना"
+  },
+  "Delayed sitting, crawling or walking": {
+    "kn": "ತಡವಾಗಿ ಕುಳಿತುಕೊಳ್ಳುವುದು, ತೆವಳುವುದು ಅಥವಾ ನಡೆಯುವುದು",
+    "hi": "देर से बैठना, रेंगना या चलना"
+  },
+  "Delayed speech and language development": {
+    "kn": "ವಿಳಂಬವಾದ ಮಾತು ಮತ್ತು ಭಾಷಾ ಬೆಳವಣಿಗೆ",
+    "hi": "विलंबित भाषण और भाषा विकास"
+  },
+  "Developing immune system": {
+    "kn": "ಪ್ರತಿರಕ್ಷಣಾ ವ್ಯವಸ್ಥೆಯನ್ನು ಅಭಿವೃದ್ಧಿಪಡಿಸುವುದು",
+    "hi": "प्रतिरक्षा प्रणाली का विकास करना"
+  },
+  "Developmental Delays in Children": {
+    "kn": "ಮಕ್ಕಳಲ್ಲಿ ಬೆಳವಣಿಗೆಯ ವಿಳಂಬಗಳು",
+    "hi": "बच्चों में विकास संबंधी देरी"
+  },
+  "Developmental delays occur when a child takes longer than expected to achieve age-appropriate milestones in movement, speech, learning, social interaction or everyday activities. Every child develops at their own pace; however, delays in achieving important milestones require timely assessment and individual attention.": {
+    "kn": "ಚಲನೆ, ಮಾತು, ಕಲಿಕೆ, ಸಾಮಾಜಿಕ ಸಂವಹನ ಅಥವಾ ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳಲ್ಲಿ ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಸಾಧಿಸಲು ಮಗುವಿನ ನಿರೀಕ್ಷೆಗಿಂತ ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಂಡಾಗ ಬೆಳವಣಿಗೆಯ ವಿಳಂಬಗಳು ಸಂಭವಿಸುತ್ತವೆ. ಪ್ರತಿ ಮಗು ತನ್ನದೇ ಆದ ವೇಗದಲ್ಲಿ ಬೆಳವಣಿಗೆಯಾಗುತ್ತದೆ; ಆದಾಗ್ಯೂ, ಪ್ರಮುಖ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಸಾಧಿಸುವಲ್ಲಿನ ವಿಳಂಬಗಳಿಗೆ ಸಮಯೋಚಿತ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ವೈಯಕ್ತಿಕ ಗಮನದ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "विकासात्मक देरी तब होती है जब किसी बच्चे को गतिविधि, भाषण, सीखने, सामाजिक संपर्क या रोजमर्रा की गतिविधियों में उम्र-उपयुक्त मील के पत्थर हासिल करने में अपेक्षा से अधिक समय लगता है। प्रत्येक बच्चा अपनी गति से विकसित होता है; हालाँकि, महत्वपूर्ण मील के पत्थर हासिल करने में देरी के लिए समय पर मूल्यांकन और व्यक्तिगत ध्यान देने की आवश्यकता होती है।"
+  },
+  "Diabetes is a chronic health condition that occurs when the body does not produce sufficient insulin or cannot effectively utilise the insulin it produces, resulting in elevated blood sugar levels. Effective diabetes management requires proper nutrition, regular monitoring, appropriate treatment and consistent lifestyle habits.": {
+    "kn": "ಮಧುಮೇಹವು ದೀರ್ಘಕಾಲದ ಆರೋಗ್ಯ ಸ್ಥಿತಿಯಾಗಿದ್ದು, ದೇಹವು ಸಾಕಷ್ಟು ಇನ್ಸುಲಿನ್ ಅನ್ನು ಉತ್ಪಾದಿಸದಿದ್ದಾಗ ಅಥವಾ ಅದು ಉತ್ಪಾದಿಸುವ ಇನ್ಸುಲಿನ್ ಅನ್ನು ಪರಿಣಾಮಕಾರಿಯಾಗಿ ಬಳಸಿಕೊಳ್ಳಲು ಸಾಧ್ಯವಾಗದಿದ್ದಾಗ, ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆಯ ಮಟ್ಟವು ಹೆಚ್ಚಾಗುತ್ತದೆ. ಪರಿಣಾಮಕಾರಿ ಮಧುಮೇಹ ನಿರ್ವಹಣೆಗೆ ಸರಿಯಾದ ಪೋಷಣೆ, ನಿಯಮಿತ ಮೇಲ್ವಿಚಾರಣೆ, ಸೂಕ್ತ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಸ್ಥಿರವಾದ ಜೀವನಶೈಲಿ ಅಭ್ಯಾಸಗಳು ಅಗತ್ಯ.",
+    "hi": "मधुमेह एक दीर्घकालिक स्वास्थ्य स्थिति है जो तब होती है जब शरीर पर्याप्त इंसुलिन का उत्पादन नहीं करता है या उत्पादित इंसुलिन का प्रभावी ढंग से उपयोग नहीं कर पाता है, जिसके परिणामस्वरूप रक्त शर्करा का स्तर बढ़ जाता है। प्रभावी मधुमेह प्रबंधन के लिए उचित पोषण, नियमित निगरानी, ​​उचित उपचार और लगातार जीवनशैली की आदतों की आवश्यकता होती है।"
+  },
+  "Diabetes requires ongoing monitoring and appropriate medical treatment. Ayurvedic supportive care should complement prescribed diabetes treatment, and changes to insulin or other medicines should be made only under medical supervision.": {
+    "kn": "ಮಧುಮೇಹಕ್ಕೆ ನಿರಂತರ ಮೇಲ್ವಿಚಾರಣೆ ಮತ್ತು ಸೂಕ್ತ ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆ ಅಗತ್ಯವಿರುತ್ತದೆ. ಆಯುರ್ವೇದ ಬೆಂಬಲಿತ ಆರೈಕೆಯು ಸೂಚಿಸಲಾದ ಮಧುಮೇಹ ಚಿಕಿತ್ಸೆಗೆ ಪೂರಕವಾಗಿರಬೇಕು ಮತ್ತು ಇನ್ಸುಲಿನ್ ಅಥವಾ ಇತರ ಔಷಧಿಗಳಿಗೆ ಬದಲಾವಣೆಗಳನ್ನು ವೈದ್ಯಕೀಯ ಮೇಲ್ವಿಚಾರಣೆಯಲ್ಲಿ ಮಾತ್ರ ಮಾಡಬೇಕು.",
+    "hi": "मधुमेह के लिए निरंतर निगरानी और उचित चिकित्सा उपचार की आवश्यकता होती है। आयुर्वेदिक सहायक देखभाल को निर्धारित मधुमेह उपचार का पूरक होना चाहिए, और इंसुलिन या अन्य दवाओं में परिवर्तन केवल चिकित्सकीय देखरेख में ही किया जाना चाहिए।"
+  },
+  "Dietary Guidance": {
+    "kn": "ಆಹಾರ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "आहार संबंधी मार्गदर्शन"
+  },
+  "Dietary and Lifestyle Guidance": {
+    "kn": "ಆಹಾರ ಮತ್ತು ಜೀವನಶೈಲಿ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "आहार एवं जीवन शैली मार्गदर्शन"
+  },
+  "Difficulty achieving pregnancy": {
+    "kn": "ಗರ್ಭಧಾರಣೆಯನ್ನು ಸಾಧಿಸಲು ತೊಂದರೆ",
+    "hi": "गर्भधारण करने में कठिनाई होना"
+  },
+  "Difficulty bending the knees": {
+    "kn": "ಮೊಣಕಾಲುಗಳನ್ನು ಬಗ್ಗಿಸುವಲ್ಲಿ ತೊಂದರೆ",
+    "hi": "घुटनों को मोड़ने में कठिनाई होना"
+  },
+  "Difficulty completing schoolwork": {
+    "kn": "ಶಾಲಾ ಕೆಲಸವನ್ನು ಪೂರ್ಣಗೊಳಿಸಲು ತೊಂದರೆ",
+    "hi": "स्कूल का काम पूरा करने में कठिनाई"
+  },
+  "Difficulty conceiving after a previous pregnancy": {
+    "kn": "ಹಿಂದಿನ ಗರ್ಭಧಾರಣೆಯ ನಂತರ ಗರ್ಭಿಣಿಯಾಗಲು ತೊಂದರೆ",
+    "hi": "पिछली गर्भावस्था के बाद गर्भधारण करने में कठिनाई"
+  },
+  "Difficulty concentrating": {
+    "kn": "ಕೇಂದ್ರೀಕರಿಸುವಲ್ಲಿ ತೊಂದರೆ",
+    "hi": "ध्यान केंद्रित करने में कठिनाई"
+  },
+  "Difficulty concentrating on studies": {
+    "kn": "ಅಧ್ಯಯನದ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸಲು ತೊಂದರೆ",
+    "hi": "पढ़ाई पर ध्यान केंद्रित करने में कठिनाई"
+  },
+  "Difficulty maintaining body temperature": {
+    "kn": "ದೇಹದ ಉಷ್ಣತೆಯನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಕಷ್ಟ",
+    "hi": "शरीर का तापमान बनाए रखने में कठिनाई"
+  },
+  "Difficulty passing urine": {
+    "kn": "ಮೂತ್ರ ವಿಸರ್ಜನೆಗೆ ತೊಂದರೆ",
+    "hi": "पेशाब करने में कठिनाई होना"
+  },
+  "Difficulty remembering lessons": {
+    "kn": "ಪಾಠಗಳನ್ನು ನೆನಪಿಟ್ಟುಕೊಳ್ಳುವುದು ಕಷ್ಟ",
+    "hi": "पाठ याद रखने में कठिनाई"
+  },
+  "Difficulty walking or climbing stairs": {
+    "kn": "ನಡೆಯಲು ಅಥವಾ ಮೆಟ್ಟಿಲುಗಳನ್ನು ಹತ್ತಲು ತೊಂದರೆ",
+    "hi": "चलने या सीढ़ियाँ चढ़ने में कठिनाई"
+  },
+  "Difficulty with learning and understanding": {
+    "kn": "ಕಲಿಕೆ ಮತ್ತು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವಲ್ಲಿ ತೊಂದರೆ",
+    "hi": "सीखने और समझने में कठिनाई"
+  },
+  "Difficulty with memory, concentration and learning can affect a child's academic performance, confidence and everyday activities. While every child has a different learning pace, persistent difficulties in attention, understanding and remembering information require proper assessment and individual attention.": {
+    "kn": "ಜ್ಞಾಪಕಶಕ್ತಿ, ಏಕಾಗ್ರತೆ ಮತ್ತು ಕಲಿಕೆಯಲ್ಲಿನ ತೊಂದರೆಯು ಮಗುವಿನ ಶೈಕ್ಷಣಿಕ ಸಾಧನೆ, ಆತ್ಮವಿಶ್ವಾಸ ಮತ್ತು ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು. ಪ್ರತಿ ಮಗುವೂ ವಿಭಿನ್ನ ಕಲಿಕೆಯ ವೇಗವನ್ನು ಹೊಂದಿದ್ದರೂ, ಗಮನ, ತಿಳುವಳಿಕೆ ಮತ್ತು ಮಾಹಿತಿಯನ್ನು ನೆನಪಿನಲ್ಲಿಟ್ಟುಕೊಳ್ಳುವಲ್ಲಿ ನಿರಂತರ ತೊಂದರೆಗಳು ಸರಿಯಾದ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ವೈಯಕ್ತಿಕ ಗಮನವನ್ನು ಬಯಸುತ್ತವೆ.",
+    "hi": "याददाश्त, एकाग्रता और सीखने में कठिनाई बच्चे के शैक्षणिक प्रदर्शन, आत्मविश्वास और रोजमर्रा की गतिविधियों को प्रभावित कर सकती है। जबकि प्रत्येक बच्चे की सीखने की गति अलग-अलग होती है, ध्यान देने, समझने और जानकारी को याद रखने में लगातार कठिनाइयों के लिए उचित मूल्यांकन और व्यक्तिगत ध्यान की आवश्यकता होती है।"
+  },
+  "Difficulty with physical coordination": {
+    "kn": "ದೈಹಿಕ ಸಮನ್ವಯದಲ್ಲಿ ತೊಂದರೆ",
+    "hi": "शारीरिक समन्वय में कठिनाई"
+  },
+  "Difficulty with social interaction": {
+    "kn": "ಸಾಮಾಜಿಕ ಸಂವಹನದಲ್ಲಿ ತೊಂದರೆ",
+    "hi": "सामाजिक संपर्क में कठिनाई"
+  },
+  "Digestive Health": {
+    "kn": "ಜೀರ್ಣಕಾರಿ ಆರೋಗ್ಯ",
+    "hi": "पाचन स्वास्थ्य"
+  },
+  "Digestive and metabolic function.": {
+    "kn": "ಜೀರ್ಣಕಾರಿ ಮತ್ತು ಚಯಾಪಚಯ ಕ್ರಿಯೆ.",
+    "hi": "पाचन और चयापचय कार्य."
+  },
+  "Digestive concerns": {
+    "kn": "ಜೀರ್ಣಕಾರಿ ಕಾಳಜಿ",
+    "hi": "पाचन संबंधी चिंताएँ"
+  },
+  "Digestive difficulties": {
+    "kn": "ಜೀರ್ಣಕಾರಿ ತೊಂದರೆಗಳು",
+    "hi": "पाचन संबंधी कठिनाइयाँ"
+  },
+  "Disturbed sleep due to coughing": {
+    "kn": "ಕೆಮ್ಮುವಿಕೆಯಿಂದಾಗಿ ನಿದ್ರೆಗೆ ತೊಂದರೆಯಾಗುತ್ತದೆ",
+    "hi": "खांसी के कारण नींद में खलल"
+  },
+  "Dry or itchy scalp": {
+    "kn": "ಒಣ ಅಥವಾ ತುರಿಕೆ ನೆತ್ತಿ",
+    "hi": "सूखी या खुजलीदार खोपड़ी"
+  },
+  "Dust, pollution and environmental allergens": {
+    "kn": "ಧೂಳು, ಮಾಲಿನ್ಯ ಮತ್ತು ಪರಿಸರ ಅಲರ್ಜಿನ್",
+    "hi": "धूल, प्रदूषण और पर्यावरणीय एलर्जी"
+  },
+  "Early assessment and timely intervention help identify underlying concerns and provide appropriate support for the child's overall growth and development.": {
+    "kn": "ಆರಂಭಿಕ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಸಮಯೋಚಿತ ಹಸ್ತಕ್ಷೇಪವು ಆಧಾರವಾಗಿರುವ ಕಾಳಜಿಗಳನ್ನು ಗುರುತಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ ಮತ್ತು ಮಗುವಿನ ಒಟ್ಟಾರೆ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಳವಣಿಗೆಗೆ ಸೂಕ್ತ ಬೆಂಬಲವನ್ನು ನೀಡುತ್ತದೆ.",
+    "hi": "प्रारंभिक मूल्यांकन और समय पर हस्तक्षेप अंतर्निहित चिंताओं की पहचान करने और बच्चे के समग्र विकास के लिए उचित सहायता प्रदान करने में मदद करता है।"
+  },
+  "Early assessment helps identify the underlying causes and determine appropriate care. Dermatological evaluation may also be necessary, particularly for severe acne or sudden hair loss.": {
+    "kn": "ಆರಂಭಿಕ ಮೌಲ್ಯಮಾಪನವು ಆಧಾರವಾಗಿರುವ ಕಾರಣಗಳನ್ನು ಗುರುತಿಸಲು ಮತ್ತು ಸರಿಯಾದ ಕಾಳಜಿಯನ್ನು ನಿರ್ಧರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ವಿಶೇಷವಾಗಿ ತೀವ್ರವಾದ ಮೊಡವೆ ಅಥವಾ ಹಠಾತ್ ಕೂದಲು ಉದುರುವಿಕೆಗೆ ಚರ್ಮರೋಗದ ಮೌಲ್ಯಮಾಪನವೂ ಅಗತ್ಯವಾಗಬಹುದು.",
+    "hi": "प्रारंभिक मूल्यांकन अंतर्निहित कारणों की पहचान करने और उचित देखभाल निर्धारित करने में मदद करता है। त्वचाविज्ञान मूल्यांकन भी आवश्यक हो सकता है, विशेष रूप से गंभीर मुँहासे या अचानक बालों के झड़ने के लिए।"
+  },
+  "Early assessment helps identify underlying concerns and determine the appropriate care and guidance required to support the child's learning and overall development.": {
+    "kn": "ಆರಂಭಿಕ ಮೌಲ್ಯಮಾಪನವು ಆಧಾರವಾಗಿರುವ ಕಾಳಜಿಗಳನ್ನು ಗುರುತಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ ಮತ್ತು ಮಗುವಿನ ಕಲಿಕೆ ಮತ್ತು ಒಟ್ಟಾರೆ ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಅಗತ್ಯವಿರುವ ಸೂಕ್ತವಾದ ಆರೈಕೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನವನ್ನು ನಿರ್ಧರಿಸುತ್ತದೆ.",
+    "hi": "प्रारंभिक मूल्यांकन अंतर्निहित चिंताओं की पहचान करने और बच्चे की शिक्षा और समग्र विकास में सहायता के लिए आवश्यक उचित देखभाल और मार्गदर्शन निर्धारित करने में मदद करता है।"
+  },
+  "Early developmental assessment and appropriate interventions, including speech therapy, occupational therapy and physiotherapy where indicated, are important for supporting a child's development.": {
+    "kn": "ಆರಂಭಿಕ ಬೆಳವಣಿಗೆಯ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಭಾಷಣ ಚಿಕಿತ್ಸೆ, ಔದ್ಯೋಗಿಕ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಫಿಸಿಯೋಥೆರಪಿ ಸೇರಿದಂತೆ ಸೂಕ್ತ ಮಧ್ಯಸ್ಥಿಕೆಗಳು ಮಗುವಿನ ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಮುಖ್ಯವಾಗಿದೆ.",
+    "hi": "प्रारंभिक विकासात्मक मूल्यांकन और उचित हस्तक्षेप, जिसमें स्पीच थेरेपी, व्यावसायिक थेरेपी और फिजियोथेरेपी शामिल हैं, जहां संकेत दिया गया है, बच्चे के विकास में सहायता के लिए महत्वपूर्ण हैं।"
+  },
+  "Encouraging appropriate hydration": {
+    "kn": "ಸೂಕ್ತವಾದ ಜಲಸಂಚಯನವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "उचित जलयोजन को प्रोत्साहित करना"
+  },
+  "Encouraging appropriate nutrition": {
+    "kn": "ಸರಿಯಾದ ಪೋಷಣೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+    "hi": "उचित पोषण को प्रोत्साहित करना"
+  },
+  "Encouraging appropriate water intake according to the patient's kidney function and health condition.": {
+    "kn": "ರೋಗಿಯ ಮೂತ್ರಪಿಂಡದ ಕಾರ್ಯ ಮತ್ತು ಆರೋಗ್ಯ ಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ಸರಿಯಾದ ನೀರಿನ ಸೇವನೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "रोगी की किडनी की कार्यप्रणाली और स्वास्थ्य स्थिति के अनुसार उचित पानी के सेवन को प्रोत्साहित करना।"
+  },
+  "Encouraging balanced dietary and lifestyle habits": {
+    "kn": "ಸಮತೋಲಿತ ಆಹಾರ ಮತ್ತು ಜೀವನಶೈಲಿ ಅಭ್ಯಾಸಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+    "hi": "संतुलित आहार और जीवनशैली की आदतों को प्रोत्साहित करना"
+  },
+  "Encouraging blood sugar monitoring, HbA1c testing and regular follow-ups.": {
+    "kn": "ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆಯ ಮೇಲ್ವಿಚಾರಣೆ, HbA1c ಪರೀಕ್ಷೆ ಮತ್ತು ನಿಯಮಿತ ಅನುಸರಣೆಗಳನ್ನು ಉತ್ತೇಜಿಸುವುದು.",
+    "hi": "रक्त शर्करा की निगरानी, एचबीए1सी परीक्षण और नियमित अनुवर्ती कार्रवाई को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy appetite and digestion": {
+    "kn": "ಆರೋಗ್ಯಕರ ಹಸಿವು ಮತ್ತು ಜೀರ್ಣಕ್ರಿಯೆಯನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "स्वस्थ भूख और पाचन को प्रोत्साहित करना"
+  },
+  "Encouraging healthy daily routines and suitable physical activity.": {
+    "kn": "ಆರೋಗ್ಯಕರ ದೈನಂದಿನ ದಿನಚರಿ ಮತ್ತು ಸೂಕ್ತವಾದ ದೈಹಿಕ ಚಟುವಟಿಕೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ दैनिक दिनचर्या और उपयुक्त शारीरिक गतिविधि को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy daily routines, adequate sleep and stress management.": {
+    "kn": "ಆರೋಗ್ಯಕರ ದೈನಂದಿನ ದಿನಚರಿ, ಸಾಕಷ್ಟು ನಿದ್ರೆ ಮತ್ತು ಒತ್ತಡ ನಿರ್ವಹಣೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ दैनिक दिनचर्या, पर्याप्त नींद और तनाव प्रबंधन को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy dietary and lifestyle habits": {
+    "kn": "ಆರೋಗ್ಯಕರ ಆಹಾರ ಮತ್ತು ಜೀವನಶೈಲಿ ಅಭ್ಯಾಸಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+    "hi": "स्वस्थ आहार और जीवनशैली की आदतों को प्रोत्साहित करना"
+  },
+  "Encouraging healthy eating habits": {
+    "kn": "ಆರೋಗ್ಯಕರ ಆಹಾರ ಪದ್ಧತಿಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+    "hi": "स्वस्थ खान-पान की आदतों को प्रोत्साहित करना"
+  },
+  "Encouraging healthy habits to support joint health.": {
+    "kn": "ಜಂಟಿ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸಲು ಆರೋಗ್ಯಕರ ಅಭ್ಯಾಸಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "जोड़ों के स्वास्थ्य को समर्थन देने के लिए स्वस्थ आदतों को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy learning abilities": {
+    "kn": "ಆರೋಗ್ಯಕರ ಕಲಿಕೆಯ ಸಾಮರ್ಥ್ಯಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು",
+    "hi": "स्वस्थ सीखने की क्षमताओं को प्रोत्साहित करना"
+  },
+  "Encouraging healthy memory and learning habits": {
+    "kn": "ಆರೋಗ್ಯಕರ ಸ್ಮರಣೆ ಮತ್ತು ಕಲಿಕೆಯ ಅಭ್ಯಾಸಗಳನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "स्वस्थ स्मृति और सीखने की आदतों को प्रोत्साहित करना"
+  },
+  "Encouraging healthy menstrual cycles": {
+    "kn": "ಆರೋಗ್ಯಕರ ಮುಟ್ಟಿನ ಚಕ್ರಗಳನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "स्वस्थ मासिक धर्म चक्र को प्रोत्साहित करना"
+  },
+  "Encouraging healthy routines, adequate sleep and stress management.": {
+    "kn": "ಆರೋಗ್ಯಕರ ದಿನಚರಿ, ಸಾಕಷ್ಟು ನಿದ್ರೆ ಮತ್ತು ಒತ್ತಡ ನಿರ್ವಹಣೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ दिनचर्या, पर्याप्त नींद और तनाव प्रबंधन को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy sleep patterns, physical activities and daily routines.": {
+    "kn": "ಆರೋಗ್ಯಕರ ನಿದ್ರೆಯ ಮಾದರಿಗಳು, ದೈಹಿಕ ಚಟುವಟಿಕೆಗಳು ಮತ್ತು ದೈನಂದಿನ ದಿನಚರಿಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ नींद के पैटर्न, शारीरिक गतिविधियों और दैनिक दिनचर्या को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy sleep patterns, stress management and suitable daily routines.": {
+    "kn": "ಆರೋಗ್ಯಕರ ನಿದ್ರೆಯ ಮಾದರಿಗಳು, ಒತ್ತಡ ನಿರ್ವಹಣೆ ಮತ್ತು ಸೂಕ್ತವಾದ ದೈನಂದಿನ ದಿನಚರಿಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ नींद के पैटर्न, तनाव प्रबंधन और उपयुक्त दैनिक दिनचर्या को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy sleep patterns, structured daily routines and balanced activities.": {
+    "kn": "ಆರೋಗ್ಯಕರ ನಿದ್ರೆಯ ಮಾದರಿಗಳು, ರಚನಾತ್ಮಕ ದೈನಂದಿನ ದಿನಚರಿ ಮತ್ತು ಸಮತೋಲಿತ ಚಟುವಟಿಕೆಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ नींद के पैटर्न, संरचित दैनिक दिनचर्या और संतुलित गतिविधियों को प्रोत्साहित करना।"
+  },
+  "Encouraging healthy sleep patterns, suitable physical activity, stress management and regular daily routines.": {
+    "kn": "ಆರೋಗ್ಯಕರ ನಿದ್ರೆಯ ಮಾದರಿಗಳು, ಸೂಕ್ತವಾದ ದೈಹಿಕ ಚಟುವಟಿಕೆ, ಒತ್ತಡ ನಿರ್ವಹಣೆ ಮತ್ತು ನಿಯಮಿತ ದೈನಂದಿನ ದಿನಚರಿಗಳನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "स्वस्थ नींद के पैटर्न, उपयुक्त शारीरिक गतिविधि, तनाव प्रबंधन और नियमित दैनिक दिनचर्या को प्रोत्साहित करना।"
+  },
+  "Encouraging long-term diabetes management": {
+    "kn": "ದೀರ್ಘಾವಧಿಯ ಮಧುಮೇಹ ನಿರ್ವಹಣೆಯನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "दीर्घकालिक मधुमेह प्रबंधन को प्रोत्साहित करना"
+  },
+  "Encouraging regular assessment of weight gain and developmental milestones.": {
+    "kn": "ತೂಕ ಹೆಚ್ಚಳ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳ ನಿಯಮಿತ ಮೌಲ್ಯಮಾಪನವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "वजन बढ़ने और विकास संबंधी मील के पत्थर के नियमित मूल्यांकन को प्रोत्साहित करना।"
+  },
+  "Encouraging speech and communication skills": {
+    "kn": "ಭಾಷಣ ಮತ್ತು ಸಂವಹನ ಕೌಶಲ್ಯಗಳನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "भाषण और संचार कौशल को प्रोत्साहित करना"
+  },
+  "Encouraging suitable exercises and physiotherapy where required.": {
+    "kn": "ಅಗತ್ಯವಿರುವಲ್ಲಿ ಸೂಕ್ತವಾದ ವ್ಯಾಯಾಮ ಮತ್ತು ಭೌತಚಿಕಿತ್ಸೆಯನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು.",
+    "hi": "जहां आवश्यक हो, उपयुक्त व्यायाम और फिजियोथेरेपी को प्रोत्साहित करना।"
+  },
+  "Endometriosis": {
+    "kn": "ಎಂಡೊಮೆಟ್ರಿಯೊಸಿಸ್",
+    "hi": "एंडोमेट्रियोसिस"
+  },
+  "Every child develops at their own pace. The right guidance can make a meaningful difference.": {
+    "kn": "ಪ್ರತಿ ಮಗು ತನ್ನದೇ ಆದ ವೇಗದಲ್ಲಿ ಬೆಳವಣಿಗೆಯಾಗುತ್ತದೆ. ಸರಿಯಾದ ಮಾರ್ಗದರ್ಶನವು ಅರ್ಥಪೂರ್ಣ ವ್ಯತ್ಯಾಸವನ್ನು ಮಾಡಬಹುದು.",
+    "hi": "प्रत्येक बच्चा अपनी गति से विकसित होता है। सही मार्गदर्शन सार्थक बदलाव ला सकता है।"
+  },
+  "Every little beginning deserves special care and attention.": {
+    "kn": "ಪ್ರತಿ ಸಣ್ಣ ಆರಂಭವು ವಿಶೇಷ ಕಾಳಜಿ ಮತ್ತು ಗಮನಕ್ಕೆ ಅರ್ಹವಾಗಿದೆ.",
+    "hi": "हर छोटी शुरुआत विशेष देखभाल और ध्यान देने योग्य है।"
+  },
+  "Excess abdominal fat": {
+    "kn": "ಹೆಚ್ಚುವರಿ ಹೊಟ್ಟೆಯ ಕೊಬ್ಬು",
+    "hi": "पेट की अतिरिक्त चर्बी"
+  },
+  "Excessive hair fall": {
+    "kn": "ಅತಿಯಾದ ಕೂದಲು ಉದುರುವಿಕೆ",
+    "hi": "अत्यधिक बाल झड़ना"
+  },
+  "Excessive oil production and clogged skin pores": {
+    "kn": "ಅತಿಯಾದ ತೈಲ ಉತ್ಪಾದನೆ ಮತ್ತು ಮುಚ್ಚಿಹೋಗಿರುವ ಚರ್ಮದ ರಂಧ್ರಗಳು",
+    "hi": "अत्यधिक तेल उत्पादन और बंद त्वचा छिद्र"
+  },
+  "Excessive or prolonged menstrual bleeding": {
+    "kn": "ಅತಿಯಾದ ಅಥವಾ ದೀರ್ಘಕಾಲದ ಮುಟ್ಟಿನ ರಕ್ತಸ್ರಾವ",
+    "hi": "अत्यधिक या लंबे समय तक मासिक धर्म रक्तस्राव"
+  },
+  "Excessive salt consumption": {
+    "kn": "ಅತಿಯಾದ ಉಪ್ಪು ಸೇವನೆ",
+    "hi": "अत्यधिक नमक का सेवन"
+  },
+  "Excessive screen time interfering with sleep and study": {
+    "kn": "ನಿದ್ರೆ ಮತ್ತು ಅಧ್ಯಯನಕ್ಕೆ ಅಡ್ಡಿಪಡಿಸುವ ಅತಿಯಾದ ಪರದೆಯ ಸಮಯ",
+    "hi": "अत्यधिक स्क्रीन समय नींद और पढ़ाई में बाधा डाल रहा है"
+  },
+  "Excessive strain on joints": {
+    "kn": "ಕೀಲುಗಳ ಮೇಲೆ ಅತಿಯಾದ ಒತ್ತಡ",
+    "hi": "जोड़ों पर अत्यधिक दबाव"
+  },
+  "Excessive thirst": {
+    "kn": "ವಿಪರೀತ ಬಾಯಾರಿಕೆ",
+    "hi": "अत्यधिक प्यास लगना"
+  },
+  "Exposure to tobacco smoke": {
+    "kn": "ತಂಬಾಕು ಹೊಗೆಗೆ ಒಡ್ಡಿಕೊಳ್ಳುವುದು",
+    "hi": "तंबाकू के धुएं के संपर्क में आना"
+  },
+  "Fatigue and weakness during menstruation": {
+    "kn": "ಮುಟ್ಟಿನ ಸಮಯದಲ್ಲಿ ಆಯಾಸ ಮತ್ತು ದೌರ್ಬಲ್ಯ",
+    "hi": "मासिक धर्म के दौरान थकान और कमजोरी"
+  },
+  "Feeding difficulties": {
+    "kn": "ಆಹಾರದ ತೊಂದರೆಗಳು",
+    "hi": "भोजन की कठिनाइयाँ"
+  },
+  "Follow-up Care": {
+    "kn": "ಫಾಲೋ-ಅಪ್ ಕೇರ್",
+    "hi": "अनुवर्ती देखभाल"
+  },
+  "Frequent coughs and colds": {
+    "kn": "ಆಗಾಗ್ಗೆ ಕೆಮ್ಮು ಮತ್ತು ಶೀತಗಳು",
+    "hi": "बार-बार खांसी और जुकाम होना"
+  },
+  "Frequent coughs, colds and chest infections can affect a child's daily activities, sleep, appetite and overall well-being. While occasional respiratory infections are common during childhood, repeated, severe or prolonged infections require proper medical evaluation and individual attention.": {
+    "kn": "ಆಗಾಗ್ಗೆ ಕೆಮ್ಮು, ನೆಗಡಿ ಮತ್ತು ಎದೆಯ ಸೋಂಕುಗಳು ಮಗುವಿನ ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳು, ನಿದ್ರೆ, ಹಸಿವು ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ. ಬಾಲ್ಯದಲ್ಲಿ ಸಾಂದರ್ಭಿಕ ಉಸಿರಾಟದ ಸೋಂಕುಗಳು ಸಾಮಾನ್ಯವಾಗಿದ್ದರೂ, ಪುನರಾವರ್ತಿತ, ತೀವ್ರ ಅಥವಾ ದೀರ್ಘಕಾಲದ ಸೋಂಕುಗಳಿಗೆ ಸರಿಯಾದ ವೈದ್ಯಕೀಯ ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ವೈಯಕ್ತಿಕ ಗಮನದ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "बार-बार खांसी, सर्दी और छाती में संक्रमण बच्चे की दैनिक गतिविधियों, नींद, भूख और समग्र स्वास्थ्य को प्रभावित कर सकता है। जबकि बचपन के दौरान कभी-कभी श्वसन संक्रमण आम होता है, बार-बार, गंभीर या लंबे समय तक संक्रमण के लिए उचित चिकित्सा मूल्यांकन और व्यक्तिगत ध्यान देने की आवश्यकता होती है।"
+  },
+  "Frequent distraction and restlessness": {
+    "kn": "ಆಗಾಗ್ಗೆ ವ್ಯಾಕುಲತೆ ಮತ್ತು ಚಡಪಡಿಕೆ",
+    "hi": "बार-बार व्याकुलता और बेचैनी"
+  },
+  "Frequent exposure to viral and bacterial infections": {
+    "kn": "ವೈರಲ್ ಮತ್ತು ಬ್ಯಾಕ್ಟೀರಿಯಾದ ಸೋಂಕುಗಳಿಗೆ ಆಗಾಗ್ಗೆ ಒಡ್ಡಿಕೊಳ್ಳುವುದು",
+    "hi": "बार-बार वायरल और बैक्टीरियल संक्रमण के संपर्क में आना"
+  },
+  "Frequent forgetfulness": {
+    "kn": "ಆಗಾಗ್ಗೆ ಮರೆವು",
+    "hi": "बार-बार भूलने की बीमारी"
+  },
+  "Frequent illness affecting school attendance": {
+    "kn": "ಪದೇ ಪದೇ ಅನಾರೋಗ್ಯದಿಂದ ಶಾಲೆಯ ಹಾಜರಾತಿ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರುತ್ತದೆ",
+    "hi": "बार-बार बीमार पड़ने से विद्यालय में उपस्थिति प्रभावित होना"
+  },
+  "Frequent pimples and acne breakouts": {
+    "kn": "ಆಗಾಗ್ಗೆ ಮೊಡವೆಗಳು ಮತ್ತು ಮೊಡವೆಗಳು",
+    "hi": "बार-बार कील-मुंहासे निकलना"
+  },
+  "Frequent tiredness and weakness": {
+    "kn": "ಆಗಾಗ್ಗೆ ಆಯಾಸ ಮತ್ತು ದೌರ್ಬಲ್ಯ",
+    "hi": "बार-बार थकान और कमजोरी रहना"
+  },
+  "Frequent urge to urinate": {
+    "kn": "ಮೂತ್ರ ವಿಸರ್ಜಿಸಲು ಆಗಾಗ್ಗೆ ಪ್ರಚೋದನೆ",
+    "hi": "बार-बार पेशाब करने की इच्छा होना"
+  },
+  "Frequent urination": {
+    "kn": "ಆಗಾಗ್ಗೆ ಮೂತ್ರ ವಿಸರ್ಜನೆ",
+    "hi": "बार-बार पेशाब आना"
+  },
+  "Genetic and hereditary factors": {
+    "kn": "ಆನುವಂಶಿಕ ಮತ್ತು ಆನುವಂಶಿಕ ಅಂಶಗಳು",
+    "hi": "आनुवंशिक और वंशानुगत कारक"
+  },
+  "Genetic and neurological conditions": {
+    "kn": "ಆನುವಂಶಿಕ ಮತ್ತು ನರವೈಜ್ಞಾನಿಕ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "आनुवंशिक और तंत्रिका संबंधी स्थितियाँ"
+  },
+  "Gentle Care and Guidance for Healthy Growth and Development": {
+    "kn": "ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಗಾಗಿ ಜೆಂಟಲ್ ಕೇರ್ ಮತ್ತು ಮಾರ್ಗದರ್ಶನ",
+    "hi": "स्वस्थ वृद्धि और विकास के लिए कोमल देखभाल और मार्गदर्शन"
+  },
+  "Growth Monitoring": {
+    "kn": "ಬೆಳವಣಿಗೆಯ ಮಾನಿಟರಿಂಗ್",
+    "hi": "विकास निगरानी"
+  },
+  "Guiding parents on age-appropriate learning activities and healthy daily routines.": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಕಲಿಕೆಯ ಚಟುವಟಿಕೆಗಳು ಮತ್ತು ಆರೋಗ್ಯಕರ ದೈನಂದಿನ ದಿನಚರಿಗಳ ಕುರಿತು ಪೋಷಕರಿಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು.",
+    "hi": "आयु-उपयुक्त शिक्षण गतिविधियों और स्वस्थ दैनिक दिनचर्या पर माता-पिता का मार्गदर्शन करना।"
+  },
+  "Guiding parents throughout the baby's developmental journey": {
+    "kn": "ಮಗುವಿನ ಬೆಳವಣಿಗೆಯ ಪ್ರಯಾಣದ ಉದ್ದಕ್ಕೂ ಪೋಷಕರಿಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು",
+    "hi": "बच्चे की विकासात्मक यात्रा के दौरान माता-पिता का मार्गदर्शन करना"
+  },
+  "Guiding parents throughout their child's developmental journey": {
+    "kn": "ತಮ್ಮ ಮಗುವಿನ ಬೆಳವಣಿಗೆಯ ಪ್ರಯಾಣದ ಉದ್ದಕ್ಕೂ ಪೋಷಕರಿಗೆ ಮಾರ್ಗದರ್ಶನ ನೀಡುವುದು",
+    "hi": "माता-पिता को उनके बच्चे की विकासात्मक यात्रा के दौरान मार्गदर्शन करना"
+  },
+  "Hair loss and dry skin": {
+    "kn": "ಕೂದಲು ಉದುರುವಿಕೆ ಮತ್ತು ಒಣ ಚರ್ಮ",
+    "hi": "बालों का झड़ना और शुष्क त्वचा"
+  },
+  "Hair thinning and reduced hair density": {
+    "kn": "ಕೂದಲು ತೆಳುವಾಗುವುದು ಮತ್ತು ಕೂದಲಿನ ಸಾಂದ್ರತೆ ಕಡಿಮೆಯಾಗುತ್ತದೆ",
+    "hi": "बालों का पतला होना और बालों का घनत्व कम होना"
+  },
+  "Healthy daily routines, adequate sleep and environmental precautions.": {
+    "kn": "ಆರೋಗ್ಯಕರ ದೈನಂದಿನ ದಿನಚರಿ, ಸಾಕಷ್ಟು ನಿದ್ರೆ ಮತ್ತು ಪರಿಸರ ಮುನ್ನೆಚ್ಚರಿಕೆಗಳು.",
+    "hi": "स्वस्थ दैनिक दिनचर्या, पर्याप्त नींद और पर्यावरणीय सावधानियाँ।"
+  },
+  "Healthy skin and hair begin with understanding your individual health needs.": {
+    "kn": "ಆರೋಗ್ಯಕರ ಚರ್ಮ ಮತ್ತು ಕೂದಲು ನಿಮ್ಮ ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಅಗತ್ಯಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದರೊಂದಿಗೆ ಪ್ರಾರಂಭವಾಗುತ್ತದೆ.",
+    "hi": "स्वस्थ त्वचा और बालों की शुरुआत आपकी व्यक्तिगत स्वास्थ्य आवश्यकताओं को समझने से होती है।"
+  },
+  "Hearing or vision difficulties": {
+    "kn": "ಶ್ರವಣ ಅಥವಾ ದೃಷ್ಟಿ ತೊಂದರೆಗಳು",
+    "hi": "सुनने या देखने में कठिनाई"
+  },
+  "Helping children maintain their everyday activities": {
+    "kn": "ಮಕ್ಕಳು ತಮ್ಮ ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುವುದು",
+    "hi": "बच्चों को उनकी रोजमर्रा की गतिविधियों को बनाए रखने में मदद करना"
+  },
+  "Helping manage acne-related concerns": {
+    "kn": "ಮೊಡವೆ-ಸಂಬಂಧಿತ ಕಾಳಜಿಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "मुँहासे से संबंधित चिंताओं को प्रबंधित करने में मदद करना"
+  },
+  "Helping manage joint pain and stiffness": {
+    "kn": "ಕೀಲು ನೋವು ಮತ್ತು ಬಿಗಿತವನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "जोड़ों के दर्द और जकड़न को प्रबंधित करने में मदद करना"
+  },
+  "Helping manage kidney stone-related discomfort": {
+    "kn": "ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲು-ಸಂಬಂಧಿತ ಅಸ್ವಸ್ಥತೆಯನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "गुर्दे की पथरी से संबंधित परेशानी को प्रबंधित करने में मदद करना"
+  },
+  "Helping manage menstrual discomfort": {
+    "kn": "ಮುಟ್ಟಿನ ಅಸ್ವಸ್ಥತೆಯನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "मासिक धर्म संबंधी परेशानी को प्रबंधित करने में मदद करना"
+  },
+  "Helping manage thyroid-related symptoms": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಸಂಬಂಧಿತ ರೋಗಲಕ್ಷಣಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "थायराइड से संबंधित लक्षणों को प्रबंधित करने में मदद करना"
+  },
+  "Helping parents understand the baby's daily care requirements.": {
+    "kn": "ಮಗುವಿನ ದೈನಂದಿನ ಆರೈಕೆಯ ಅವಶ್ಯಕತೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಪೋಷಕರಿಗೆ ಸಹಾಯ ಮಾಡುವುದು.",
+    "hi": "माता-पिता को बच्चे की दैनिक देखभाल आवश्यकताओं को समझने में मदद करना।"
+  },
+  "Helping reduce the risk of recurrent kidney stones": {
+    "kn": "ಮರುಕಳಿಸುವ ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳ ಅಪಾಯವನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+    "hi": "बार-बार होने वाली किडनी की पथरी के खतरे को कम करने में मदद करना"
+  },
+  "High concentrations of stone-forming minerals in urine": {
+    "kn": "ಮೂತ್ರದಲ್ಲಿ ಕಲ್ಲು ರೂಪಿಸುವ ಖನಿಜಗಳ ಹೆಚ್ಚಿನ ಸಾಂದ್ರತೆ",
+    "hi": "मूत्र में पत्थर बनाने वाले खनिजों की उच्च सांद्रता"
+  },
+  "His approach includes:": {
+    "kn": "ಅವನ ವಿಧಾನವು ಒಳಗೊಂಡಿದೆ:",
+    "hi": "उनके दृष्टिकोण में शामिल हैं:"
+  },
+  "History of gestational diabetes": {
+    "kn": "ಗರ್ಭಾವಸ್ಥೆಯ ಮಧುಮೇಹದ ಇತಿಹಾಸ",
+    "hi": "गर्भावधि मधुमेह का इतिहास"
+  },
+  "Hormonal and thyroid disorders": {
+    "kn": "ಹಾರ್ಮೋನ್ ಮತ್ತು ಥೈರಾಯ್ಡ್ ಅಸ್ವಸ್ಥತೆಗಳು",
+    "hi": "हार्मोनल और थायरॉइड विकार"
+  },
+  "Hormonal changes and imbalances": {
+    "kn": "ಹಾರ್ಮೋನುಗಳ ಬದಲಾವಣೆಗಳು ಮತ್ತು ಅಸಮತೋಲನ",
+    "hi": "हार्मोनल परिवर्तन और असंतुलन"
+  },
+  "Hormonal imbalances": {
+    "kn": "ಹಾರ್ಮೋನುಗಳ ಅಸಮತೋಲನ",
+    "hi": "हार्मोनल असंतुलन"
+  },
+  "Hydration Guidance": {
+    "kn": "ಜಲಸಂಚಯನ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "जलयोजन मार्गदर्शन"
+  },
+  "Illustration of knee joint changes and mobility at different ages": {
+    "kn": "ಮೊಣಕಾಲು ಜಂಟಿ ಬದಲಾವಣೆಗಳು ಮತ್ತು ವಿವಿಧ ವಯಸ್ಸಿನ ಚಲನಶೀಲತೆಯ ವಿವರಣೆ",
+    "hi": "विभिन्न उम्र में घुटने के जोड़ में परिवर्तन और गतिशीलता का चित्रण"
+  },
+  "Immediate medical attention is necessary if the baby refuses feeds, has difficulty breathing, develops a fever, has an unusually low body temperature or appears excessively sleepy or weak.": {
+    "kn": "ಮಗು ಹಾಲು ಕುಡಿಯಲು ನಿರಾಕರಿಸಿದರೆ, ಉಸಿರಾಟಕ್ಕೆ ತೊಂದರೆಯಾದರೆ, ಜ್ವರ ಬಂದರೆ, ದೇಹದ ಉಷ್ಣತೆ ಅಸಹಜವಾಗಿ ಕಡಿಮೆಯಾದರೆ ಅಥವಾ ಮಗು ಅತಿಯಾಗಿ ನಿದ್ರಿಸುತ್ತಿದ್ದರೆ ಅಥವಾ ದುರ್ಬಲವಾಗಿ ಕಂಡುಬಂದರೆ ತಕ್ಷಣ ವೈದ್ಯಕೀಯ ನೆರವು ಅಗತ್ಯ.",
+    "hi": "यदि बच्चा दूध पीने से इनकार करे, उसे सांस लेने में कठिनाई या बुखार हो, शरीर का तापमान असामान्य रूप से कम हो या वह अत्यधिक सुस्त या कमजोर दिखाई दे, तो तुरंत चिकित्सा सहायता आवश्यक है।"
+  },
+  "Improving everyday functional abilities": {
+    "kn": "ದೈನಂದಿನ ಕ್ರಿಯಾತ್ಮಕ ಸಾಮರ್ಥ್ಯಗಳನ್ನು ಸುಧಾರಿಸುವುದು",
+    "hi": "रोजमर्रा की कार्यात्मक क्षमताओं में सुधार"
+  },
+  "In Ayurveda, diabetes-related concerns are traditionally discussed under Prameha and Madhumeha with attention given to digestive function, metabolism, dietary habits and Dosha balance.": {
+    "kn": "ಆಯುರ್ವೇದದಲ್ಲಿ, ಮಧುಮೇಹ-ಸಂಬಂಧಿತ ಕಾಳಜಿಗಳನ್ನು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಪ್ರಮೇಹ ಮತ್ತು ಮಧುಮೇಹದ ಅಡಿಯಲ್ಲಿ ಚರ್ಚಿಸಲಾಗಿದೆ ಮತ್ತು ಜೀರ್ಣಕಾರಿ ಕಾರ್ಯ, ಚಯಾಪಚಯ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ದೋಷ ಸಮತೋಲನಕ್ಕೆ ಗಮನ ನೀಡಲಾಗುತ್ತದೆ.",
+    "hi": "आयुर्वेद में, मधुमेह संबंधी चिंताओं पर परंपरागत रूप से प्रमेह और मधुमेह के तहत चर्चा की जाती है, जिसमें पाचन क्रिया, चयापचय, आहार संबंधी आदतों और दोष संतुलन पर ध्यान दिया जाता है।"
+  },
+  "In Ayurveda, kidney stone-related conditions are traditionally understood under utrashmari with attention given to urinary health, digestive function and Dosha balance.": {
+    "kn": "ಆಯುರ್ವೇದದಲ್ಲಿ, ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲು-ಸಂಬಂಧಿತ ಪರಿಸ್ಥಿತಿಗಳನ್ನು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಮೂತ್ರದ ಆರೋಗ್ಯ, ಜೀರ್ಣಕಾರಿ ಕಾರ್ಯ ಮತ್ತು ದೋಷ ಸಮತೋಲನಕ್ಕೆ ಗಮನ ಕೊಡುವುದರೊಂದಿಗೆ ಉತ್ರಶಮರಿಯ ಅಡಿಯಲ್ಲಿ ಅರ್ಥೈಸಲಾಗುತ್ತದೆ.",
+    "hi": "आयुर्वेद में, गुर्दे की पथरी से संबंधित स्थितियों को पारंपरिक रूप से मूत्र स्वास्थ्य, पाचन क्रिया और दोष संतुलन पर ध्यान देने के साथ उत्तराश्मरी के अंतर्गत समझा जाता है।"
+  },
+  "In some cases, underlying immune system disorders": {
+    "kn": "ಕೆಲವು ಸಂದರ್ಭಗಳಲ್ಲಿ, ಆಧಾರವಾಗಿರುವ ಪ್ರತಿರಕ್ಷಣಾ ವ್ಯವಸ್ಥೆಯ ಅಸ್ವಸ್ಥತೆಗಳು",
+    "hi": "कुछ मामलों में, अंतर्निहित प्रतिरक्षा प्रणाली विकार"
+  },
+  "Inadequate sleep": {
+    "kn": "ಅಸಮರ್ಪಕ ನಿದ್ರೆ",
+    "hi": "अपर्याप्त नींद"
+  },
+  "Inadequate water intake and dehydration": {
+    "kn": "ಅಸಮರ್ಪಕ ನೀರಿನ ಸೇವನೆ ಮತ್ತು ನಿರ್ಜಲೀಕರಣ",
+    "hi": "अपर्याप्त पानी का सेवन और निर्जलीकरण"
+  },
+  "Increased hunger": {
+    "kn": "ಹೆಚ್ಚಿದ ಹಸಿವು",
+    "hi": "भूख का बढ़ना"
+  },
+  "Increased susceptibility to infections": {
+    "kn": "ಸೋಂಕುಗಳಿಗೆ ಹೆಚ್ಚಿದ ಸಂವೇದನೆ",
+    "hi": "संक्रमण के प्रति संवेदनशीलता में वृद्धि"
+  },
+  "Increasing age": {
+    "kn": "ಹೆಚ್ಚುತ್ತಿರುವ ವಯಸ್ಸು",
+    "hi": "बढ़ती उम्र"
+  },
+  "Individual Assessment": {
+    "kn": "ವೈಯಕ್ತಿಕ ಮೌಲ್ಯಮಾಪನ",
+    "hi": "व्यक्तिगत मूल्यांकन"
+  },
+  "Infertility refers to difficulty achieving pregnancy after 12 months of regular unprotected intercourse. Fertility concerns can arise from male factors, female factors or a combination of both, and may be associated with hormonal, reproductive or underlying health conditions.": {
+    "kn": "ಬಂಜೆತನವು 12 ತಿಂಗಳ ನಿಯಮಿತ ಅಸುರಕ್ಷಿತ ಸಂಭೋಗದ ನಂತರ ಗರ್ಭಧಾರಣೆಯನ್ನು ಸಾಧಿಸುವ ತೊಂದರೆಯನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಫಲವತ್ತತೆಯ ಕಾಳಜಿಗಳು ಪುರುಷ ಅಂಶಗಳು, ಸ್ತ್ರೀ ಅಂಶಗಳು ಅಥವಾ ಎರಡರ ಸಂಯೋಜನೆಯಿಂದ ಉಂಟಾಗಬಹುದು ಮತ್ತು ಹಾರ್ಮೋನ್, ಸಂತಾನೋತ್ಪತ್ತಿ ಅಥವಾ ಆಧಾರವಾಗಿರುವ ಆರೋಗ್ಯ ಪರಿಸ್ಥಿತಿಗಳೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿರಬಹುದು.",
+    "hi": "बांझपन का तात्पर्य 12 महीने के नियमित असुरक्षित संभोग के बाद गर्भधारण करने में कठिनाई से है। प्रजनन संबंधी चिंताएँ पुरुष कारकों, महिला कारकों या दोनों के संयोजन से उत्पन्न हो सकती हैं, और हार्मोनल, प्रजनन या अंतर्निहित स्वास्थ्य स्थितियों से जुड़ी हो सकती हैं।"
+  },
+  "Insufficient insulin production": {
+    "kn": "ಸಾಕಷ್ಟಿಲ್ಲದ ಇನ್ಸುಲಿನ್ ಉತ್ಪಾದನೆ",
+    "hi": "अपर्याप्त इंसुलिन उत्पादन"
+  },
+  "Insulin resistance": {
+    "kn": "ಇನ್ಸುಲಿನ್ ಪ್ರತಿರೋಧ",
+    "hi": "इंसुलिन प्रतिरोध"
+  },
+  "Intellectual abilities.": {
+    "kn": "ಬೌದ್ಧಿಕ ಸಾಮರ್ಥ್ಯಗಳು.",
+    "hi": "बौद्धिक क्षमताएँ."
+  },
+  "Iodine deficiency or excess": {
+    "kn": "ಅಯೋಡಿನ್ ಕೊರತೆ ಅಥವಾ ಹೆಚ್ಚುವರಿ",
+    "hi": "आयोडीन की कमी या अधिकता"
+  },
+  "Irregular dietary and lifestyle habits": {
+    "kn": "ಅನಿಯಮಿತ ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಜೀವನಶೈಲಿ",
+    "hi": "अनियमित आहार और जीवनशैली की आदतें"
+  },
+  "Irregular heartbeat": {
+    "kn": "ಅನಿಯಮಿತ ಹೃದಯ ಬಡಿತ",
+    "hi": "अनियमित दिल की धड़कन"
+  },
+  "Irregular menstrual cycles": {
+    "kn": "ಅನಿಯಮಿತ ಮುಟ್ಟಿನ ಚಕ್ರಗಳು",
+    "hi": "अनियमित मासिक चक्र"
+  },
+  "Irregular or absent menstrual cycles": {
+    "kn": "ಅನಿಯಮಿತ ಅಥವಾ ಇಲ್ಲದ ಮುಟ್ಟಿನ ಚಕ್ರಗಳು",
+    "hi": "अनियमित या अनुपस्थित मासिक धर्म चक्र"
+  },
+  "Joint inflammation": {
+    "kn": "ಜಂಟಿ ಉರಿಯೂತ",
+    "hi": "जोड़ों की सूजन"
+  },
+  "Joint stiffness and swelling": {
+    "kn": "ಜಂಟಿ ಬಿಗಿತ ಮತ್ತು ಊತ",
+    "hi": "जोड़ों में अकड़न और सूजन"
+  },
+  "Kidney stones are hard mineral deposits that form within the kidneys when certain substances in the urine become concentrated and crystallise. Depending on their size and location, kidney stones may cause abdominal pain, urinary discomfort and other health concerns.": {
+    "kn": "ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳು ಗಟ್ಟಿಯಾದ ಖನಿಜ ನಿಕ್ಷೇಪಗಳಾಗಿದ್ದು, ಮೂತ್ರದಲ್ಲಿನ ಕೆಲವು ವಸ್ತುಗಳು ಕೇಂದ್ರೀಕೃತವಾಗಿ ಮತ್ತು ಸ್ಫಟಿಕೀಕರಣಗೊಂಡಾಗ ಮೂತ್ರಪಿಂಡದೊಳಗೆ ರೂಪುಗೊಳ್ಳುತ್ತವೆ. ಅವುಗಳ ಗಾತ್ರ ಮತ್ತು ಸ್ಥಳವನ್ನು ಅವಲಂಬಿಸಿ, ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳು ಕಿಬ್ಬೊಟ್ಟೆಯ ನೋವು, ಮೂತ್ರದ ಅಸ್ವಸ್ಥತೆ ಮತ್ತು ಇತರ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳನ್ನು ಉಂಟುಮಾಡಬಹುದು.",
+    "hi": "गुर्दे की पथरी कठोर खनिज जमा होती है जो गुर्दे के भीतर तब बनती है जब मूत्र में कुछ पदार्थ केंद्रित और क्रिस्टलीकृत हो जाते हैं। अपने आकार और स्थान के आधार पर, गुर्दे की पथरी पेट में दर्द, मूत्र संबंधी परेशानी और अन्य स्वास्थ्य संबंधी चिंताओं का कारण बन सकती है।"
+  },
+  "Knee and joint pain are common concerns among adults, particularly between the ages of 35 and 75. Age-related degeneration, joint inflammation and injuries can lead to pain, stiffness and reduced mobility.": {
+    "kn": "ಮೊಣಕಾಲು ಮತ್ತು ಕೀಲು ನೋವು ವಯಸ್ಕರಲ್ಲಿ ಸಾಮಾನ್ಯ ಕಾಳಜಿಯಾಗಿದೆ, ವಿಶೇಷವಾಗಿ 35 ರಿಂದ 75 ವರ್ಷ ವಯಸ್ಸಿನ ನಡುವೆ. ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಅವನತಿ, ಜಂಟಿ ಉರಿಯೂತ ಮತ್ತು ಗಾಯಗಳು ನೋವು, ಬಿಗಿತ ಮತ್ತು ಕಡಿಮೆ ಚಲನಶೀಲತೆಗೆ ಕಾರಣವಾಗಬಹುದು.",
+    "hi": "घुटने और जोड़ों का दर्द वयस्कों में आम चिंता का विषय है, खासकर 35 से 75 वर्ष की उम्र के बीच। उम्र से संबंधित विकृति, जोड़ों में सूजन और चोटों के कारण दर्द, कठोरता और गतिशीलता कम हो सकती है।"
+  },
+  "Knee joint pain is treatable, but a 100% permanent cure may not always be possible. As age increases, the body naturally undergoes changes in bone strength, cartilage, ligaments and cellular function. Therefore, age-related knee joint conditions require lifelong care and maintenance. With appropriate treatment and guidance, the doctor focuses on managing pain, maintaining joint strength and improving mobility for a better quality of life.": {
+    "kn": "ಮೊಣಕಾಲಿನ ಕೀಲು ನೋವಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಬಹುದು, ಆದರೆ 100% ಶಾಶ್ವತ ಚಿಕಿತ್ಸೆ ಯಾವಾಗಲೂ ಸಾಧ್ಯವಿಲ್ಲ. ವಯಸ್ಸು ಹೆಚ್ಚಾದಂತೆ, ದೇಹವು ನೈಸರ್ಗಿಕವಾಗಿ ಮೂಳೆಯ ಬಲ, ಕಾರ್ಟಿಲೆಜ್, ಅಸ್ಥಿರಜ್ಜುಗಳು ಮತ್ತು ಸೆಲ್ಯುಲಾರ್ ಕ್ರಿಯೆಯಲ್ಲಿ ಬದಲಾವಣೆಗಳಿಗೆ ಒಳಗಾಗುತ್ತದೆ. ಆದ್ದರಿಂದ, ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಮೊಣಕಾಲು ಜಂಟಿ ಪರಿಸ್ಥಿತಿಗಳಿಗೆ ಜೀವಿತಾವಧಿಯ ಆರೈಕೆ ಮತ್ತು ನಿರ್ವಹಣೆ ಅಗತ್ಯವಿರುತ್ತದೆ. ಸೂಕ್ತ ಚಿಕಿತ್ಸೆ ಮತ್ತು ಮಾರ್ಗದರ್ಶನದೊಂದಿಗೆ, ವೈದ್ಯರು ನೋವು ನಿರ್ವಹಣೆ, ಜಂಟಿ ಬಲವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು ಮತ್ತು ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಜೀವನಕ್ಕಾಗಿ ಚಲನಶೀಲತೆಯನ್ನು ಸುಧಾರಿಸಲು ಗಮನಹರಿಸುತ್ತಾರೆ.",
+    "hi": "घुटने के जोड़ों के दर्द का इलाज संभव है, लेकिन 100% स्थायी इलाज हमेशा संभव नहीं हो सकता है। जैसे-जैसे उम्र बढ़ती है, शरीर स्वाभाविक रूप से हड्डियों की ताकत, उपास्थि, स्नायुबंधन और सेलुलर कार्य में परिवर्तन से गुजरता है। इसलिए, उम्र से संबंधित घुटने के जोड़ की स्थितियों के लिए आजीवन देखभाल और रखरखाव की आवश्यकता होती है। उचित उपचार और मार्गदर्शन के साथ, डॉक्टर दर्द को प्रबंधित करने, जोड़ों की ताकत बनाए रखने और जीवन की बेहतर गुणवत्ता के लिए गतिशीलता में सुधार करने पर ध्यान केंद्रित करते हैं।"
+  },
+  "Knee joint pain is treatable, but a complete and permanent cure may not always be possible in degenerative conditions. As age increases, the body naturally undergoes changes in bone strength, cartilage, muscles, ligaments and cellular repair.": {
+    "kn": "ಮೊಣಕಾಲಿನ ಕೀಲು ನೋವಿಗೆ ಚಿಕಿತ್ಸೆ ನೀಡಬಹುದು, ಆದರೆ ಕ್ಷೀಣಗೊಳ್ಳುವ ಪರಿಸ್ಥಿತಿಗಳಲ್ಲಿ ಸಂಪೂರ್ಣ ಮತ್ತು ಶಾಶ್ವತ ಚಿಕಿತ್ಸೆ ಯಾವಾಗಲೂ ಸಾಧ್ಯವಿಲ್ಲ. ವಯಸ್ಸು ಹೆಚ್ಚಾದಂತೆ, ದೇಹವು ನೈಸರ್ಗಿಕವಾಗಿ ಮೂಳೆಯ ಬಲ, ಕಾರ್ಟಿಲೆಜ್, ಸ್ನಾಯುಗಳು, ಅಸ್ಥಿರಜ್ಜುಗಳು ಮತ್ತು ಸೆಲ್ಯುಲಾರ್ ರಿಪೇರಿಯಲ್ಲಿ ಬದಲಾವಣೆಗಳಿಗೆ ಒಳಗಾಗುತ್ತದೆ.",
+    "hi": "घुटने के जोड़ों के दर्द का इलाज संभव है, लेकिन अपक्षयी स्थितियों में पूर्ण और स्थायी इलाज हमेशा संभव नहीं हो सकता है। जैसे-जैसे उम्र बढ़ती है, शरीर स्वाभाविक रूप से हड्डियों की ताकत, उपास्थि, मांसपेशियों, स्नायुबंधन और सेलुलर मरम्मत में परिवर्तन से गुजरता है।"
+  },
+  "Lifestyle Guidance": {
+    "kn": "ಜೀವನಶೈಲಿ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "जीवनशैली मार्गदर्शन"
+  },
+  "Low birth weight refers to babies born weighing less than 2.5 kg. These babies may require additional attention, nutritional support and regular monitoring to support their growth and development.": {
+    "kn": "ಕಡಿಮೆ ಜನನ ತೂಕವು 2.5 ಕೆಜಿಗಿಂತ ಕಡಿಮೆ ತೂಕದಲ್ಲಿ ಜನಿಸಿದ ಶಿಶುಗಳನ್ನು ಸೂಚಿಸುತ್ತದೆ. ಈ ಶಿಶುಗಳಿಗೆ ಅವರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಹೆಚ್ಚುವರಿ ಗಮನ, ಪೌಷ್ಟಿಕಾಂಶದ ಬೆಂಬಲ ಮತ್ತು ನಿಯಮಿತ ಮೇಲ್ವಿಚಾರಣೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "जन्म के समय कम वजन का तात्पर्य 2.5 किलोग्राम से कम वजन वाले शिशुओं से है। इन शिशुओं को उनकी वृद्धि और विकास में सहायता के लिए अतिरिक्त ध्यान, पोषण संबंधी सहायता और नियमित निगरानी की आवश्यकता हो सकती है।"
+  },
+  "Low sperm count or reduced sperm motility": {
+    "kn": "ಕಡಿಮೆ ವೀರ್ಯಾಣು ಎಣಿಕೆ ಅಥವಾ ಕಡಿಮೆ ವೀರ್ಯ ಚಲನಶೀಲತೆ",
+    "hi": "कम शुक्राणु संख्या या कम शुक्राणु गतिशीलता"
+  },
+  "Low sperm count or sperm quality concerns": {
+    "kn": "ಕಡಿಮೆ ವೀರ್ಯ ಎಣಿಕೆ ಅಥವಾ ವೀರ್ಯಾಣು ಗುಣಮಟ್ಟದ ಕಾಳಜಿ",
+    "hi": "कम शुक्राणु संख्या या शुक्राणु गुणवत्ता संबंधी चिंताएँ"
+  },
+  "Lower back pain during periods": {
+    "kn": "ಮುಟ್ಟಿನ ಸಮಯದಲ್ಲಿ ಕಡಿಮೆ ಬೆನ್ನು ನೋವು",
+    "hi": "पीरियड्स के दौरान पीठ के निचले हिस्से में दर्द"
+  },
+  "Maintaining muscle strength": {
+    "kn": "ಸ್ನಾಯುವಿನ ಬಲವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳುವುದು",
+    "hi": "मांसपेशियों की ताकत बनाए रखना"
+  },
+  "Manage your diabetes with personalised care, balanced nutrition and healthier lifestyle habits.": {
+    "kn": "ವೈಯಕ್ತೀಕರಿಸಿದ ಆರೈಕೆ, ಸಮತೋಲಿತ ಪೋಷಣೆ ಮತ್ತು ಆರೋಗ್ಯಕರ ಜೀವನಶೈಲಿ ಅಭ್ಯಾಸಗಳೊಂದಿಗೆ ನಿಮ್ಮ ಮಧುಮೇಹವನ್ನು ನಿರ್ವಹಿಸಿ.",
+    "hi": "व्यक्तिगत देखभाल, संतुलित पोषण और स्वस्थ जीवनशैली की आदतों के साथ अपने मधुमेह का प्रबंधन करें।"
+  },
+  "Maternal health conditions during pregnancy": {
+    "kn": "ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ತಾಯಿಯ ಆರೋಗ್ಯ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "गर्भावस्था के दौरान मातृ स्वास्थ्य की स्थितियाँ"
+  },
+  "Maternal nutritional deficiencies": {
+    "kn": "ತಾಯಿಯ ಪೌಷ್ಟಿಕಾಂಶದ ಕೊರತೆಗಳು",
+    "hi": "मातृ पोषण संबंधी कमी"
+  },
+  "Medha": {
+    "kn": "ಮೇಧಾ",
+    "hi": "मेधा"
+  },
+  "Medical attention should be sought if you experience excessive thirst, frequent urination, unexplained weight loss, persistent fatigue, blurred vision or wounds that do not heal.": {
+    "kn": "ನೀವು ಅತಿಯಾದ ಬಾಯಾರಿಕೆ, ಆಗಾಗ್ಗೆ ಮೂತ್ರ ವಿಸರ್ಜನೆ, ವಿವರಿಸಲಾಗದ ತೂಕ ನಷ್ಟ, ನಿರಂತರ ಆಯಾಸ, ಮಂದ ದೃಷ್ಟಿ ಅಥವಾ ವಾಸಿಯಾಗದ ಗಾಯಗಳನ್ನು ಅನುಭವಿಸಿದರೆ ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि आपको अत्यधिक प्यास लगना, बार-बार पेशाब आना, बिना कारण वजन कम होना, लगातार थकान, धुंधली दृष्टि या ठीक न होने वाले घाव का अनुभव हो तो चिकित्सकीय सहायता लेनी चाहिए।"
+  },
+  "Medical attention should be sought if you experience frequently irregular or missed periods, severe menstrual pain, excessive or prolonged bleeding, bleeding between periods or significant changes in your regular menstrual cycle.": {
+    "kn": "ನೀವು ಆಗಾಗ್ಗೆ ಅನಿಯಮಿತ ಅಥವಾ ತಪ್ಪಿದ ಅವಧಿಗಳು, ತೀವ್ರವಾದ ಮುಟ್ಟಿನ ನೋವು, ಅತಿಯಾದ ಅಥವಾ ದೀರ್ಘಕಾಲದ ರಕ್ತಸ್ರಾವ, ಅವಧಿಗಳ ನಡುವೆ ರಕ್ತಸ್ರಾವ ಅಥವಾ ನಿಮ್ಮ ನಿಯಮಿತ ಋತುಚಕ್ರದಲ್ಲಿ ಗಮನಾರ್ಹ ಬದಲಾವಣೆಗಳನ್ನು ಅನುಭವಿಸಿದರೆ ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि आपको बार-बार अनियमित या छूटे हुए मासिक धर्म, गंभीर मासिक धर्म दर्द, अत्यधिक या लंबे समय तक रक्तस्राव, मासिक धर्म के बीच रक्तस्राव या आपके नियमित मासिक धर्म चक्र में महत्वपूर्ण बदलाव का अनुभव होता है, तो चिकित्सा सहायता लेनी चाहिए।"
+  },
+  "Medical attention should be sought if you experience persistent abdominal or lower back pain, painful urination, blood in the urine or recurring urinary discomfort.": {
+    "kn": "ನೀವು ನಿರಂತರ ಹೊಟ್ಟೆ ಅಥವಾ ಕೆಳ ಬೆನ್ನು ನೋವು, ನೋವಿನ ಮೂತ್ರ ವಿಸರ್ಜನೆ, ಮೂತ್ರದಲ್ಲಿ ರಕ್ತ ಅಥವಾ ಮರುಕಳಿಸುವ ಮೂತ್ರದ ಅಸ್ವಸ್ಥತೆಯನ್ನು ಅನುಭವಿಸಿದರೆ ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि आपको लगातार पेट या पीठ के निचले हिस्से में दर्द, पेशाब करने में दर्द, पेशाब में खून या बार-बार मूत्र संबंधी परेशानी का अनुभव हो तो चिकित्सकीय सहायता लेनी चाहिए।"
+  },
+  "Medicines, where appropriate, are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts and customising formulations according to individual requirements.": {
+    "kn": "ಔಷಧಗಳು, ಸೂಕ್ತವಾದಲ್ಲಿ, ಡಾ. ಕೋಟಿಯವರು ಎಚ್ಚರಿಕೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳನ್ನು ಅನುಸರಿಸಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಸೂತ್ರೀಕರಣಗಳನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡುತ್ತಾರೆ.",
+    "hi": "औषधियाँ, जहाँ उपयुक्त हो, डॉ. कोटी द्वारा व्यक्तिगत रूप से सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके, शास्त्रीय आयुर्वेदिक ग्रंथों का पालन करते हुए और व्यक्तिगत आवश्यकताओं के अनुसार फॉर्मूलेशन को अनुकूलित करके तैयार की जाती हैं।"
+  },
+  "Memory and learning.": {
+    "kn": "ಸ್ಮರಣೆ ಮತ್ತು ಕಲಿಕೆ.",
+    "hi": "स्मृति और सीखना."
+  },
+  "Menstrual Health Guidance": {
+    "kn": "ಮುಟ್ಟಿನ ಆರೋಗ್ಯ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "मासिक धर्म स्वास्थ्य मार्गदर्शन"
+  },
+  "Menstrual health is an important aspect of a woman's overall physical and emotional well-being. Irregular periods, painful menstruation, excessive bleeding and changes in menstrual cycles can affect daily activities, energy levels and quality of life.": {
+    "kn": "ಮುಟ್ಟಿನ ಆರೋಗ್ಯವು ಮಹಿಳೆಯ ಒಟ್ಟಾರೆ ದೈಹಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಯೋಗಕ್ಷೇಮದ ಪ್ರಮುಖ ಅಂಶವಾಗಿದೆ. ಅನಿಯಮಿತ ಅವಧಿಗಳು, ನೋವಿನ ಮುಟ್ಟಿನ, ಅತಿಯಾದ ರಕ್ತಸ್ರಾವ ಮತ್ತು ಋತುಚಕ್ರದಲ್ಲಿನ ಬದಲಾವಣೆಗಳು ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳು, ಶಕ್ತಿಯ ಮಟ್ಟಗಳು ಮತ್ತು ಜೀವನದ ಗುಣಮಟ್ಟದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+    "hi": "मासिक धर्म स्वास्थ्य एक महिला के समग्र शारीरिक और भावनात्मक कल्याण का एक महत्वपूर्ण पहलू है। अनियमित मासिक धर्म, दर्दनाक माहवारी, अत्यधिक रक्तस्राव और मासिक धर्म चक्र में परिवर्तन दैनिक गतिविधियों, ऊर्जा स्तर और जीवन की गुणवत्ता को प्रभावित कर सकते हैं।"
+  },
+  "Mental Development": {
+    "kn": "ಮಾನಸಿಕ ಬೆಳವಣಿಗೆ",
+    "hi": "मानसिक विकास"
+  },
+  "Mental fatigue during studies": {
+    "kn": "ಅಧ್ಯಯನದ ಸಮಯದಲ್ಲಿ ಮಾನಸಿಕ ಆಯಾಸ",
+    "hi": "पढ़ाई के दौरान मानसिक थकान होना"
+  },
+  "Monitoring developmental progress and individual care requirements.": {
+    "kn": "ಅಭಿವೃದ್ಧಿಯ ಪ್ರಗತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಆರೈಕೆ ಅಗತ್ಯತೆಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು.",
+    "hi": "विकासात्मक प्रगति और व्यक्तिगत देखभाल आवश्यकताओं की निगरानी करना।"
+  },
+  "Monitoring menstrual patterns and adjusting the care plan according to the patient's individual requirements.": {
+    "kn": "ಮುಟ್ಟಿನ ಮಾದರಿಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ರೋಗಿಯ ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಆರೈಕೆ ಯೋಜನೆಯನ್ನು ಸರಿಹೊಂದಿಸುವುದು.",
+    "hi": "मासिक धर्म पैटर्न की निगरानी करना और रोगी की व्यक्तिगत आवश्यकताओं के अनुसार देखभाल योजना को समायोजित करना।"
+  },
+  "Monitoring progress and adjusting the care plan as required.": {
+    "kn": "ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ಅಗತ್ಯವಿರುವಂತೆ ಆರೈಕೆ ಯೋಜನೆಯನ್ನು ಸರಿಹೊಂದಿಸುವುದು.",
+    "hi": "प्रगति की निगरानी करना और आवश्यकतानुसार देखभाल योजना को समायोजित करना।"
+  },
+  "Monitoring progress and recommending further fertility evaluation when required.": {
+    "kn": "ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ಅಗತ್ಯವಿದ್ದಾಗ ಮತ್ತಷ್ಟು ಫಲವತ್ತತೆಯ ಮೌಲ್ಯಮಾಪನವನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "प्रगति की निगरानी करना और आवश्यकता पड़ने पर आगे प्रजनन मूल्यांकन की सिफारिश करना।"
+  },
+  "Monitoring symptoms and reviewing diagnostic reports to assess progress and determine whether further medical intervention is required.": {
+    "kn": "ರೋಗಲಕ್ಷಣಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ಪ್ರಗತಿಯನ್ನು ನಿರ್ಣಯಿಸಲು ರೋಗನಿರ್ಣಯದ ವರದಿಗಳನ್ನು ಪರಿಶೀಲಿಸುವುದು ಮತ್ತು ಹೆಚ್ಚಿನ ವೈದ್ಯಕೀಯ ಹಸ್ತಕ್ಷೇಪದ ಅಗತ್ಯವಿದೆಯೇ ಎಂದು ನಿರ್ಧರಿಸುವುದು.",
+    "hi": "प्रगति का आकलन करने और यह निर्धारित करने के लिए कि आगे चिकित्सा हस्तक्षेप की आवश्यकता है या नहीं, लक्षणों की निगरानी करना और नैदानिक रिपोर्ट की समीक्षा करना।"
+  },
+  "Monitoring the child's overall health and developmental progress.": {
+    "kn": "ಮಗುವಿನ ಒಟ್ಟಾರೆ ಆರೋಗ್ಯ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು.",
+    "hi": "बच्चे के समग्र स्वास्थ्य और विकासात्मक प्रगति की निगरानी करना।"
+  },
+  "Monitoring the child's progress and providing continued guidance, including specialist assessment where necessary.": {
+    "kn": "ಮಗುವಿನ ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ಅಗತ್ಯವಿರುವಲ್ಲಿ ತಜ್ಞರ ಮೌಲ್ಯಮಾಪನ ಸೇರಿದಂತೆ ನಿರಂತರ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು.",
+    "hi": "बच्चे की प्रगति की निगरानी करना और जहां आवश्यक हो वहां विशेषज्ञ मूल्यांकन सहित निरंतर मार्गदर्शन प्रदान करना।"
+  },
+  "Monitoring the child's progress and recommending further medical evaluation when necessary.": {
+    "kn": "ಮಗುವಿನ ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ಅಗತ್ಯವಿದ್ದಾಗ ಹೆಚ್ಚಿನ ವೈದ್ಯಕೀಯ ಮೌಲ್ಯಮಾಪನವನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "बच्चे की प्रगति की निगरानी करना और आवश्यकता पड़ने पर आगे के चिकित्सा मूल्यांकन की सिफारिश करना।"
+  },
+  "Monitoring the patient's progress and adjusting the care plan according to individual requirements.": {
+    "kn": "ರೋಗಿಯ ಪ್ರಗತಿಯನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಆರೈಕೆ ಯೋಜನೆಯನ್ನು ಸರಿಹೊಂದಿಸುವುದು.",
+    "hi": "रोगी की प्रगति की निगरानी करना और व्यक्तिगत आवश्यकताओं के अनुसार देखभाल योजना को समायोजित करना।"
+  },
+  "Monitoring thyroid reports and overall health alongside prescribed treatment.": {
+    "kn": "ನಿಗದಿತ ಚಿಕಿತ್ಸೆಯ ಜೊತೆಗೆ ಥೈರಾಯ್ಡ್ ವರದಿಗಳು ಮತ್ತು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯವನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡುವುದು.",
+    "hi": "निर्धारित उपचार के साथ-साथ थायराइड रिपोर्ट और समग्र स्वास्थ्य की निगरानी करना।"
+  },
+  "Mood changes and anxiety": {
+    "kn": "ಮೂಡ್ ಬದಲಾವಣೆಗಳು ಮತ್ತು ಆತಂಕ",
+    "hi": "मूड में बदलाव और चिंता"
+  },
+  "Mood swings and irritability": {
+    "kn": "ಮೂಡ್ ಸ್ವಿಂಗ್ ಮತ್ತು ಕಿರಿಕಿರಿ",
+    "hi": "मूड में बदलाव और चिड़चिड़ापन"
+  },
+  "Multiple pregnancies, such as twins or triplets": {
+    "kn": "ಅವಳಿಗಳು ಅಥವಾ ತ್ರಿವಳಿಗಳಂತಹ ಬಹು ಗರ್ಭಧಾರಣೆಗಳು",
+    "hi": "एकाधिक गर्भधारण, जैसे जुड़वाँ या तीन बच्चे"
+  },
+  "Muscle and ligament weakness": {
+    "kn": "ಸ್ನಾಯು ಮತ್ತು ಅಸ್ಥಿರಜ್ಜು ದೌರ್ಬಲ್ಯ",
+    "hi": "मांसपेशियों और स्नायुबंधन की कमजोरी"
+  },
+  "Muscle weakness around the joints": {
+    "kn": "ಕೀಲುಗಳ ಸುತ್ತ ಸ್ನಾಯು ದೌರ್ಬಲ್ಯ",
+    "hi": "जोड़ों के आसपास की मांसपेशियों में कमजोरी"
+  },
+  "Nausea and vomiting": {
+    "kn": "ವಾಕರಿಕೆ ಮತ್ತು ವಾಂತಿ",
+    "hi": "मतली और उल्टी"
+  },
+  "Nurturing young minds and growing bodies through traditional Ayurvedic wisdom and personalised care.": {
+    "kn": "ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಬುದ್ಧಿವಂತಿಕೆ ಮತ್ತು ವೈಯಕ್ತಿಕ ಆರೈಕೆಯ ಮೂಲಕ ಯುವ ಮನಸ್ಸುಗಳನ್ನು ಮತ್ತು ಬೆಳೆಯುತ್ತಿರುವ ದೇಹಗಳನ್ನು ಪೋಷಿಸುವುದು.",
+    "hi": "पारंपरिक आयुर्वेदिक ज्ञान और व्यक्तिगत देखभाल के माध्यम से युवा दिमाग और बढ़ते शरीर का पोषण करना।"
+  },
+  "Nurturing young minds with personalised care and Ayurvedic wisdom.": {
+    "kn": "ವೈಯಕ್ತಿಕ ಕಾಳಜಿ ಮತ್ತು ಆಯುರ್ವೇದ ಬುದ್ಧಿವಂತಿಕೆಯೊಂದಿಗೆ ಯುವ ಮನಸ್ಸುಗಳನ್ನು ಪೋಷಿಸುವುದು.",
+    "hi": "व्यक्तिगत देखभाल और आयुर्वेदिक ज्ञान के साथ युवा दिमागों का पोषण करना।"
+  },
+  "Nutritional Guidance": {
+    "kn": "ಪೌಷ್ಟಿಕಾಂಶದ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "पोषण संबंधी मार्गदर्शन"
+  },
+  "Nutritional deficiencies": {
+    "kn": "ಪೌಷ್ಟಿಕಾಂಶದ ಕೊರತೆಗಳು",
+    "hi": "पोषक तत्वों की कमी"
+  },
+  "Oily skin": {
+    "kn": "ಎಣ್ಣೆಯುಕ್ತ ಚರ್ಮ",
+    "hi": "तैलीय त्वचा"
+  },
+  "Ojas": {
+    "kn": "ಓಜಸ್",
+    "hi": "ओजस"
+  },
+  "Osteoarthritis and cartilage wear": {
+    "kn": "ಅಸ್ಥಿಸಂಧಿವಾತ ಮತ್ತು ಕಾರ್ಟಿಲೆಜ್ ಉಡುಗೆ",
+    "hi": "ऑस्टियोआर्थराइटिस और उपास्थि घिसाव"
+  },
+  "Our Ayurvedic Approach": {
+    "kn": "ನಮ್ಮ ಆಯುರ್ವೇದ ವಿಧಾನ",
+    "hi": "हमारा आयुर्वेदिक दृष्टिकोण"
+  },
+  "Our Focus": {
+    "kn": "ನಮ್ಮ ಗಮನ",
+    "hi": "हमारा फोकस"
+  },
+  "Ovulation disorders": {
+    "kn": "ಅಂಡೋತ್ಪತ್ತಿ ಅಸ್ವಸ್ಥತೆಗಳು",
+    "hi": "ओव्यूलेशन विकार"
+  },
+  "Ovulation-related concerns": {
+    "kn": "ಅಂಡೋತ್ಪತ್ತಿ ಸಂಬಂಧಿತ ಕಾಳಜಿ",
+    "hi": "ओव्यूलेशन संबंधी चिंताएँ"
+  },
+  "PCOD or PCOS-related fertility concerns": {
+    "kn": "PCOD ಅಥವಾ PCOS-ಸಂಬಂಧಿತ ಫಲವತ್ತತೆ ಕಾಳಜಿಗಳು",
+    "hi": "पीसीओडी या पीसीओएस से संबंधित प्रजनन संबंधी चिंताएँ"
+  },
+  "Pain occurring intermittently": {
+    "kn": "ನೋವು ಮಧ್ಯಂತರವಾಗಿ ಸಂಭವಿಸುತ್ತದೆ",
+    "hi": "रुक-रुक कर दर्द होना"
+  },
+  "Pain spreading towards the groin": {
+    "kn": "ಸೊಂಟದ ಕಡೆಗೆ ನೋವು ಹರಡುತ್ತದೆ",
+    "hi": "दर्द कमर की ओर फैल रहा है"
+  },
+  "Pain while sitting or standing": {
+    "kn": "ಕುಳಿತುಕೊಳ್ಳುವಾಗ ಅಥವಾ ನಿಂತಿರುವಾಗ ನೋವು",
+    "hi": "बैठने या खड़े होने पर दर्द होना"
+  },
+  "Painful menstruation and abdominal cramps": {
+    "kn": "ನೋವಿನ ಮುಟ್ಟಿನ ಮತ್ತು ಕಿಬ್ಬೊಟ್ಟೆಯ ಸೆಳೆತ",
+    "hi": "दर्दनाक माहवारी और पेट में ऐंठन"
+  },
+  "Parental Guidance": {
+    "kn": "ಪೋಷಕರ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "माता-पिता का मार्गदर्शन"
+  },
+  "Parents should seek medical attention if their baby experiences slow weight gain, feeding difficulties, persistent digestive concerns or delayed developmental milestones.": {
+    "kn": "ತಮ್ಮ ಮಗು ನಿಧಾನವಾಗಿ ತೂಕ ಹೆಚ್ಚಾಗುವುದು, ಆಹಾರದ ತೊಂದರೆಗಳು, ನಿರಂತರ ಜೀರ್ಣಕಾರಿ ಕಾಳಜಿಗಳು ಅಥವಾ ವಿಳಂಬವಾದ ಬೆಳವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಅನುಭವಿಸಿದರೆ ಪಾಲಕರು ವೈದ್ಯಕೀಯ ಸಹಾಯವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि माता-पिता को अपने बच्चे का वजन धीमी गति से बढ़ने, दूध पिलाने में कठिनाई, लगातार पाचन संबंधी चिंताएँ या विकासात्मक मील के पत्थर में देरी का अनुभव होता है, तो उन्हें चिकित्सकीय सहायता लेनी चाहिए।"
+  },
+  "Parents should seek medical attention if their child experiences delays in achieving age-appropriate milestones such as sitting, crawling, walking, speaking or interacting with others. Persistent difficulties with learning, communication, physical coordination or everyday activities also require professional assessment.": {
+    "kn": "ಕುಳಿತುಕೊಳ್ಳುವುದು, ತೆವಳುವುದು, ನಡೆಯುವುದು, ಮಾತನಾಡುವುದು ಅಥವಾ ಇತರರೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವುದು ಮುಂತಾದ ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಸಾಧಿಸುವಲ್ಲಿ ತಮ್ಮ ಮಗು ವಿಳಂಬವನ್ನು ಅನುಭವಿಸಿದರೆ ಪಾಲಕರು ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಬೇಕು. ಕಲಿಕೆ, ಸಂವಹನ, ದೈಹಿಕ ಸಮನ್ವಯ ಅಥವಾ ದೈನಂದಿನ ಚಟುವಟಿಕೆಗಳೊಂದಿಗೆ ನಿರಂತರ ತೊಂದರೆಗಳು ವೃತ್ತಿಪರ ಮೌಲ್ಯಮಾಪನದ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "यदि उनके बच्चे को बैठने, रेंगने, चलने, बोलने या दूसरों के साथ बातचीत करने जैसे उम्र-उपयुक्त मील के पत्थर हासिल करने में देरी का अनुभव होता है, तो माता-पिता को चिकित्सा सहायता लेनी चाहिए। सीखने, संचार, शारीरिक समन्वय या रोजमर्रा की गतिविधियों में लगातार कठिनाइयों के लिए भी पेशेवर मूल्यांकन की आवश्यकता होती है।"
+  },
+  "Parents should seek medical attention if their child experiences frequent or severe infections, persistent digestive difficulties, poor appetite, inadequate weight gain or delayed developmental milestones.": {
+    "kn": "ತಮ್ಮ ಮಗುವಿಗೆ ಆಗಾಗ್ಗೆ ಅಥವಾ ತೀವ್ರವಾದ ಸೋಂಕುಗಳು, ನಿರಂತರ ಜೀರ್ಣಕಾರಿ ತೊಂದರೆಗಳು, ಕಳಪೆ ಹಸಿವು, ಅಸಮರ್ಪಕ ತೂಕ ಹೆಚ್ಚಾಗುವುದು ಅಥವಾ ವಿಳಂಬವಾದ ಬೆಳವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳನ್ನು ಅನುಭವಿಸಿದರೆ ಪಾಲಕರು ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि उनके बच्चे को बार-बार या गंभीर संक्रमण, लगातार पाचन संबंधी कठिनाइयाँ, भूख कम लगना, अपर्याप्त वजन बढ़ना या विकासात्मक मील के पत्थर में देरी का अनुभव हो तो माता-पिता को चिकित्सकीय सहायता लेनी चाहिए।"
+  },
+  "Parents should seek medical attention if their child experiences persistent memory difficulties, significant problems with concentration, difficulty understanding age-appropriate lessons, sudden behavioural changes or a noticeable decline in academic performance.": {
+    "kn": "ತಮ್ಮ ಮಗುವಿಗೆ ನಿರಂತರ ಸ್ಮರಣೆ ತೊಂದರೆಗಳು, ಏಕಾಗ್ರತೆಯ ಗಮನಾರ್ಹ ಸಮಸ್ಯೆಗಳು, ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಪಾಠಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವಲ್ಲಿ ತೊಂದರೆ, ಹಠಾತ್ ವರ್ತನೆಯ ಬದಲಾವಣೆಗಳು ಅಥವಾ ಶೈಕ್ಷಣಿಕ ಕಾರ್ಯಕ್ಷಮತೆಯಲ್ಲಿ ಗಮನಾರ್ಹ ಕುಸಿತವನ್ನು ಅನುಭವಿಸಿದರೆ ಪಾಲಕರು ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು.",
+    "hi": "यदि उनके बच्चे को लगातार स्मृति संबंधी कठिनाइयों, एकाग्रता के साथ महत्वपूर्ण समस्याएं, उम्र-उपयुक्त पाठों को समझने में कठिनाई, अचानक व्यवहार में परिवर्तन या शैक्षणिक प्रदर्शन में उल्लेखनीय गिरावट का अनुभव होता है, तो माता-पिता को चिकित्सा सहायता लेनी चाहिए।"
+  },
+  "Persistent fatigue and weakness": {
+    "kn": "ನಿರಂತರ ಆಯಾಸ ಮತ್ತು ದೌರ್ಬಲ್ಯ",
+    "hi": "लगातार थकान और कमजोरी रहना"
+  },
+  "Persistent knee and joint pain": {
+    "kn": "ನಿರಂತರ ಮೊಣಕಾಲು ಮತ್ತು ಕೀಲು ನೋವು",
+    "hi": "घुटनों और जोड़ों में लगातार दर्द रहना"
+  },
+  "Persistent nasal congestion": {
+    "kn": "ನಿರಂತರ ಮೂಗಿನ ದಟ್ಟಣೆ",
+    "hi": "लगातार नाक बंद होना"
+  },
+  "Personalised Assessment": {
+    "kn": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಮೌಲ್ಯಮಾಪನ",
+    "hi": "वैयक्तिकृत मूल्यांकन"
+  },
+  "Personalised Ayurvedic Care for Blood Sugar Management and Healthy Living": {
+    "kn": "ರಕ್ತದ ಸಕ್ಕರೆ ನಿರ್ವಹಣೆ ಮತ್ತು ಆರೋಗ್ಯಕರ ಜೀವನಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "रक्त शर्करा प्रबंधन और स्वस्थ जीवन के लिए निजीकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Childhood Growth and Development": {
+    "kn": "ಬಾಲ್ಯದ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಗಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "बचपन की वृद्धि और विकास के लिए वैयक्तिकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Children's Memory and Concentration": {
+    "kn": "ಮಕ್ಕಳ ಸ್ಮರಣೆ ಮತ್ತು ಏಕಾಗ್ರತೆಗಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "बच्चों की याददाश्त और एकाग्रता के लिए निजीकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Children's Respiratory Health": {
+    "kn": "ಮಕ್ಕಳ ಉಸಿರಾಟದ ಆರೋಗ್ಯಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "बच्चों के श्वसन स्वास्थ्य के लिए निजीकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Fertility and Reproductive Health": {
+    "kn": "ಫಲವತ್ತತೆ ಮತ್ತು ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "प्रजनन क्षमता और प्रजनन स्वास्थ्य के लिए व्यक्तिगत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Healthy Skin and Hair": {
+    "kn": "ಆರೋಗ್ಯಕರ ಚರ್ಮ ಮತ್ತು ಕೂದಲಿಗೆ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "स्वस्थ त्वचा और बालों के लिए निजीकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Joint Health and Mobility": {
+    "kn": "ಜಂಟಿ ಆರೋಗ್ಯ ಮತ್ತು ಚಲನಶೀಲತೆಗಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "संयुक्त स्वास्थ्य और गतिशीलता के लिए वैयक्तिकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Kidney Stones and Urinary Health": {
+    "kn": "ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳು ಮತ್ತು ಮೂತ್ರದ ಆರೋಗ್ಯಕ್ಕೆ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "गुर्दे की पथरी और मूत्र स्वास्थ्य के लिए व्यक्तिगत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Menstrual Health and Well-being": {
+    "kn": "ಮುಟ್ಟಿನ ಆರೋಗ್ಯ ಮತ್ತು ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "मासिक धर्म स्वास्थ्य और कल्याण के लिए व्यक्तिगत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic Care for Thyroid Health": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಆರೋಗ್ಯಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "थायराइड स्वास्थ्य के लिए निजीकृत आयुर्वेदिक देखभाल"
+  },
+  "Personalised Ayurvedic care for better thyroid health and overall well-being.": {
+    "kn": "ಉತ್ತಮ ಥೈರಾಯ್ಡ್ ಆರೋಗ್ಯ ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಯುರ್ವೇದ ಆರೈಕೆ.",
+    "hi": "बेहतर थायराइड स्वास्थ्य और समग्र कल्याण के लिए व्यक्तिगत आयुर्वेदिक देखभाल।"
+  },
+  "Personalised Care": {
+    "kn": "ವೈಯಕ್ತೀಕರಿಸಿದ ಆರೈಕೆ",
+    "hi": "वैयक्तिकृत देखभाल"
+  },
+  "Personalised Medicine Preparation": {
+    "kn": "ವೈಯಕ್ತಿಕ ಔಷಧ ತಯಾರಿಕೆ",
+    "hi": "व्यक्तिगत औषधि निर्माण"
+  },
+  "Personalised care for kidney stone concerns and long-term urinary health.": {
+    "kn": "ಕಿಡ್ನಿ ಸ್ಟೋನ್ ಕಾಳಜಿ ಮತ್ತು ದೀರ್ಘಕಾಲದ ಮೂತ್ರದ ಆರೋಗ್ಯಕ್ಕೆ ವೈಯಕ್ತೀಕರಿಸಿದ ಆರೈಕೆ.",
+    "hi": "गुर्दे की पथरी की चिंताओं और दीर्घकालिक मूत्र स्वास्थ्य के लिए वैयक्तिकृत देखभाल।"
+  },
+  "Personally prepared Ayurvedic medicines, where appropriate, using selected raw materials and formulations guided by classical Ayurvedic texts.": {
+    "kn": "ವೈಯಕ್ತಿಕವಾಗಿ ಸಿದ್ಧಪಡಿಸಿದ ಆಯುರ್ವೇದ ಔಷಧಗಳು, ಸೂಕ್ತವಾದಲ್ಲಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳಿಂದ ಮಾರ್ಗದರ್ಶಿಸಲ್ಪಟ್ಟ ಆಯ್ದ ಕಚ್ಚಾ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ಸೂತ್ರೀಕರಣಗಳನ್ನು ಬಳಸಿ.",
+    "hi": "शास्त्रीय आयुर्वेदिक ग्रंथों द्वारा निर्देशित चयनित कच्चे माल और फॉर्मूलेशन का उपयोग करके, जहां उपयुक्त हो, व्यक्तिगत रूप से आयुर्वेदिक दवाएं तैयार की जाती हैं।"
+  },
+  "Physical Activity": {
+    "kn": "ದೈಹಿಕ ಚಟುವಟಿಕೆ",
+    "hi": "शारीरिक गतिविधि"
+  },
+  "Physical Development": {
+    "kn": "ಶಾರೀರಿಕ ಅಭಿವೃದ್ಧಿ",
+    "hi": "शारीरिक विकास"
+  },
+  "Physical inactivity": {
+    "kn": "ದೈಹಿಕ ನಿಷ್ಕ್ರಿಯತೆ",
+    "hi": "शारीरिक निष्क्रियता"
+  },
+  "Physical strength and resilience.": {
+    "kn": "ದೈಹಿಕ ಶಕ್ತಿ ಮತ್ತು ಸ್ಥಿತಿಸ್ಥಾಪಕತ್ವ.",
+    "hi": "शारीरिक शक्ति और लचीलापन."
+  },
+  "Placental complications": {
+    "kn": "ಜರಾಯು ತೊಡಕುಗಳು",
+    "hi": "अपरा संबंधी जटिलताएँ"
+  },
+  "Polycystic Ovary Syndrome (PCOS)": {
+    "kn": "ಪಾಲಿಸಿಸ್ಟಿಕ್ ಓವರಿ ಸಿಂಡ್ರೋಮ್ (PCOS)",
+    "hi": "पॉलीसिस्टिक ओवरी सिंड्रोम (पीसीओएस)"
+  },
+  "Poor appetite": {
+    "kn": "ಕಳಪೆ ಹಸಿವು",
+    "hi": "भूख कम लगना"
+  },
+  "Poor attention and concentration": {
+    "kn": "ಕಳಪೆ ಗಮನ ಮತ್ತು ಏಕಾಗ್ರತೆ",
+    "hi": "ख़राब ध्यान और एकाग्रता"
+  },
+  "Poor growth and development": {
+    "kn": "ಕಳಪೆ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿ",
+    "hi": "ख़राब वृद्धि और विकास"
+  },
+  "Possible Causes": {
+    "kn": "ಸಂಭವನೀಯ ಕಾರಣಗಳು",
+    "hi": "संभावित कारण"
+  },
+  "Possible Causes and Contributing Factors": {
+    "kn": "ಸಂಭವನೀಯ ಕಾರಣಗಳು ಮತ್ತು ಕೊಡುಗೆ ಅಂಶಗಳು",
+    "hi": "संभावित कारण और योगदान देने वाले कारक"
+  },
+  "Possible Causes and Risk Factors": {
+    "kn": "ಸಂಭವನೀಯ ಕಾರಣಗಳು ಮತ್ತು ಅಪಾಯಕಾರಿ ಅಂಶಗಳು",
+    "hi": "संभावित कारण और जोखिम कारक"
+  },
+  "Premature birth": {
+    "kn": "ಅಕಾಲಿಕ ಜನನ",
+    "hi": "समय से पहले जन्म"
+  },
+  "Premature birth or low birth weight": {
+    "kn": "ಅಕಾಲಿಕ ಜನನ ಅಥವಾ ಕಡಿಮೆ ತೂಕದ ಜನನ",
+    "hi": "समय से पहले जन्म या जन्म के समय कम वजन"
+  },
+  "Premenstrual discomfort (PMS)": {
+    "kn": "ಪ್ರೀ ಮೆನ್ಸ್ಟ್ರುವಲ್ ಅಸ್ವಸ್ಥತೆ (PMS)",
+    "hi": "मासिक धर्म से पहले असुविधा (पीएमएस)"
+  },
+  "Previous history of kidney stones": {
+    "kn": "ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲುಗಳ ಹಿಂದಿನ ಇತಿಹಾಸ",
+    "hi": "गुर्दे की पथरी का पिछला इतिहास"
+  },
+  "Previous joint injuries": {
+    "kn": "ಹಿಂದಿನ ಜಂಟಿ ಗಾಯಗಳು",
+    "hi": "पिछली संयुक्त चोटें"
+  },
+  "Promoting balanced nutrition and healthy routines": {
+    "kn": "ಸಮತೋಲಿತ ಪೋಷಣೆ ಮತ್ತು ಆರೋಗ್ಯಕರ ದಿನಚರಿಗಳನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "संतुलित पोषण और स्वस्थ दिनचर्या को बढ़ावा देना"
+  },
+  "Promoting long-term joint health": {
+    "kn": "ದೀರ್ಘಕಾಲದ ಜಂಟಿ ಆರೋಗ್ಯವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "दीर्घकालिक संयुक्त स्वास्थ्य को बढ़ावा देना"
+  },
+  "Promoting long-term menstrual health": {
+    "kn": "ದೀರ್ಘಾವಧಿಯ ಮುಟ್ಟಿನ ಆರೋಗ್ಯವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "दीर्घकालिक मासिक धर्म स्वास्थ्य को बढ़ावा देना"
+  },
+  "Promoting long-term thyroid health": {
+    "kn": "ದೀರ್ಘಾವಧಿಯ ಥೈರಾಯ್ಡ್ ಆರೋಗ್ಯವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "दीर्घकालिक थायराइड स्वास्थ्य को बढ़ावा देना"
+  },
+  "Promoting long-term urinary health": {
+    "kn": "ದೀರ್ಘಕಾಲದ ಮೂತ್ರದ ಆರೋಗ್ಯವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "दीर्घकालिक मूत्र स्वास्थ्य को बढ़ावा देना"
+  },
+  "Promoting mental and emotional well-being": {
+    "kn": "ಮಾನಸಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಯೋಗಕ್ಷೇಮವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "मानसिक और भावनात्मक कल्याण को बढ़ावा देना"
+  },
+  "Promoting overall health and well-being": {
+    "kn": "ಒಟ್ಟಾರೆ ಆರೋಗ್ಯ ಮತ್ತು ಯೋಗಕ್ಷೇಮವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "समग्र स्वास्थ्य और खुशहाली को बढ़ावा देना"
+  },
+  "Promoting overall well-being": {
+    "kn": "ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "समग्र कल्याण को बढ़ावा देना"
+  },
+  "Promoting overall well-being and confidence": {
+    "kn": "ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮ ಮತ್ತು ಆತ್ಮವಿಶ್ವಾಸವನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "समग्र कल्याण और आत्मविश्वास को बढ़ावा देना"
+  },
+  "Promoting regular physical activity": {
+    "kn": "ನಿಯಮಿತ ದೈಹಿಕ ಚಟುವಟಿಕೆಯನ್ನು ಉತ್ತೇಜಿಸುವುದು",
+    "hi": "नियमित शारीरिक गतिविधि को बढ़ावा देना"
+  },
+  "Prompt medical attention is particularly important if the child loses previously acquired skills, shows unusual muscle stiffness or weakness, or experiences a sudden change in behaviour or development.": {
+    "kn": "ಮಗುವು ಹಿಂದೆ ಸ್ವಾಧೀನಪಡಿಸಿಕೊಂಡ ಕೌಶಲ್ಯಗಳನ್ನು ಕಳೆದುಕೊಂಡರೆ, ಅಸಾಮಾನ್ಯ ಸ್ನಾಯುವಿನ ಬಿಗಿತ ಅಥವಾ ದೌರ್ಬಲ್ಯವನ್ನು ತೋರಿಸಿದರೆ ಅಥವಾ ನಡವಳಿಕೆ ಅಥವಾ ಬೆಳವಣಿಗೆಯಲ್ಲಿ ಹಠಾತ್ ಬದಲಾವಣೆಯನ್ನು ಅನುಭವಿಸಿದರೆ ತ್ವರಿತ ವೈದ್ಯಕೀಯ ಗಮನವು ವಿಶೇಷವಾಗಿ ಮುಖ್ಯವಾಗಿದೆ.",
+    "hi": "यदि बच्चा पहले से अर्जित कौशल खो देता है, असामान्य मांसपेशियों में कठोरता या कमजोरी दिखाता है, या व्यवहार या विकास में अचानक परिवर्तन का अनुभव करता है, तो शीघ्र चिकित्सा ध्यान विशेष रूप से महत्वपूर्ण है।"
+  },
+  "Providing age-appropriate dietary recommendations.": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಆಹಾರ ಶಿಫಾರಸುಗಳನ್ನು ಒದಗಿಸುವುದು.",
+    "hi": "आयु-उपयुक्त आहार संबंधी अनुशंसाएँ प्रदान करना।"
+  },
+  "Providing age-appropriate guidance based on Ayurvedic principles of digestion and nourishment.": {
+    "kn": "ಜೀರ್ಣಕ್ರಿಯೆ ಮತ್ತು ಪೋಷಣೆಯ ಆಯುರ್ವೇದ ತತ್ವಗಳ ಆಧಾರದ ಮೇಲೆ ವಯಸ್ಸಿಗೆ ಸೂಕ್ತವಾದ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು.",
+    "hi": "पाचन और पोषण के आयुर्वेदिक सिद्धांतों के आधार पर आयु-उपयुक्त मार्गदर्शन प्रदान करना।"
+  },
+  "Providing compassionate and confidential guidance": {
+    "kn": "ಸಹಾನುಭೂತಿ ಮತ್ತು ಗೌಪ್ಯ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು",
+    "hi": "दयालु और गोपनीय मार्गदर्शन प्रदान करना"
+  },
+  "Providing continued guidance according to the baby's changing developmental needs.": {
+    "kn": "ಮಗುವಿನ ಬದಲಾಗುತ್ತಿರುವ ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ನಿರಂತರ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು.",
+    "hi": "शिशु की बदलती विकासात्मक आवश्यकताओं के अनुसार निरंतर मार्गदर्शन प्रदान करना।"
+  },
+  "Providing individualised guidance on menstrual hygiene, cycle tracking and managing everyday discomfort.": {
+    "kn": "ಮುಟ್ಟಿನ ನೈರ್ಮಲ್ಯ, ಸೈಕಲ್ ಟ್ರ್ಯಾಕಿಂಗ್ ಮತ್ತು ದೈನಂದಿನ ಅಸ್ವಸ್ಥತೆಯನ್ನು ನಿರ್ವಹಿಸುವ ಕುರಿತು ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು.",
+    "hi": "मासिक धर्म स्वच्छता, चक्र ट्रैकिंग और रोजमर्रा की परेशानी के प्रबंधन पर व्यक्तिगत मार्गदर्शन प्रदान करना।"
+  },
+  "Providing personalised childhood wellness guidance": {
+    "kn": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಬಾಲ್ಯದ ಕ್ಷೇಮ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುವುದು",
+    "hi": "व्यक्तिगत बचपन कल्याण मार्गदर्शन प्रदान करना"
+  },
+  "Receding hairline": {
+    "kn": "ಹಿಮ್ಮೆಟ್ಟಿಸುವ ಕೂದಲು",
+    "hi": "घटती हुई हेयरलाइन"
+  },
+  "Recommending appropriate skin hygiene, scalp care and external applications where suitable.": {
+    "kn": "ಸೂಕ್ತವಾದ ಚರ್ಮದ ನೈರ್ಮಲ್ಯ, ನೆತ್ತಿಯ ಆರೈಕೆ ಮತ್ತು ಬಾಹ್ಯ ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಸೂಕ್ತವಾಗಿ ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "उचित त्वचा स्वच्छता, खोपड़ी की देखभाल और जहां उपयुक्त हो, बाहरी अनुप्रयोगों की सिफारिश करना।"
+  },
+  "Recommending balanced nutrition according to the patient's health condition.": {
+    "kn": "ರೋಗಿಯ ಆರೋಗ್ಯ ಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ಸಮತೋಲಿತ ಪೋಷಣೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "रोगी की स्वास्थ्य स्थिति के अनुसार संतुलित पोषण की सिफारिश करना।"
+  },
+  "Recommending balanced nutrition to support healthy growth and development.": {
+    "kn": "ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯನ್ನು ಬೆಂಬಲಿಸಲು ಸಮತೋಲಿತ ಪೋಷಣೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "स्वस्थ वृद्धि और विकास को समर्थन देने के लिए संतुलित पोषण की सिफारिश करना।"
+  },
+  "Recommending balanced nutrition to support menstrual health and overall nourishment.": {
+    "kn": "ಮುಟ್ಟಿನ ಆರೋಗ್ಯ ಮತ್ತು ಒಟ್ಟಾರೆ ಪೋಷಣೆಯನ್ನು ಬೆಂಬಲಿಸಲು ಸಮತೋಲಿತ ಪೋಷಣೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "मासिक धर्म स्वास्थ्य और समग्र पोषण का समर्थन करने के लिए संतुलित पोषण की सिफारिश करना।"
+  },
+  "Recommending balanced nutrition to support overall reproductive health.": {
+    "kn": "ಒಟ್ಟಾರೆ ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸಲು ಸಮತೋಲಿತ ಪೋಷಣೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "समग्र प्रजनन स्वास्थ्य को समर्थन देने के लिए संतुलित पोषण की सिफ़ारिश करना।"
+  },
+  "Recommending balanced nutrition to support overall skin and hair health.": {
+    "kn": "ಒಟ್ಟಾರೆ ಚರ್ಮ ಮತ್ತು ಕೂದಲಿನ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸಲು ಸಮತೋಲಿತ ಪೋಷಣೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "समग्र त्वचा और बालों के स्वास्थ्य का समर्थन करने के लिए संतुलित पोषण की सिफारिश करना।"
+  },
+  "Recommending balanced, personalised dietary plans, including suitable millets, whole grains and fibre-rich foods according to individual nutritional requirements.": {
+    "kn": "ವೈಯಕ್ತಿಕ ಪೌಷ್ಟಿಕಾಂಶದ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಸೂಕ್ತವಾದ ರಾಗಿಗಳು, ಧಾನ್ಯಗಳು ಮತ್ತು ಫೈಬರ್-ಭರಿತ ಆಹಾರಗಳನ್ನು ಒಳಗೊಂಡಂತೆ ಸಮತೋಲಿತ, ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಹಾರದ ಯೋಜನೆಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "व्यक्तिगत पोषण संबंधी आवश्यकताओं के अनुसार उपयुक्त बाजरा, साबुत अनाज और फाइबर युक्त खाद्य पदार्थों सहित संतुलित, व्यक्तिगत आहार योजनाओं की सिफारिश करना।"
+  },
+  "Recommending personalised dietary modifications based on the type of kidney stone and the patient's nutritional needs.": {
+    "kn": "ಮೂತ್ರಪಿಂಡದ ಕಲ್ಲಿನ ಪ್ರಕಾರ ಮತ್ತು ರೋಗಿಯ ಪೌಷ್ಟಿಕಾಂಶದ ಅಗತ್ಯಗಳನ್ನು ಆಧರಿಸಿ ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆಹಾರದ ಮಾರ್ಪಾಡುಗಳನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "गुर्दे की पथरी के प्रकार और रोगी की पोषण संबंधी आवश्यकताओं के आधार पर व्यक्तिगत आहार संशोधन की सिफारिश करना।"
+  },
+  "Recommending suitable exercises and regular physical activity according to the patient's health condition.": {
+    "kn": "ರೋಗಿಯ ಆರೋಗ್ಯ ಸ್ಥಿತಿಗೆ ಅನುಗುಣವಾಗಿ ಸೂಕ್ತವಾದ ವ್ಯಾಯಾಮ ಮತ್ತು ನಿಯಮಿತ ದೈಹಿಕ ಚಟುವಟಿಕೆಯನ್ನು ಶಿಫಾರಸು ಮಾಡುವುದು.",
+    "hi": "रोगी की स्वास्थ्य स्थिति के अनुसार उपयुक्त व्यायाम और नियमित शारीरिक गतिविधि की सिफारिश करना।"
+  },
+  "Recurrent Respiratory Infections in Children": {
+    "kn": "ಮಕ್ಕಳಲ್ಲಿ ಪುನರಾವರ್ತಿತ ಉಸಿರಾಟದ ಸೋಂಕುಗಳು",
+    "hi": "बच्चों में बार-बार होने वाला श्वसन संक्रमण"
+  },
+  "Recurrent illnesses": {
+    "kn": "ಮರುಕಳಿಸುವ ರೋಗಗಳು",
+    "hi": "बार-बार होने वाली बीमारियाँ"
+  },
+  "Recurrent infections": {
+    "kn": "ಮರುಕಳಿಸುವ ಸೋಂಕುಗಳು",
+    "hi": "बार-बार संक्रमण होना"
+  },
+  "Recurrent throat infections": {
+    "kn": "ಪುನರಾವರ್ತಿತ ಗಂಟಲಿನ ಸೋಂಕುಗಳು",
+    "hi": "बार-बार गले में संक्रमण होना"
+  },
+  "Recurrent urinary tract infections": {
+    "kn": "ಮರುಕಳಿಸುವ ಮೂತ್ರದ ಸೋಂಕುಗಳು",
+    "hi": "बार-बार मूत्र मार्ग में संक्रमण होना"
+  },
+  "Reduced joint flexibility": {
+    "kn": "ಜಂಟಿ ನಮ್ಯತೆ ಕಡಿಮೆಯಾಗಿದೆ",
+    "hi": "जोड़ों का लचीलापन कम होना"
+  },
+  "Reduced muscle strength": {
+    "kn": "ಸ್ನಾಯುವಿನ ಶಕ್ತಿ ಕಡಿಮೆಯಾಗಿದೆ",
+    "hi": "मांसपेशियों की ताकत कम होना"
+  },
+  "Reducing risk factors associated with diabetes complications": {
+    "kn": "ಮಧುಮೇಹದ ತೊಡಕುಗಳಿಗೆ ಸಂಬಂಧಿಸಿದ ಅಪಾಯಕಾರಿ ಅಂಶಗಳನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು",
+    "hi": "मधुमेह की जटिलताओं से जुड़े जोखिम कारकों को कम करना"
+  },
+  "Regular Follow-up": {
+    "kn": "ನಿಯಮಿತ ಅನುಸರಣೆ",
+    "hi": "नियमित अनुवर्ती"
+  },
+  "Regular Monitoring": {
+    "kn": "ನಿಯಮಿತ ಮಾನಿಟರಿಂಗ್",
+    "hi": "नियमित निगरानी"
+  },
+  "Regular paediatric check-ups and growth monitoring are essential to identify health concerns early and support the baby's healthy growth and development.": {
+    "kn": "ಆರೋಗ್ಯದ ಕಾಳಜಿಯನ್ನು ಮೊದಲೇ ಗುರುತಿಸಲು ಮತ್ತು ಮಗುವಿನ ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸಲು ನಿಯಮಿತ ಮಕ್ಕಳ ತಪಾಸಣೆ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಮೇಲ್ವಿಚಾರಣೆ ಅತ್ಯಗತ್ಯ.",
+    "hi": "स्वास्थ्य संबंधी चिंताओं की शीघ्र पहचान करने और बच्चे के स्वस्थ विकास में सहायता के लिए नियमित बाल चिकित्सा जांच और विकास निगरानी आवश्यक है।"
+  },
+  "Regular thyroid monitoring and medical supervision are essential for effective thyroid management.": {
+    "kn": "ಪರಿಣಾಮಕಾರಿ ಥೈರಾಯ್ಡ್ ನಿರ್ವಹಣೆಗೆ ನಿಯಮಿತ ಥೈರಾಯ್ಡ್ ಮೇಲ್ವಿಚಾರಣೆ ಮತ್ತು ವೈದ್ಯಕೀಯ ಮೇಲ್ವಿಚಾರಣೆ ಅತ್ಯಗತ್ಯ.",
+    "hi": "प्रभावी थायराइड प्रबंधन के लिए नियमित थायराइड निगरानी और चिकित्सा पर्यवेक्षण आवश्यक है।"
+  },
+  "Repeated chest infections": {
+    "kn": "ಪುನರಾವರ್ತಿತ ಎದೆಯ ಸೋಂಕುಗಳು",
+    "hi": "बार-बार छाती में संक्रमण होना"
+  },
+  "Repeated hospital admissions due to respiratory infections": {
+    "kn": "ಉಸಿರಾಟದ ಸೋಂಕಿನಿಂದ ಪುನರಾವರ್ತಿತ ಆಸ್ಪತ್ರೆಗೆ ದಾಖಲಾಗುವುದು",
+    "hi": "श्वसन संक्रमण के कारण बार-बार अस्पताल में भर्ती होना"
+  },
+  "Restricted growth during pregnancy": {
+    "kn": "ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ನಿರ್ಬಂಧಿತ ಬೆಳವಣಿಗೆ",
+    "hi": "गर्भावस्था के दौरान सीमित वृद्धि"
+  },
+  "Scanty menstrual flow": {
+    "kn": "ಕಡಿಮೆ ಮುಟ್ಟಿನ ಹರಿವು",
+    "hi": "कम मासिक धर्म प्रवाह"
+  },
+  "Seek immediate medical attention if you experience severe pain, fever, chills, persistent vomiting or an inability to pass urine.": {
+    "kn": "ನೀವು ತೀವ್ರವಾದ ನೋವು, ಜ್ವರ, ಶೀತ, ನಿರಂತರ ವಾಂತಿ ಅಥವಾ ಮೂತ್ರವನ್ನು ರವಾನಿಸಲು ಅಸಮರ್ಥತೆಯನ್ನು ಅನುಭವಿಸಿದರೆ ತಕ್ಷಣದ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಿರಿ.",
+    "hi": "यदि आपको गंभीर दर्द, बुखार, ठंड लगना, लगातार उल्टी या पेशाब करने में असमर्थता का अनुभव हो तो तुरंत चिकित्सा सहायता लें।"
+  },
+  "Seek immediate medical attention if you experience severe vomiting, breathing difficulties, confusion or loss of consciousness.": {
+    "kn": "ನೀವು ತೀವ್ರವಾದ ವಾಂತಿ, ಉಸಿರಾಟದ ತೊಂದರೆ, ಗೊಂದಲ ಅಥವಾ ಪ್ರಜ್ಞೆಯ ನಷ್ಟವನ್ನು ಅನುಭವಿಸಿದರೆ ತಕ್ಷಣದ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಿರಿ.",
+    "hi": "यदि आपको गंभीर उल्टी, सांस लेने में कठिनाई, भ्रम या चेतना की हानि का अनुभव हो तो तुरंत चिकित्सा सहायता लें।"
+  },
+  "Seek medical attention if you experience persistent fatigue, unexplained weight changes, neck swelling, excessive hair loss or irregular heartbeats. Severe breathing difficulties, chest pain or fainting require immediate medical attention.": {
+    "kn": "ನೀವು ನಿರಂತರ ಆಯಾಸ, ವಿವರಿಸಲಾಗದ ತೂಕ ಬದಲಾವಣೆಗಳು, ಕುತ್ತಿಗೆ ಊತ, ಅತಿಯಾದ ಕೂದಲು ಉದುರುವಿಕೆ ಅಥವಾ ಅನಿಯಮಿತ ಹೃದಯ ಬಡಿತಗಳನ್ನು ಅನುಭವಿಸಿದರೆ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಿರಿ. ತೀವ್ರವಾದ ಉಸಿರಾಟದ ತೊಂದರೆಗಳು, ಎದೆ ನೋವು ಅಥವಾ ಮೂರ್ಛೆ ತಕ್ಷಣವೇ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "यदि आप लगातार थकान, अस्पष्टीकृत वजन परिवर्तन, गर्दन में सूजन, अत्यधिक बाल झड़ने या अनियमित दिल की धड़कन का अनुभव करते हैं तो चिकित्सकीय सहायता लें। साँस लेने में गंभीर कठिनाई, सीने में दर्द या बेहोशी के लिए तत्काल चिकित्सा ध्यान देने की आवश्यकता होती है।"
+  },
+  "Seek medical attention if you experience persistent joint pain, swelling, stiffness or difficulty walking. Sudden severe pain, inability to bear weight or joint swelling accompanied by fever requires urgent medical attention.": {
+    "kn": "ನೀವು ನಿರಂತರವಾದ ಕೀಲು ನೋವು, ಊತ, ಬಿಗಿತ ಅಥವಾ ನಡೆಯಲು ತೊಂದರೆ ಅನುಭವಿಸುತ್ತಿದ್ದರೆ ವೈದ್ಯಕೀಯ ಆರೈಕೆಯನ್ನು ಪಡೆಯಿರಿ. ಹಠಾತ್ ತೀವ್ರವಾದ ನೋವು, ತೂಕವನ್ನು ತಡೆದುಕೊಳ್ಳಲು ಅಸಮರ್ಥತೆ ಅಥವಾ ಜ್ವರದೊಂದಿಗೆ ಜಂಟಿ ಊತವು ತುರ್ತು ವೈದ್ಯಕೀಯ ಆರೈಕೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "यदि आपको लगातार जोड़ों में दर्द, सूजन, कठोरता या चलने में कठिनाई का अनुभव हो तो चिकित्सकीय सहायता लें। अचानक गंभीर दर्द, वजन सहन करने में असमर्थता या बुखार के साथ जोड़ों में सूजन के लिए तत्काल चिकित्सा ध्यान देने की आवश्यकता होती है।"
+  },
+  "Seek medical attention if you experience persistent or painful acne, severe skin inflammation, increasing acne scars, sudden or excessive hair loss, bald patches or persistent scalp irritation.": {
+    "kn": "ನೀವು ನಿರಂತರ ಅಥವಾ ನೋವಿನ ಮೊಡವೆ, ತೀವ್ರವಾದ ಚರ್ಮದ ಉರಿಯೂತ, ಹೆಚ್ಚುತ್ತಿರುವ ಮೊಡವೆ ಗುರುತುಗಳು, ಹಠಾತ್ ಅಥವಾ ಅತಿಯಾದ ಕೂದಲು ಉದುರುವಿಕೆ, ಬೋಳು ತೇಪೆಗಳು ಅಥವಾ ನಿರಂತರ ನೆತ್ತಿಯ ಕಿರಿಕಿರಿಯನ್ನು ಅನುಭವಿಸಿದರೆ ವೈದ್ಯಕೀಯ ಚಿಕಿತ್ಸೆ ಪಡೆಯಿರಿ.",
+    "hi": "यदि आपको लगातार या दर्दनाक मुँहासे, गंभीर त्वचा की सूजन, मुँहासे के निशान बढ़ने, अचानक या अत्यधिक बालों के झड़ने, गंजे पैच या लगातार खोपड़ी की जलन का अनुभव हो तो चिकित्सकीय सहायता लें।"
+  },
+  "Seek urgent medical attention for heavy bleeding accompanied by dizziness or fainting, or unusual bleeding and abdominal pain when pregnancy is possible. Early assessment helps identify underlying conditions and determine appropriate care.": {
+    "kn": "ತಲೆತಿರುಗುವಿಕೆ ಅಥವಾ ಮೂರ್ಛೆಯೊಂದಿಗೆ ಹೆಚ್ಚಿನ ರಕ್ತಸ್ರಾವ ಉಂಟಾದರೆ, ಅಥವಾ ಗರ್ಭಧಾರಣೆಯ ಸಾಧ್ಯತೆಯಿರುವಾಗ ಅಸಹಜ ರಕ್ತಸ್ರಾವ ಮತ್ತು ಹೊಟ್ಟೆ ನೋವು ಕಾಣಿಸಿಕೊಂಡರೆ ತುರ್ತು ವೈದ್ಯಕೀಯ ಆರೈಕೆ ಪಡೆಯಿರಿ. ಆರಂಭಿಕ ಮೌಲ್ಯಮಾಪನವು ಮೂಲ ಸಮಸ್ಯೆಗಳನ್ನು ಗುರುತಿಸಿ ಸೂಕ್ತ ಆರೈಕೆಯನ್ನು ನಿರ್ಧರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "hi": "अधिक रक्तस्राव के साथ चक्कर आने या बेहोशी होने पर, या गर्भावस्था की संभावना होने पर असामान्य रक्तस्राव और पेट दर्द होने पर तुरंत चिकित्सा सहायता लें। प्रारंभिक जांच से अंतर्निहित स्थितियों की पहचान और उचित देखभाल तय करने में मदद मिलती है।"
+  },
+  "Sensitivity to heat or cold": {
+    "kn": "ಶಾಖ ಅಥವಾ ಶೀತಕ್ಕೆ ಸೂಕ್ಷ್ಮತೆ",
+    "hi": "गर्मी या ठंड के प्रति संवेदनशीलता"
+  },
+  "Sharp pain in the lower back or abdomen": {
+    "kn": "ಕೆಳ ಬೆನ್ನಿನಲ್ಲಿ ಅಥವಾ ಹೊಟ್ಟೆಯಲ್ಲಿ ತೀಕ್ಷ್ಣವಾದ ನೋವು",
+    "hi": "पीठ के निचले हिस्से या पेट में तेज दर्द"
+  },
+  "Short attention span": {
+    "kn": "ಕಡಿಮೆ ಗಮನದ ಅವಧಿ",
+    "hi": "अल्प ध्यान अवधि"
+  },
+  "Significant changes in body weight": {
+    "kn": "ದೇಹದ ತೂಕದಲ್ಲಿ ಗಮನಾರ್ಹ ಬದಲಾವಣೆಗಳು",
+    "hi": "शरीर के वजन में महत्वपूर्ण परिवर्तन"
+  },
+  "Skin and Hair Care Guidance": {
+    "kn": "ಚರ್ಮ ಮತ್ತು ಕೂದಲಿನ ಆರೈಕೆ ಮಾರ್ಗದರ್ಶನ",
+    "hi": "त्वचा और बालों की देखभाल संबंधी मार्गदर्शन"
+  },
+  "Skin redness and inflammation": {
+    "kn": "ಚರ್ಮದ ಕೆಂಪು ಮತ್ತು ಉರಿಯೂತ",
+    "hi": "त्वचा की लालिमा और सूजन"
+  },
+  "Slow growth and weight gain": {
+    "kn": "ನಿಧಾನ ಬೆಳವಣಿಗೆ ಮತ್ತು ತೂಕ ಹೆಚ್ಚಾಗುವುದು",
+    "hi": "धीमी वृद्धि और वजन बढ़ना"
+  },
+  "Slow healing of wounds": {
+    "kn": "ಗಾಯಗಳನ್ನು ನಿಧಾನವಾಗಿ ಗುಣಪಡಿಸುವುದು",
+    "hi": "घावों का धीरे-धीरे ठीक होना"
+  },
+  "Slow learning and understanding": {
+    "kn": "ನಿಧಾನ ಕಲಿಕೆ ಮತ್ತು ತಿಳುವಳಿಕೆ",
+    "hi": "धीमी गति से सीखना और समझना"
+  },
+  "Slow weight gain": {
+    "kn": "ನಿಧಾನ ತೂಕ ಹೆಚ್ಚಾಗುವುದು",
+    "hi": "धीरे-धीरे वजन बढ़ना"
+  },
+  "Smriti": {
+    "kn": "ಸ್ಮೃತಿ",
+    "hi": "स्मृति"
+  },
+  "Some individuals may have diabetes without noticeable symptoms, making regular blood sugar screening important.": {
+    "kn": "ಕೆಲವು ವ್ಯಕ್ತಿಗಳು ಗಮನಾರ್ಹವಾದ ರೋಗಲಕ್ಷಣಗಳಿಲ್ಲದೆ ಮಧುಮೇಹವನ್ನು ಹೊಂದಿರಬಹುದು, ನಿಯಮಿತ ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ಪರೀಕ್ಷೆಯು ಮುಖ್ಯವಾಗಿದೆ.",
+    "hi": "कुछ व्यक्तियों को बिना किसी स्पष्ट लक्षण के मधुमेह हो सकता है, जिससे नियमित रक्त शर्करा जांच महत्वपूर्ण हो जाती है।"
+  },
+  "Stress and emotional disturbances": {
+    "kn": "ಒತ್ತಡ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಅಡಚಣೆಗಳು",
+    "hi": "तनाव और भावनात्मक अशांति"
+  },
+  "Stress and inadequate sleep": {
+    "kn": "ಒತ್ತಡ ಮತ್ತು ಅಸಮರ್ಪಕ ನಿದ್ರೆ",
+    "hi": "तनाव और अपर्याप्त नींद"
+  },
+  "Suitable exercises to support joint mobility and muscle strength.": {
+    "kn": "ಜಂಟಿ ಚಲನಶೀಲತೆ ಮತ್ತು ಸ್ನಾಯುವಿನ ಬಲವನ್ನು ಬೆಂಬಲಿಸಲು ಸೂಕ್ತವಾದ ವ್ಯಾಯಾಮಗಳು.",
+    "hi": "जोड़ों की गतिशीलता और मांसपेशियों की मजबूती के लिए उपयुक्त व्यायाम।"
+  },
+  "Supporting appropriate infant feeding and maternal nutrition.": {
+    "kn": "ಸೂಕ್ತವಾದ ಶಿಶು ಆಹಾರ ಮತ್ತು ತಾಯಿಯ ಪೋಷಣೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು.",
+    "hi": "उचित शिशु आहार और मातृ पोषण का समर्थन करना।"
+  },
+  "Supporting cognitive development": {
+    "kn": "ಅರಿವಿನ ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "संज्ञानात्मक विकास का समर्थन करना"
+  },
+  "Supporting comfortable everyday movement": {
+    "kn": "ಆರಾಮದಾಯಕ ದೈನಂದಿನ ಚಲನೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "आरामदायक रोजमर्रा की गतिविधि का समर्थन करना"
+  },
+  "Supporting confidence in everyday learning": {
+    "kn": "ದೈನಂದಿನ ಕಲಿಕೆಯಲ್ಲಿ ವಿಶ್ವಾಸವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "रोजमर्रा की पढ़ाई में आत्मविश्वास का समर्थन करना"
+  },
+  "Supporting couples throughout their fertility journey": {
+    "kn": "ತಮ್ಮ ಫಲವತ್ತತೆ ಪ್ರಯಾಣದ ಉದ್ದಕ್ಕೂ ದಂಪತಿಗಳನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "दम्पतियों को उनकी प्रजनन यात्रा के दौरान सहायता करना"
+  },
+  "Supporting digestive health": {
+    "kn": "ಜೀರ್ಣಕಾರಿ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "पाचन स्वास्थ्य में सहायक"
+  },
+  "Supporting effective blood sugar management": {
+    "kn": "ಪರಿಣಾಮಕಾರಿ ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ನಿರ್ವಹಣೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "प्रभावी रक्त शर्करा प्रबंधन का समर्थन करना"
+  },
+  "Supporting hair and scalp nourishment": {
+    "kn": "ಕೂದಲು ಮತ್ತು ನೆತ್ತಿಯ ಪೋಷಣೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "बालों और खोपड़ी के पोषण में सहायक"
+  },
+  "Supporting healthy energy levels": {
+    "kn": "ಆರೋಗ್ಯಕರ ಶಕ್ತಿಯ ಮಟ್ಟವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्वस्थ ऊर्जा स्तरों का समर्थन करना"
+  },
+  "Supporting healthy growth and development": {
+    "kn": "ಆರೋಗ್ಯಕರ ಬೆಳವಣಿಗೆ ಮತ್ತು ಅಭಿವೃದ್ಧಿಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्वस्थ वृद्धि और विकास का समर्थन करना"
+  },
+  "Supporting healthy menstrual cycles": {
+    "kn": "ಆರೋಗ್ಯಕರ ಮುಟ್ಟಿನ ಚಕ್ರಗಳನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्वस्थ मासिक धर्म चक्र का समर्थन करना"
+  },
+  "Supporting healthy skin and scalp": {
+    "kn": "ಆರೋಗ್ಯಕರ ಚರ್ಮ ಮತ್ತು ನೆತ್ತಿಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्वस्थ त्वचा और खोपड़ी का समर्थन करना"
+  },
+  "Supporting healthy weight gain": {
+    "kn": "ಆರೋಗ್ಯಕರ ತೂಕ ಹೆಚ್ಚಳವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्वस्थ वजन बढ़ाने में सहायता करना"
+  },
+  "Supporting joint mobility and flexibility": {
+    "kn": "ಜಂಟಿ ಚಲನಶೀಲತೆ ಮತ್ತು ನಮ್ಯತೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "संयुक्त गतिशीलता और लचीलेपन का समर्थन करना"
+  },
+  "Supporting kidney and urinary tract health": {
+    "kn": "ಮೂತ್ರಪಿಂಡ ಮತ್ತು ಮೂತ್ರನಾಳದ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "गुर्दे और मूत्र पथ के स्वास्थ्य का समर्थन करना"
+  },
+  "Supporting learning and cognitive development": {
+    "kn": "ಕಲಿಕೆ ಮತ್ತು ಅರಿವಿನ ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "सीखने और संज्ञानात्मक विकास में सहायता करना"
+  },
+  "Supporting male and female reproductive health": {
+    "kn": "ಪುರುಷ ಮತ್ತು ಸ್ತ್ರೀ ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "पुरुष और महिला प्रजनन स्वास्थ्य का समर्थन करना"
+  },
+  "Supporting memory and concentration": {
+    "kn": "ಮೆಮೊರಿ ಮತ್ತು ಏಕಾಗ್ರತೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "स्मृति और एकाग्रता का समर्थन करना"
+  },
+  "Supporting metabolic health": {
+    "kn": "ಚಯಾಪಚಯ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "चयापचय स्वास्थ्य का समर्थन करना"
+  },
+  "Supporting overall energy and well-being": {
+    "kn": "ಒಟ್ಟಾರೆ ಶಕ್ತಿ ಮತ್ತು ಯೋಗಕ್ಷೇಮವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "समग्र ऊर्जा और कल्याण का समर्थन करना"
+  },
+  "Supporting overall nutritional well-being": {
+    "kn": "ಒಟ್ಟಾರೆ ಪೌಷ್ಟಿಕಾಂಶದ ಯೋಗಕ್ಷೇಮವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "समग्र पोषण संबंधी कल्याण का समर्थन करना"
+  },
+  "Supporting overall well-being": {
+    "kn": "ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "समग्र कल्याण का समर्थन करना"
+  },
+  "Supporting physical and emotional well-being": {
+    "kn": "ದೈಹಿಕ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಯೋಗಕ್ಷೇಮವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "शारीरिक और भावनात्मक कल्याण का समर्थन करना"
+  },
+  "Supporting physical growth and development": {
+    "kn": "ದೈಹಿಕ ಬೆಳವಣಿಗೆ ಮತ್ತು ಬೆಳವಣಿಗೆಯನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "शारीरिक वृद्धि और विकास में सहायक"
+  },
+  "Supporting physical strength and overall well-being": {
+    "kn": "ದೈಹಿಕ ಶಕ್ತಿ ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "शारीरिक शक्ति और समग्र कल्याण का समर्थन करना"
+  },
+  "Supporting reproductive health": {
+    "kn": "ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "प्रजनन स्वास्थ्य का समर्थन करना"
+  },
+  "Supporting respiratory health": {
+    "kn": "ಉಸಿರಾಟದ ಆರೋಗ್ಯವನ್ನು ಬೆಂಬಲಿಸುವುದು",
+    "hi": "श्वसन स्वास्थ्य का समर्थन करना"
+  },
+  "Swarnabindu is traditionally associated with the following Ayurvedic concepts:": {
+    "kn": "ಸ್ವರ್ಣಬಿಂದು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಕೆಳಗಿನ ಆಯುರ್ವೇದ ಪರಿಕಲ್ಪನೆಗಳೊಂದಿಗೆ ಸಂಬಂಧ ಹೊಂದಿದೆ:",
+    "hi": "स्वर्णबिंदु पारंपरिक रूप से निम्नलिखित आयुर्वेदिक अवधारणाओं से जुड़ा है:"
+  },
+  "Swarnabindu suitability should be assessed individually. Honey-containing preparations must not be administered to infants below 12 months of age. Evidence of Swarnabindu's health benefits remains limited, and it should complement essential paediatric care and routine childhood vaccinations.": {
+    "kn": "ಸ್ವರ್ಣಬಿಂದು ಸೂಕ್ತತೆಯನ್ನು ಪ್ರತಿ ಮಗುವಿಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಮೌಲ್ಯಮಾಪನ ಮಾಡಬೇಕು. 12 ತಿಂಗಳಿಗಿಂತ ಕಡಿಮೆ ವಯಸ್ಸಿನ ಶಿಶುಗಳಿಗೆ ಜೇನುತುಪ್ಪ ಹೊಂದಿರುವ ತಯಾರಿಕೆಗಳನ್ನು ನೀಡಬಾರದು. ಸ್ವರ್ಣಬಿಂದುವಿನ ಆರೋಗ್ಯ ಪ್ರಯೋಜನಗಳಿಗೆ ಪುರಾವೆಗಳು ಇನ್ನೂ ಸೀಮಿತವಾಗಿವೆ; ಇದು ಅಗತ್ಯ ಮಕ್ಕಳ ವೈದ್ಯಕೀಯ ಆರೈಕೆ ಮತ್ತು ದಿನನಿತ್ಯದ ಬಾಲ್ಯದ ಲಸಿಕೆಗಳಿಗೆ ಪೂರಕವಾಗಿರಬೇಕು.",
+    "hi": "स्वर्णबिंदु की उपयुक्तता का आकलन प्रत्येक बच्चे के लिए अलग से किया जाना चाहिए। 12 महीने से कम उम्र के शिशुओं को शहद युक्त कोई भी तैयारी नहीं देनी चाहिए। स्वर्णबिंदु के स्वास्थ्य लाभों के प्रमाण सीमित हैं; यह आवश्यक बाल चिकित्सा देखभाल और नियमित बाल टीकाकरण का पूरक होना चाहिए।"
+  },
+  "Swarnabindu, also known as Swarnaprashana, is a traditional Ayurvedic practice described in classical texts such as the Kashyapa Samhita. It is traditionally associated with nourishment, digestion, physical strength, memory and intellectual development.": {
+    "kn": "ಸ್ವರ್ಣಬಿಂದು, ಸ್ವರ್ಣಪ್ರಶನ ಎಂದೂ ಕರೆಯಲ್ಪಡುತ್ತದೆ, ಇದು ಕಶ್ಯಪ ಸಂಹಿತೆಯಂತಹ ಶಾಸ್ತ್ರೀಯ ಗ್ರಂಥಗಳಲ್ಲಿ ವಿವರಿಸಿರುವ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಅಭ್ಯಾಸವಾಗಿದೆ. ಇದು ಸಾಂಪ್ರದಾಯಿಕವಾಗಿ ಪೋಷಣೆ, ಜೀರ್ಣಕ್ರಿಯೆ, ದೈಹಿಕ ಶಕ್ತಿ, ಸ್ಮರಣೆ ಮತ್ತು ಬೌದ್ಧಿಕ ಬೆಳವಣಿಗೆಯೊಂದಿಗೆ ಸಂಬಂಧಿಸಿದೆ.",
+    "hi": "स्वर्णबिंदु, जिसे स्वर्णप्राशन के नाम से भी जाना जाता है, एक पारंपरिक आयुर्वेदिक अभ्यास है जिसका वर्णन कश्यप संहिता जैसे शास्त्रीय ग्रंथों में किया गया है। यह परंपरागत रूप से पोषण, पाचन, शारीरिक शक्ति, स्मृति और बौद्धिक विकास से जुड़ा हुआ है।"
+  },
+  "Tailoring guidance to the baby's individual needs, with medicinal preparations considered in consultation with the treating paediatrician.": {
+    "kn": "ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಅಗತ್ಯಗಳಿಗೆ ಟೈಲರಿಂಗ್ ಮಾರ್ಗದರ್ಶನ, ಚಿಕಿತ್ಸಕ ಶಿಶುವೈದ್ಯರೊಂದಿಗೆ ಸಮಾಲೋಚಿಸಿ ಔಷಧೀಯ ಸಿದ್ಧತೆಗಳನ್ನು ಪರಿಗಣಿಸಲಾಗುತ್ತದೆ.",
+    "hi": "उपचार करने वाले बाल रोग विशेषज्ञ के परामर्श से औषधीय तैयारियों के साथ बच्चे की व्यक्तिगत जरूरतों के अनुसार मार्गदर्शन तैयार करना।"
+  },
+  "The approach is guided by classical Ayurvedic principles of nourishment, physical strength and overall well-being.": {
+    "kn": "ಈ ವಿಧಾನವು ಪೋಷಣೆ, ದೈಹಿಕ ಶಕ್ತಿ ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮದ ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳಿಂದ ಮಾರ್ಗದರ್ಶಿಸಲ್ಪಟ್ಟಿದೆ.",
+    "hi": "यह दृष्टिकोण पोषण, शारीरिक शक्ति और समग्र कल्याण के शास्त्रीय आयुर्वेदिक सिद्धांतों द्वारा निर्देशित है।"
+  },
+  "The approach is guided by classical Ayurvedic principles, considering Dosha balance, digestive health and reproductive well-being.": {
+    "kn": "ದೋಶ ಸಮತೋಲನ, ಜೀರ್ಣಕಾರಿ ಆರೋಗ್ಯ ಮತ್ತು ಸಂತಾನೋತ್ಪತ್ತಿ ಯೋಗಕ್ಷೇಮವನ್ನು ಪರಿಗಣಿಸಿ ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳಿಂದ ಈ ವಿಧಾನವನ್ನು ಮಾರ್ಗದರ್ಶನ ಮಾಡಲಾಗುತ್ತದೆ.",
+    "hi": "दोष संतुलन, पाचन स्वास्थ्य और प्रजनन कल्याण पर विचार करते हुए दृष्टिकोण शास्त्रीय आयुर्वेदिक सिद्धांतों द्वारा निर्देशित होता है।"
+  },
+  "The approach is guided by classical Ayurvedic principles, considering individual Dosha balance, digestive health and tissue nourishment.": {
+    "kn": "ವೈಯಕ್ತಿಕ ದೋಷ ಸಮತೋಲನ, ಜೀರ್ಣಕಾರಿ ಆರೋಗ್ಯ ಮತ್ತು ಅಂಗಾಂಶಗಳ ಪೋಷಣೆಯನ್ನು ಪರಿಗಣಿಸಿ ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳಿಂದ ಈ ವಿಧಾನವು ಮಾರ್ಗದರ್ಶಿಯಾಗಿದೆ.",
+    "hi": "व्यक्तिगत दोष संतुलन, पाचन स्वास्थ्य और ऊतक पोषण पर विचार करते हुए दृष्टिकोण शास्त्रीय आयुर्वेदिक सिद्धांतों द्वारा निर्देशित होता है।"
+  },
+  "The focus is not just on pain relief, but on maintaining joint health throughout life.": {
+    "kn": "ಗಮನವು ನೋವು ನಿವಾರಣೆಗೆ ಮಾತ್ರವಲ್ಲ, ಜೀವನದುದ್ದಕ್ಕೂ ಜಂಟಿ ಆರೋಗ್ಯವನ್ನು ಕಾಪಾಡಿಕೊಳ್ಳಲು.",
+    "hi": "ध्यान सिर्फ दर्द से राहत पर नहीं है, बल्कि जीवन भर जोड़ों के स्वास्थ्य को बनाए रखने पर है।"
+  },
+  "The thyroid gland plays an important role in regulating metabolism, energy levels, body temperature and hormonal functions. An underactive or overactive thyroid can affect body weight, energy levels, menstrual health and overall well-being.": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯು ಚಯಾಪಚಯ, ಶಕ್ತಿಯ ಮಟ್ಟಗಳು, ದೇಹದ ಉಷ್ಣತೆ ಮತ್ತು ಹಾರ್ಮೋನುಗಳ ಕಾರ್ಯಗಳನ್ನು ನಿಯಂತ್ರಿಸುವಲ್ಲಿ ಪ್ರಮುಖ ಪಾತ್ರ ವಹಿಸುತ್ತದೆ. ನಿಷ್ಕ್ರಿಯ ಅಥವಾ ಅತಿಯಾಗಿ ಕ್ರಿಯಾಶೀಲವಾಗಿರುವ ಥೈರಾಯ್ಡ್ ದೇಹದ ತೂಕ, ಶಕ್ತಿಯ ಮಟ್ಟಗಳು, ಮುಟ್ಟಿನ ಆರೋಗ್ಯ ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮದ ಮೇಲೆ ಪರಿಣಾಮ ಬೀರಬಹುದು.",
+    "hi": "थायरॉयड ग्रंथि चयापचय, ऊर्जा स्तर, शरीर के तापमान और हार्मोनल कार्यों को विनियमित करने में महत्वपूर्ण भूमिका निभाती है। कम सक्रिय या अति सक्रिय थायराइड शरीर के वजन, ऊर्जा स्तर, मासिक धर्म स्वास्थ्य और समग्र कल्याण को प्रभावित कर सकता है।"
+  },
+  "Therefore, age-related joint conditions may require lifelong care and maintenance to support mobility and quality of life.": {
+    "kn": "ಆದ್ದರಿಂದ, ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಜಂಟಿ ಪರಿಸ್ಥಿತಿಗಳು ಚಲನಶೀಲತೆ ಮತ್ತು ಜೀವನದ ಗುಣಮಟ್ಟವನ್ನು ಬೆಂಬಲಿಸಲು ಜೀವಮಾನದ ಆರೈಕೆ ಮತ್ತು ನಿರ್ವಹಣೆಯ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "इसलिए, उम्र से संबंधित संयुक्त स्थितियों में गतिशीलता और जीवन की गुणवत्ता का समर्थन करने के लिए आजीवन देखभाल और रखरखाव की आवश्यकता हो सकती है।"
+  },
+  "Thyroid gland inflammation": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಗ್ರಂಥಿಯ ಉರಿಯೂತ",
+    "hi": "थायरॉयड ग्रंथि की सूजन"
+  },
+  "Thyroid nodules": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಗಂಟುಗಳು",
+    "hi": "थायराइड नोड्यूल"
+  },
+  "Thyroid-related conditions": {
+    "kn": "ಥೈರಾಯ್ಡ್ ಸಂಬಂಧಿತ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "थायराइड से संबंधित स्थितियाँ"
+  },
+  "Timely fertility evaluation of both partners helps identify underlying causes and determine appropriate treatment.": {
+    "kn": "ಎರಡೂ ಪಾಲುದಾರರ ಸಮಯೋಚಿತ ಫಲವತ್ತತೆಯ ಮೌಲ್ಯಮಾಪನವು ಆಧಾರವಾಗಿರುವ ಕಾರಣಗಳನ್ನು ಗುರುತಿಸಲು ಮತ್ತು ಸರಿಯಾದ ಚಿಕಿತ್ಸೆಯನ್ನು ನಿರ್ಧರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+    "hi": "दोनों भागीदारों का समय पर प्रजनन मूल्यांकन अंतर्निहित कारणों की पहचान करने और उचित उपचार निर्धारित करने में मदद करता है।"
+  },
+  "Tingling or numbness in hands and feet": {
+    "kn": "ಕೈ ಮತ್ತು ಕಾಲುಗಳಲ್ಲಿ ಜುಮ್ಮೆನಿಸುವಿಕೆ ಅಥವಾ ಮರಗಟ್ಟುವಿಕೆ",
+    "hi": "हाथों और पैरों में झुनझुनी या सुन्नता"
+  },
+  "Traditional Ayurvedic Care for Children's Growth and Well-being": {
+    "kn": "ಮಕ್ಕಳ ಬೆಳವಣಿಗೆ ಮತ್ತು ಯೋಗಕ್ಷೇಮಕ್ಕಾಗಿ ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಆರೈಕೆ",
+    "hi": "बच्चों के विकास और कल्याण के लिए पारंपरिक आयुर्वेदिक देखभाल"
+  },
+  "Treatment depends on the stone's size, type and location. Smaller stones may pass naturally, while larger stones or those causing urinary obstruction may require specialised medical intervention.": {
+    "kn": "ಚಿಕಿತ್ಸೆಯು ಕಲ್ಲಿನ ಗಾತ್ರ, ಪ್ರಕಾರ ಮತ್ತು ಸ್ಥಳವನ್ನು ಅವಲಂಬಿಸಿರುತ್ತದೆ. ಸಣ್ಣ ಕಲ್ಲುಗಳು ಸ್ವಾಭಾವಿಕವಾಗಿ ಹಾದುಹೋಗಬಹುದು, ಆದರೆ ದೊಡ್ಡ ಕಲ್ಲುಗಳು ಅಥವಾ ಮೂತ್ರದ ಅಡಚಣೆಯನ್ನು ಉಂಟುಮಾಡುವವರಿಗೆ ವಿಶೇಷ ವೈದ್ಯಕೀಯ ಹಸ್ತಕ್ಷೇಪದ ಅಗತ್ಯವಿರುತ್ತದೆ.",
+    "hi": "उपचार पथरी के आकार, प्रकार और स्थान पर निर्भर करता है। छोटी पथरी प्राकृतिक रूप से निकल सकती है, जबकि बड़ी पथरी या मूत्र में रुकावट पैदा करने वाली पथरी के लिए विशेष चिकित्सा हस्तक्षेप की आवश्यकता हो सकती है।"
+  },
+  "Underlying developmental conditions": {
+    "kn": "ಆಧಾರವಾಗಿರುವ ಅಭಿವೃದ್ಧಿ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "अंतर्निहित विकासात्मक स्थितियाँ"
+  },
+  "Underlying learning or developmental conditions": {
+    "kn": "ಆಧಾರವಾಗಿರುವ ಕಲಿಕೆ ಅಥವಾ ಅಭಿವೃದ್ಧಿಯ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "अंतर्निहित सीखने या विकासात्मक स्थितियाँ"
+  },
+  "Underlying reproductive health conditions": {
+    "kn": "ಆಧಾರವಾಗಿರುವ ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "अंतर्निहित प्रजनन स्वास्थ्य स्थितियाँ"
+  },
+  "Underlying respiratory conditions, such as asthma": {
+    "kn": "ಆಸ್ತಮಾದಂತಹ ಆಧಾರವಾಗಿರುವ ಉಸಿರಾಟದ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "अंतर्निहित श्वसन स्थितियाँ, जैसे अस्थमा"
+  },
+  "Underlying scalp or skin conditions": {
+    "kn": "ಆಧಾರವಾಗಿರುವ ನೆತ್ತಿ ಅಥವಾ ಚರ್ಮದ ಪರಿಸ್ಥಿತಿಗಳು",
+    "hi": "खोपड़ी या त्वचा की अंतर्निहित स्थितियाँ"
+  },
+  "Understand your menstrual health through personalised care and traditional Ayurvedic wisdom.": {
+    "kn": "ವೈಯಕ್ತಿಕಗೊಳಿಸಿದ ಆರೈಕೆ ಮತ್ತು ಸಾಂಪ್ರದಾಯಿಕ ಆಯುರ್ವೇದ ಬುದ್ಧಿವಂತಿಕೆಯ ಮೂಲಕ ನಿಮ್ಮ ಮುಟ್ಟಿನ ಆರೋಗ್ಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಿ.",
+    "hi": "व्यक्तिगत देखभाल और पारंपरिक आयुर्वेदिक ज्ञान के माध्यम से अपने मासिक धर्म स्वास्थ्य को समझें।"
+  },
+  "Understanding Age-Related Joint Degeneration": {
+    "kn": "ವಯಸ್ಸಿಗೆ ಸಂಬಂಧಿಸಿದ ಜಂಟಿ ಅವನತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು",
+    "hi": "उम्र से संबंधित संयुक्त विकृति को समझना"
+  },
+  "Understanding birth history, weight, feeding patterns and overall development.": {
+    "kn": "ಜನನ ಇತಿಹಾಸ, ತೂಕ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಒಟ್ಟಾರೆ ಬೆಳವಣಿಗೆಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "जन्म इतिहास, वजन, भोजन पैटर्न और समग्र विकास को समझना।"
+  },
+  "Understanding blood sugar levels, medical history, dietary habits and associated health concerns.": {
+    "kn": "ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ಮಟ್ಟಗಳು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ಸಂಬಂಧಿತ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "रक्त शर्करा के स्तर, चिकित्सा इतिहास, आहार संबंधी आदतों और संबंधित स्वास्थ्य संबंधी चिंताओं को समझना।"
+  },
+  "Understanding both partners' medical history, reproductive health and diagnostic reports.": {
+    "kn": "ಪಾಲುದಾರರ ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯ ಮತ್ತು ರೋಗನಿರ್ಣಯದ ವರದಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "दोनों भागीदारों के चिकित्सा इतिहास, प्रजनन स्वास्थ्य और नैदानिक रिपोर्ट को समझना।"
+  },
+  "Understanding joint pain, mobility and underlying health concerns.": {
+    "kn": "ಕೀಲು ನೋವು, ಚಲನಶೀಲತೆ ಮತ್ತು ಆಧಾರವಾಗಿರುವ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "जोड़ों के दर्द, गतिशीलता और अंतर्निहित स्वास्थ्य संबंधी चिंताओं को समझना।"
+  },
+  "Understanding menstrual cycle patterns, associated symptoms, medical history and possible contributing factors.": {
+    "kn": "ಮುಟ್ಟಿನ ಚಕ್ರದ ಮಾದರಿಗಳು, ಸಂಬಂಧಿತ ರೋಗಲಕ್ಷಣಗಳು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ ಮತ್ತು ಸಂಭವನೀಯ ಕೊಡುಗೆ ಅಂಶಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "मासिक धर्म चक्र पैटर्न, संबंधित लक्षण, चिकित्सा इतिहास और संभावित योगदान कारकों को समझना।"
+  },
+  "Understanding symptoms, thyroid hormone levels and medical history.": {
+    "kn": "ರೋಗಲಕ್ಷಣಗಳು, ಥೈರಾಯ್ಡ್ ಹಾರ್ಮೋನ್ ಮಟ್ಟಗಳು ಮತ್ತು ವೈದ್ಯಕೀಯ ಇತಿಹಾಸವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "लक्षणों, थायराइड हार्मोन के स्तर और चिकित्सा इतिहास को समझना।"
+  },
+  "Understanding the child's age, growth, appetite, digestion and overall health.": {
+    "kn": "ಮಗುವಿನ ವಯಸ್ಸು, ಬೆಳವಣಿಗೆ, ಹಸಿವು, ಜೀರ್ಣಕ್ರಿಯೆ ಮತ್ತು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "बच्चे की उम्र, वृद्धि, भूख, पाचन और समग्र स्वास्थ्य को समझना।"
+  },
+  "Understanding the child's birth history, developmental milestones and health concerns.": {
+    "kn": "ಮಗುವಿನ ಜನ್ಮ ಇತಿಹಾಸ, ಬೆಳವಣಿಗೆಯ ಮೈಲಿಗಲ್ಲುಗಳು ಮತ್ತು ಆರೋಗ್ಯ ಕಾಳಜಿಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "बच्चे के जन्म के इतिहास, विकासात्मक मील के पत्थर और स्वास्थ्य संबंधी चिंताओं को समझना।"
+  },
+  "Understanding the child's memory, concentration, learning patterns and overall health.": {
+    "kn": "ಮಗುವಿನ ಸ್ಮರಣೆ, ಏಕಾಗ್ರತೆ, ಕಲಿಕೆಯ ಮಾದರಿಗಳು ಮತ್ತು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "बच्चे की याददाश्त, एकाग्रता, सीखने के पैटर्न और समग्र स्वास्थ्य को समझना।"
+  },
+  "Understanding the frequency, severity and history of respiratory infections.": {
+    "kn": "ಉಸಿರಾಟದ ಸೋಂಕುಗಳ ಆವರ್ತನ, ತೀವ್ರತೆ ಮತ್ತು ಇತಿಹಾಸವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "श्वसन संक्रमण की आवृत्ति, गंभीरता और इतिहास को समझना।"
+  },
+  "Understanding the nature of acne, hair fall, scalp condition and possible contributing factors.": {
+    "kn": "ಮೊಡವೆ, ಕೂದಲು ಉದುರುವಿಕೆ, ನೆತ್ತಿಯ ಸ್ಥಿತಿ ಮತ್ತು ಸಂಭವನೀಯ ಕೊಡುಗೆ ಅಂಶಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "मुँहासे की प्रकृति, बालों का झड़ना, खोपड़ी की स्थिति और संभावित योगदान कारकों को समझना।"
+  },
+  "Understanding the patient's symptoms, medical history, ultrasound reports, stone size and location.": {
+    "kn": "ರೋಗಿಯ ರೋಗಲಕ್ಷಣಗಳು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ಅಲ್ಟ್ರಾಸೌಂಡ್ ವರದಿಗಳು, ಕಲ್ಲಿನ ಗಾತ್ರ ಮತ್ತು ಸ್ಥಳವನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವುದು.",
+    "hi": "रोगी के लक्षण, चिकित्सा इतिहास, अल्ट्रासाउंड रिपोर्ट, पथरी का आकार और स्थान को समझना।"
+  },
+  "Unexplained fertility concerns": {
+    "kn": "ವಿವರಿಸಲಾಗದ ಫಲವತ್ತತೆಯ ಕಾಳಜಿಗಳು",
+    "hi": "अस्पष्टीकृत प्रजनन संबंधी चिंताएँ"
+  },
+  "Unexplained weight gain or weight loss": {
+    "kn": "ವಿವರಿಸಲಾಗದ ತೂಕ ಹೆಚ್ಚಾಗುವುದು ಅಥವಾ ತೂಕ ನಷ್ಟ",
+    "hi": "अस्पष्टीकृत वजन बढ़ना या वजन कम होना"
+  },
+  "Unexplained weight loss": {
+    "kn": "ವಿವರಿಸಲಾಗದ ತೂಕ ನಷ್ಟ",
+    "hi": "अस्पष्टीकृत वजन घटना"
+  },
+  "Unhealthy dietary habits": {
+    "kn": "ಅನಾರೋಗ್ಯಕರ ಆಹಾರ ಪದ್ಧತಿ",
+    "hi": "अस्वास्थ्यकर आहार संबंधी आदतें"
+  },
+  "Unsuitable skin and hair care products": {
+    "kn": "ಸೂಕ್ತವಲ್ಲದ ಚರ್ಮ ಮತ್ತು ಕೂದಲ ರಕ್ಷಣೆಯ ಉತ್ಪನ್ನಗಳು",
+    "hi": "अनुपयुक्त त्वचा और बालों की देखभाल के उत्पाद"
+  },
+  "Vitality and overall well-being.": {
+    "kn": "ಹುರುಪು ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮ.",
+    "hi": "जीवन शक्ति और समग्र कल्याण।"
+  },
+  "Wheezing or noisy breathing": {
+    "kn": "ಉಬ್ಬಸ ಅಥವಾ ಗದ್ದಲದ ಉಸಿರಾಟ",
+    "hi": "घरघराहट या शोर भरी साँस लेना"
+  },
+  "When to Seek Immediate Medical Attention": {
+    "kn": "ಯಾವಾಗ ತಕ್ಷಣದ ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು",
+    "hi": "तत्काल चिकित्सा सहायता कब लेनी चाहिए"
+  },
+  "When to Seek Medical Attention": {
+    "kn": "ಯಾವಾಗ ವೈದ್ಯಕೀಯ ಗಮನವನ್ನು ಪಡೆಯಬೇಕು",
+    "hi": "चिकित्सीय सहायता कब लेनी चाहिए"
+  },
+  "Where appropriate, Ayurvedic medicines are personally prepared by Dr. Koti according to the child's individual requirements, in coordination with their paediatric care.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಆಯುರ್ವೇದ ಔಷಧಿಗಳನ್ನು ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಡಾ. ಕೋಟಿ ಅವರ ಮಕ್ಕಳ ಆರೈಕೆಯೊಂದಿಗೆ ಸಮನ್ವಯವಾಗಿ ವೈಯಕ್ತಿಕವಾಗಿ ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, आयुर्वेदिक दवाएं बच्चों की व्यक्तिगत आवश्यकताओं के अनुसार, उनकी बाल चिकित्सा देखभाल के समन्वय में, डॉ. कोटि द्वारा व्यक्तिगत रूप से तैयार की जाती हैं।"
+  },
+  "Where appropriate, formulations are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳನ್ನು ಅನುಸರಿಸಿ ಎಚ್ಚರಿಕೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ ಡಾ. ಕೋಟಿ ಅವರು ವೈಯಕ್ತಿಕವಾಗಿ ಸೂತ್ರೀಕರಣಗಳನ್ನು ಸಿದ್ಧಪಡಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, शास्त्रीय आयुर्वेदिक ग्रंथों का पालन करते हुए सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके डॉ. कोटि द्वारा व्यक्तिगत रूप से फॉर्मूलेशन तैयार किए जाते हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts and considering the child's individual requirements in coordination with paediatric care.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಡಾ. ಕೋಟಿಯವರು ಎಚ್ಚರಿಕೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳನ್ನು ಅನುಸರಿಸಿ ಮತ್ತು ಮಕ್ಕಳ ಆರೈಕೆಯೊಂದಿಗೆ ಸಮನ್ವಯದಲ್ಲಿ ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳನ್ನು ಪರಿಗಣಿಸಿ ಔಷಧಗಳನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, डॉ. कोटि द्वारा सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके, शास्त्रीय आयुर्वेदिक ग्रंथों का पालन करते हुए और बाल चिकित्सा देखभाल के समन्वय में बच्चे की व्यक्तिगत आवश्यकताओं पर विचार करते हुए दवाएं व्यक्तिगत रूप से तैयार की जाती हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts and customising formulations according to individual requirements, alongside prescribed diabetes treatment.": {
+    "kn": "ಸೂಕ್ತವಾಗಿರುವಲ್ಲಿ, ಡಾ. ಕೋಟಿಯವರು ಜಾಗರೂಕತೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾವಸ್ತುಗಳನ್ನು ಬಳಸಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳನ್ನು ಅನುಸರಿಸಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಸೂತ್ರೀಕರಣಗಳನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ, ಸೂಚಿಸಲಾದ ಮಧುಮೇಹ ಚಿಕಿತ್ಸೆಯೊಂದಿಗೆ ವೈಯಕ್ತಿಕವಾಗಿ ಔಷಧಗಳನ್ನು ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, डॉ. कोटि द्वारा व्यक्तिगत रूप से निर्धारित मधुमेह उपचार के साथ-साथ सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके, शास्त्रीय आयुर्वेदिक ग्रंथों का पालन करते हुए और व्यक्तिगत आवश्यकताओं के अनुसार फॉर्मूलेशन को अनुकूलित करके दवाएं तैयार की जाती हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts and customising ingredient proportions according to individual requirements.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಡಾ. ಕೋಟಿಯವರು ಎಚ್ಚರಿಕೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳನ್ನು ಅನುಸರಿಸಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳಿಗೆ ಅನುಗುಣವಾಗಿ ಪದಾರ್ಥಗಳ ಪ್ರಮಾಣವನ್ನು ಕಸ್ಟಮೈಸ್ ಮಾಡಿ ಔಷಧಗಳನ್ನು ವೈಯಕ್ತಿಕವಾಗಿ ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, डॉ. कोटि द्वारा सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके, शास्त्रीय आयुर्वेदिक ग्रंथों का पालन करते हुए और व्यक्तिगत आवश्यकताओं के अनुसार घटक अनुपात को अनुकूलित करके व्यक्तिगत रूप से दवाएं तैयार की जाती हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using carefully selected raw materials, following classical Ayurvedic texts and individual health requirements.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಅಗತ್ಯತೆಗಳನ್ನು ಅನುಸರಿಸಿ, ಎಚ್ಚರಿಕೆಯಿಂದ ಆಯ್ಕೆಮಾಡಿದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ ಡಾ. ಕೋಟಿಯವರು ವೈಯಕ್ತಿಕವಾಗಿ ಔಷಧಿಗಳನ್ನು ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, शास्त्रीय आयुर्वेदिक ग्रंथों और व्यक्तिगत स्वास्थ्य आवश्यकताओं का पालन करते हुए, सावधानीपूर्वक चयनित कच्चे माल का उपयोग करके डॉ. कोटि द्वारा व्यक्तिगत रूप से दवाएं तैयार की जाती हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using selected raw materials and formulations guided by classical Ayurvedic texts.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಡಾ. ಕೋಟಿಯವರು ಆಯ್ದ ಕಚ್ಚಾ ಸಾಮಗ್ರಿಗಳು ಮತ್ತು ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳಿಂದ ಮಾರ್ಗದರ್ಶಿಸಲ್ಪಟ್ಟ ಸೂತ್ರೀಕರಣಗಳನ್ನು ಬಳಸಿಕೊಂಡು ವೈಯಕ್ತಿಕವಾಗಿ ಔಷಧಿಗಳನ್ನು ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, शास्त्रीय आयुर्वेदिक ग्रंथों द्वारा निर्देशित चयनित कच्चे माल और फॉर्मूलेशन का उपयोग करके डॉ. कोटि द्वारा व्यक्तिगत रूप से दवाएं तैयार की जाती हैं।"
+  },
+  "Where appropriate, medicines are personally prepared by Dr. Koti using selected raw materials, following classical Ayurvedic texts and individual requirements.": {
+    "kn": "ಸೂಕ್ತವಾದಲ್ಲಿ, ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ಪಠ್ಯಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳನ್ನು ಅನುಸರಿಸಿ, ಆಯ್ದ ಕಚ್ಚಾ ವಸ್ತುಗಳನ್ನು ಬಳಸಿ ಡಾ. ಕೋಟಿಯವರು ವೈಯಕ್ತಿಕವಾಗಿ ಔಷಧಿಗಳನ್ನು ತಯಾರಿಸುತ್ತಾರೆ.",
+    "hi": "जहां उपयुक्त हो, शास्त्रीय आयुर्वेदिक ग्रंथों और व्यक्तिगत आवश्यकताओं का पालन करते हुए चयनित कच्चे माल का उपयोग करके डॉ. कोटि द्वारा व्यक्तिगत रूप से दवाएं तैयार की जाती हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti focuses on personalised care guided by classical Ayurvedic principles, considering the baby's individual health condition, digestive function, nutritional needs and developmental requirements.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ, ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಸ್ಥಿತಿ, ಜೀರ್ಣಕ್ರಿಯೆಯ ಕಾರ್ಯ, ಪೌಷ್ಟಿಕಾಂಶದ ಅಗತ್ಯತೆಗಳು ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯತೆಗಳನ್ನು ಪರಿಗಣಿಸಿ ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳಿಂದ ಮಾರ್ಗದರ್ಶಿಸಲ್ಪಟ್ಟ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯ ಮೇಲೆ ಕೇಂದ್ರೀಕರಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि बच्चे की व्यक्तिगत स्वास्थ्य स्थिति, पाचन क्रिया, पोषण संबंधी आवश्यकताओं और विकास संबंधी आवश्यकताओं पर विचार करते हुए, शास्त्रीय आयुर्वेदिक सिद्धांतों द्वारा निर्देशित व्यक्तिगत देखभाल पर ध्यान केंद्रित करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti focuses on understanding the child's overall health, body constitution, nutritional status and individual developmental requirements.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವವನ್ನು ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ಮಗುವಿನ ಒಟ್ಟಾರೆ ಆರೋಗ್ಯ, ದೇಹದ ಸಂವಿಧಾನ, ಪೌಷ್ಟಿಕಾಂಶದ ಸ್ಥಿತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಬೆಳವಣಿಗೆಯ ಅವಶ್ಯಕತೆಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಗಮನಹರಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि बच्चे के समग्र स्वास्थ्य, शारीरिक संरचना, पोषण संबंधी स्थिति और व्यक्तिगत विकास संबंधी आवश्यकताओं को समझने पर ध्यान केंद्रित करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the child's age, medical history, body constitution and specific health needs.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವ ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ಮಗುವಿನ ವಯಸ್ಸು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ದೇಹದ ಸಂವಿಧಾನ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಆರೋಗ್ಯ ಅಗತ್ಯಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि बच्चे की उम्र, चिकित्सा इतिहास, शारीरिक संरचना और विशिष्ट स्वास्थ्य आवश्यकताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the child's age, medical history, body constitution and specific learning concerns.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವ ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ಮಗುವಿನ ವಯಸ್ಸು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ದೇಹದ ಸಂವಿಧಾನ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಕಲಿಕೆಯ ಕಾಳಜಿಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि बच्चे की उम्र, चिकित्सा इतिहास, शारीरिक संरचना और विशिष्ट सीखने की चिंताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, medical history, blood sugar levels, body constitution and overall health condition.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವವನ್ನು ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ವಯಸ್ಸು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ರಕ್ತದಲ್ಲಿನ ಸಕ್ಕರೆ ಮಟ್ಟಗಳು, ದೇಹದ ಸಂವಿಧಾನ ಮತ್ತು ಒಟ್ಟಾರೆ ಆರೋಗ್ಯ ಸ್ಥಿತಿಯ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी की उम्र, चिकित्सा इतिहास, रक्त शर्करा के स्तर, शारीरिक संरचना और समग्र स्वास्थ्य स्थिति के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, medical history, body constitution, dietary habits and specific skin and hair concerns.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವ ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ವಯಸ್ಸು, ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ದೇಹ ರಚನೆ, ಆಹಾರ ಪದ್ಧತಿ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಚರ್ಮ ಮತ್ತು ಕೂದಲಿನ ಕಾಳಜಿಯನ್ನು ಆಧರಿಸಿ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी की उम्र, चिकित्सा इतिहास, शारीरिक गठन, आहार संबंधी आदतों और विशिष्ट त्वचा और बालों की चिंताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, menstrual history, body constitution and specific health concerns.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವ ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ವಯಸ್ಸು, ಋತುಚಕ್ರದ ಇತಿಹಾಸ, ದೇಹದ ಸಂವಿಧಾನ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಆರೋಗ್ಯ ಕಾಳಜಿಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी की उम्र, मासिक धर्म इतिहास, शारीरिक संरचना और विशिष्ट स्वास्थ्य चिंताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's medical history, diagnostic reports, stone size, location and specific health requirements.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವವನ್ನು ಹೊಂದಿರುವ ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ವೈದ್ಯಕೀಯ ಇತಿಹಾಸ, ರೋಗನಿರ್ಣಯದ ವರದಿಗಳು, ಕಲ್ಲಿನ ಗಾತ್ರ, ಸ್ಥಳ ಮತ್ತು ನಿರ್ದಿಷ್ಟ ಆರೋಗ್ಯ ಅಗತ್ಯತೆಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी के चिकित्सा इतिहास, नैदानिक रिपोर्ट, पथरी के आकार, स्थान और विशिष्ट स्वास्थ्य आवश्यकताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised supportive care guided by classical Ayurvedic principles of reproductive health, nourishment and overall well-being.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ, ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ಸಂತಾನೋತ್ಪತ್ತಿ ಆರೋಗ್ಯ, ಪೋಷಣೆ ಮತ್ತು ಒಟ್ಟಾರೆ ಯೋಗಕ್ಷೇಮದ ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳಿಂದ ಮಾರ್ಗದರ್ಶಿಸಲ್ಪಟ್ಟ ವೈಯಕ್ತಿಕ ಬೆಂಬಲ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि प्रजनन स्वास्थ्य, पोषण और समग्र कल्याण के शास्त्रीय आयुर्वेदिक सिद्धांतों द्वारा निर्देशित व्यक्तिगत सहायक देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides personalised care based on the patient's age, joint condition and individual requirements.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ, ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ವಯಸ್ಸು, ಜಂಟಿ ಸ್ಥಿತಿ ಮತ್ತು ವೈಯಕ್ತಿಕ ಅವಶ್ಯಕತೆಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी की उम्र, जोड़ों की स्थिति और व्यक्तिगत आवश्यकताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides personalised care based on the patient's thyroid reports, body constitution and individual health requirements.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ, ಡಾ. ಮಂಜುನಾಥ್ ಕೋಟಿ ಅವರು ರೋಗಿಯ ಥೈರಾಯ್ಡ್ ವರದಿಗಳು, ದೇಹದ ಸಂವಿಧಾನ ಮತ್ತು ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯದ ಅಗತ್ಯತೆಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಆರೈಕೆಯನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि रोगी की थायरॉयड रिपोर्ट, शारीरिक संरचना और व्यक्तिगत स्वास्थ्य आवश्यकताओं के आधार पर व्यक्तिगत देखभाल प्रदान करते हैं।"
+  },
+  "With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides personalised guidance based on the child's individual health and developmental requirements, following classical Ayurvedic principles.": {
+    "kn": "ಆಯುರ್ವೇದ ಅಭ್ಯಾಸದಲ್ಲಿ 23 ವರ್ಷಗಳ ಅನುಭವದೊಂದಿಗೆ, ಡಾ. ಮಂಜುನಾಥ ಕೋಟಿ ಅವರು ಶಾಸ್ತ್ರೀಯ ಆಯುರ್ವೇದ ತತ್ವಗಳನ್ನು ಅನುಸರಿಸಿ ಮಗುವಿನ ವೈಯಕ್ತಿಕ ಆರೋಗ್ಯ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಅಗತ್ಯತೆಗಳ ಆಧಾರದ ಮೇಲೆ ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನವನ್ನು ಒದಗಿಸುತ್ತಾರೆ.",
+    "hi": "आयुर्वेदिक अभ्यास में 23 वर्षों के अनुभव के साथ, डॉ. मंजूनाथ कोटि शास्त्रीय आयुर्वेदिक सिद्धांतों का पालन करते हुए बच्चे के व्यक्तिगत स्वास्थ्य और विकासात्मक आवश्यकताओं के आधार पर व्यक्तिगत मार्गदर्शन प्रदान करते हैं।"
+  },
+  "Back": {
+    "kn": "ಹಿಂದೆ",
+    "hi": "वापस"
+  },
+  "Previous slide": {
+    "kn": "ಹಿಂದಿನ ಸ್ಲೈಡ್",
+    "hi": "पिछली स्लाइड"
+  },
+  "Next slide": {
+    "kn": "ಮುಂದಿನ ಸ್ಲೈಡ್",
+    "hi": "अगली स्लाइड"
+  },
+  "X": {
+    "kn": "ಎಕ್ಸ್",
+    "hi": "एक्स"
+  },
+  "YouTube": {
+    "kn": "ಯೂಟ್ಯೂಬ್",
+    "hi": "यूट्यूब"
+  },
+  "LinkedIn": {
+    "kn": "ಲಿಂಕ್ಡ್‌ಇನ್",
+    "hi": "लिंक्डइन"
   }
 }
