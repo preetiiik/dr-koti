@@ -31,6 +31,17 @@ export default function Hero({ ready = true }) {
   const [interacting, setInteracting] = useState(false);
   const [transitioning, setTransitioning] = useState(false);
   const transitionTimer = useRef(null);
+  const heroRef = useRef(null);
+  useEffect(() => {
+    const notice = document.querySelector(".notice");
+    const header = document.querySelector(".header");
+    const update = () => heroRef.current?.style.setProperty("--hero-header-height", `${(notice?.offsetHeight || 0) + (header?.offsetHeight || 0)}px`);
+    update();
+    const observer = new ResizeObserver(update);
+    if (notice) observer.observe(notice);
+    if (header) observer.observe(header);
+    return () => observer.disconnect();
+  }, []);
   const changeSlide = useCallback((next) => {
     if (transitionTimer.current) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -59,7 +70,7 @@ export default function Hero({ ready = true }) {
 
 
   return (
-    <section className={"hero hero--heritage hero--carousel" + (transitioning ? " is-transitioning" : "")} aria-roledescription="carousel" aria-label={t("Featured care")} onFocus={() => setInteracting(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
+    <section ref={heroRef} className={"hero hero--heritage hero--carousel" + (transitioning ? " is-transitioning" : "")} aria-roledescription="carousel" aria-label={t("Featured care")} onFocus={() => setInteracting(true)} onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setInteracting(false); }}>
       {slides.map((current, index) => <div key={index} className={"hero__slide" + (current ? " hero--service-slide" : "") + (index === 1 ? " hero--adult-slide" : "") + (slide === index ? " is-active" : "")} aria-hidden={slide !== index}>
       {current ? <>
         <div key={current.image} className="hero__slide-image" style={{ backgroundImage: `url("${import.meta.env.BASE_URL}images/${current.image}")` }} aria-hidden="true" />
@@ -134,10 +145,10 @@ export default function Hero({ ready = true }) {
       </>}
       </div>)}
       <SocialLinks />
-      <button type="button" className="hero__arrow hero__arrow--previous" onClick={() => changeSlide((slide + slides.length - 1) % slides.length)} aria-label={t("Previous slide")}><Icon d="M15 18l-6-6 6-6" /></button>
-      <button type="button" className="hero__arrow hero__arrow--next" onClick={() => changeSlide((slide + 1) % slides.length)} aria-label={t("Next slide")}><Icon d="M9 18l6-6-6-6" /></button>
       <div className="hero__controls" aria-label={t("Choose a slide")}>
+        <button type="button" className="hero__arrow hero__arrow--previous" onClick={() => changeSlide((slide + slides.length - 1) % slides.length)} aria-label={t("Previous slide")}><Icon d="M15 18l-6-6 6-6" /></button>
         {slides.map((_, index) => <button type="button" key={index} className={slide === index ? "is-active" : ""} onClick={() => { if (index !== slide) changeSlide(index); }} aria-label={`${t("Slide")} ${index + 1}`} aria-current={slide === index ? "true" : undefined} />)}
+        <button type="button" className="hero__arrow hero__arrow--next" onClick={() => changeSlide((slide + 1) % slides.length)} aria-label={t("Next slide")}><Icon d="M9 18l6-6-6-6" /></button>
         <button type="button" className="hero__pause" onClick={() => setPaused((value) => !value)} aria-label={t(paused ? "Play slides" : "Pause slides")}>{paused ? <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 2.5v11L13 8z" /></svg> : <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 3h3v10H4zM9 3h3v10H9z" /></svg>}</button>
       </div>
     </section>

@@ -20,16 +20,34 @@ import CTA from "./components/CTA";
 import Footer from "./components/Footer";
 import Floating from "./components/Floating";
 import AppointmentModal from "./components/AppointmentModal";
+import SpecialtyPage from "./components/SpecialtyPage";
+import { SERVICES } from "./data/services";
 
 const APPOINTMENT_SESSION_KEY = "koti_appointment_seen";
 
 export default function App() {
+  const [hash, setHash] = useState(() => window.location.hash);
+  const specialtyId = hash.startsWith("#/specialities/") ? hash.slice("#/specialities/".length) : null;
+  const specialty = SERVICES.find((service) => service.id === specialtyId);
   const [splashHidden, setSplashHidden] = useState(false);
   const [splashGone, setSplashGone] = useState(false);
   const [modal, setModal] = useState({ open: false, closing: false, concern: "" });
   const popupTimer = useRef(null);
   const appointmentSeen = useRef(false);
   const lastFocus = useRef(null);
+
+  useEffect(() => {
+    const onHashChange = () => setHash(window.location.hash);
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
+
+  useEffect(() => {
+    if (specialtyId) window.scrollTo(0, 0);
+    else if (hash && hash !== "#top") {
+      requestAnimationFrame(() => document.getElementById(hash.slice(1))?.scrollIntoView());
+    } else if (hash === "#top") window.scrollTo(0, 0);
+  }, [hash, specialtyId]);
 
   /* ---------- Appointment modal ---------- */
   const open = useCallback((concern, consultationType) => {
@@ -133,8 +151,9 @@ export default function App() {
       {!splashGone && <Splash hidden={splashHidden} />}
       <ProgressBar />
       <Notice />
-      <Header />
+      <Header key={specialtyId ? "specialty" : "home"} />
       <main>
+        {specialtyId ? <SpecialtyPage service={specialty} /> : <>
         <Hero ready={splashGone} />
         <Stats ready={splashGone} />
         <Services />
@@ -146,6 +165,7 @@ export default function App() {
         <FAQ />
         <Visit />
         <CTA />
+        </>}
       </main>
       <Footer />
       <Floating />

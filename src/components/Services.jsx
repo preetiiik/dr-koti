@@ -24,7 +24,7 @@ function ServiceCard({ s, entering, order }) {
   ].filter(Boolean).join(" ");
 
   return (
-    <article ref={setRefs} className={cls} style={entering ? { animationDelay: order * 0.07 + "s" } : undefined}>
+    <article ref={setRefs} className={cls} style={entering ? { animationDelay: order * 0.07 + "s" } : undefined} onClick={(event) => { if (!event.target.closest("a, button")) window.location.hash = `/specialities/${s.id}`; }}>
       <span className={"service__tag" + (s.clay ? " service__tag--clay" : "")}>{t(s.tag)}</span>
       <div className={"service__media" + (s.mediaTheme ? ` service__media--${s.mediaTheme}` : "")}>
         <img
@@ -39,6 +39,7 @@ function ServiceCard({ s, entering, order }) {
       </div>
       <h3>{t(s.title)}</h3>
       <p>{t(s.text)}</p>
+      <a className="service__details" href={`#/specialities/${s.id}`}>{t("View more")}<ArrowRight /></a>
       <button type="button" className="service__cta" onClick={() => open(s.concern)}>{t("Book for this concern")}<ArrowRight />
       </button>
       {s.featured && <AyurvedaArtwork kind="mortar" className="service__art service__art--mortar" />}
