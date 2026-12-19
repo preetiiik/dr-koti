@@ -3899,6 +3899,21 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
 .specialty-content__urgent { border-left: 4px solid var(--clay); padding: 20px 24px; background: var(--surface); border-radius: 0 12px 12px 0; }
 .specialty-content__highlight { border-left: 4px solid var(--clay); padding: 20px 24px; background: var(--surface); border-radius: 0 12px 12px 0; }
 .specialty-content li.specialty-content__medicine-highlight { border-left: 4px solid var(--clay); padding: 16px 20px; background: var(--surface); border-radius: 0 12px 12px 0; }
+
+.nav__specialties { position: relative; }
+.nav__specialties-toggle { display: flex; align-items: center; gap: 6px; padding: 6px 0; border: 0; background: transparent; color: #202820; font: 700 1rem var(--font-body); cursor: pointer; }
+.nav__specialties-toggle:hover, .nav__specialties-toggle.is-current { color: var(--forest); }
+.nav__specialties-toggle:focus-visible { outline: 2px solid var(--forest); outline-offset: 4px; }
+.nav__specialties-menu { position: absolute; top: 100%; left: -18px; z-index: 110; width: 300px; max-height: min(70vh, 560px); overflow-y: auto; padding: 8px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 30px #0002; }
+.header .nav .nav__specialties-menu a { display: block; padding: 9px 12px; border: 0; border-radius: 6px; font-size: .9rem; }
+.header .nav .nav__specialties-menu a:hover { background: var(--surface); }
+.header .nav .nav__specialties-menu .nav__specialties-heading { margin-bottom: 6px; padding-bottom: 12px; border-bottom: 1px solid var(--line); border-radius: 0; color: var(--clay); font-weight: 700; }
+.header .nav .nav__specialties-menu a::after { display: none; }
+@media (max-width: 1180px) {
+  .header .nav { overflow-y: auto; }
+  .nav__specialties-toggle { width: 100%; justify-content: space-between; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .nav__specialties-menu { position: static; width: auto; max-height: none; padding: 4px 0 8px 12px; border: 0; box-shadow: none; background: transparent; }
+}
 .specialty-content > .btn { margin-top: 32px; }
 
 .specialty-page__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 400px); gap: clamp(32px, 5vw, 72px); align-items: start; }
