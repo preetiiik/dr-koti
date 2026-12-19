@@ -20,7 +20,7 @@ export default function LowBirthWeightContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Gentle Care and Guidance for Healthy Growth and Development")}</p>
       <p>{t("Low birth weight refers to babies born weighing less than 2.5 kg. These babies may require additional attention, nutritional support and regular monitoring to support their growth and development.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the focus is on understanding each baby's health condition, birth history, feeding patterns and developmental needs through personalised Ayurvedic guidance alongside essential paediatric care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the focus is on understanding each baby's health condition, birth history, feeding patterns and developmental needs through personalised Ayurvedic guidance alongside essential paediatric care.")}</p>
       <section><h2>{t("Common Health Concerns")}</h2>{list(concerns)}</section>
       <section><h2>{t("Possible Causes")}</h2>{list(causes)}</section>
       <section>

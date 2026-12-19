@@ -19,7 +19,7 @@ export default function DiabetesContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Blood Sugar Management and Healthy Living")}</p>
       <p>{t("Diabetes is a chronic health condition that occurs when the body does not produce sufficient insulin or cannot effectively utilise the insulin it produces, resulting in elevated blood sugar levels. Effective diabetes management requires proper nutrition, regular monitoring, appropriate treatment and consistent lifestyle habits.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, blood sugar levels, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, blood sugar levels, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}<p>{t("Some individuals may have diabetes without noticeable symptoms, making regular blood sugar screening important.")}</p></section>
       <section><h2>{t("Possible Causes and Risk Factors")}</h2>{list(causes)}</section>
       <section>
@@ -27,7 +27,7 @@ export default function DiabetesContent({ onBook }) {
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, medical history, blood sugar levels, body constitution and overall health condition.")}</p>
         <p>{t("In Ayurveda, diabetes-related concerns are traditionally discussed under Prameha and Madhumeha with attention given to digestive function, metabolism, dietary habits and Dosha balance.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

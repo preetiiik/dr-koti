@@ -19,7 +19,7 @@ export default function AcneContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Healthy Skin and Hair")}</p>
       <p>{t("Acne and hair loss are common concerns among teenagers and young adults. Hormonal changes, genetic factors, nutritional deficiencies, stress and certain health conditions can contribute to skin breakouts, excessive hair fall and changes in hair density.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya the approach focuses on understanding the individual's health history, body constitution, dietary habits, lifestyle and underlying concerns to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya the approach focuses on understanding the individual's health history, body constitution, dietary habits, lifestyle and underlying concerns to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
@@ -27,7 +27,7 @@ export default function AcneContent({ onBook }) {
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, medical history, body constitution, dietary habits and specific skin and hair concerns.")}</p>
         <p>{t("The approach is guided by classical Ayurvedic principles, considering individual Dosha balance, digestive health and tissue nourishment.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

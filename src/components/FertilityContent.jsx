@@ -18,13 +18,13 @@ export default function FertilityContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Fertility and Reproductive Health")}</p>
       <p>{t("Infertility refers to difficulty achieving pregnancy after 12 months of regular unprotected intercourse. Fertility concerns can arise from male factors, female factors or a combination of both, and may be associated with hormonal, reproductive or underlying health conditions.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the focus is on providing private, respectful and personalised Ayurvedic guidance to couples by understanding their individual health history, reproductive concerns and lifestyle.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the focus is on providing private, respectful and personalised Ayurvedic guidance to couples by understanding their individual health history, reproductive concerns and lifestyle.")}</p>
       <section><h2>{t("Common Signs and Concerns")}</h2>{list(signs)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised supportive care guided by classical Ayurvedic principles of reproductive health, nourishment and overall well-being.")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

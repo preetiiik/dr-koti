@@ -19,7 +19,7 @@ export default function KidneyStoneContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Kidney Stones and Urinary Health")}</p>
       <p>{t("Kidney stones are hard mineral deposits that form within the kidneys when certain substances in the urine become concentrated and crystallise. Depending on their size and location, kidney stones may cause abdominal pain, urinary discomfort and other health concerns.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, kidney stone size and location, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the approach focuses on understanding the patient's health history, kidney stone size and location, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Risk Factors")}</h2>{list(causes)}</section>
       <section>
@@ -27,7 +27,7 @@ export default function KidneyStoneContent({ onBook }) {
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's medical history, diagnostic reports, stone size, location and specific health requirements.")}</p>
         <p>{t("In Ayurveda, kidney stone-related conditions are traditionally understood under utrashmari with attention given to urinary health, digestive function and Dosha balance.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

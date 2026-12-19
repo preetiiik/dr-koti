@@ -18,14 +18,14 @@ export default function MemoryContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Children's Memory and Concentration")}</p>
       <p>{t("Difficulty with memory, concentration and learning can affect a child's academic performance, confidence and everyday activities. While every child has a different learning pace, persistent difficulties in attention, understanding and remembering information require proper assessment and individual attention.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits, sleep patterns and learning concerns to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits, sleep patterns and learning concerns to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the child's age, medical history, body constitution and specific learning concerns.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

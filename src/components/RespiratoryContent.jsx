@@ -18,14 +18,14 @@ export default function RespiratoryContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Children's Respiratory Health")}</p>
       <p>{t("Frequent coughs, colds and chest infections can affect a child's daily activities, sleep, appetite and overall well-being. While occasional respiratory infections are common during childhood, repeated, severe or prolonged infections require proper medical evaluation and individual attention.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits and respiratory concerns to provide personalised supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the approach focuses on understanding the child's health history, body constitution, dietary habits and respiratory concerns to provide personalised supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the child's age, medical history, body constitution and specific health needs.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

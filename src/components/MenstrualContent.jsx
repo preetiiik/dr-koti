@@ -19,7 +19,7 @@ export default function MenstrualContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Menstrual Health and Well-being")}</p>
       <p>{t("Menstrual health is an important aspect of a woman's overall physical and emotional well-being. Irregular periods, painful menstruation, excessive bleeding and changes in menstrual cycles can affect daily activities, energy levels and quality of life.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the approach focuses on understanding each individual's menstrual history, body constitution, dietary habits, lifestyle and underlying health concerns to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the approach focuses on understanding each individual's menstrual history, body constitution, dietary habits, lifestyle and underlying health concerns to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
@@ -27,7 +27,7 @@ export default function MenstrualContent({ onBook }) {
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides individualised care based on the patient's age, menstrual history, body constitution and specific health concerns.")}</p>
         <p>{t("The approach is guided by classical Ayurvedic principles, considering Dosha balance, digestive health and reproductive well-being.")}</p>
         <p>{t("His approach includes:")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

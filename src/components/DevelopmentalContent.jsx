@@ -19,14 +19,14 @@ export default function DevelopmentalContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Childhood Growth and Development")}</p>
       <p>{t("Developmental delays occur when a child takes longer than expected to achieve age-appropriate milestones in movement, speech, learning, social interaction or everyday activities. Every child develops at their own pace; however, delays in achieving important milestones require timely assessment and individual attention.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the focus is on understanding each child's physical, mental and developmental needs through personalised Ayurvedic guidance and supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the focus is on understanding each child's physical, mental and developmental needs through personalised Ayurvedic guidance and supportive care.")}</p>
       <section><h2>{t("Common Signs and Concerns")}</h2>{list(signs)}</section>
       <section><h2>{t("Possible Causes")}</h2>{list(causes)}</section>
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti focuses on understanding the child's overall health, body constitution, nutritional status and individual developmental requirements.")}</p>
         <p>{t("The approach is guided by classical Ayurvedic principles of nourishment, physical strength and overall well-being.")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}<p>{t("Early developmental assessment and appropriate interventions, including speech therapy, occupational therapy and physiotherapy where indicated, are important for supporting a child's development.")}</p></section>
       <section className="specialty-content__urgent">

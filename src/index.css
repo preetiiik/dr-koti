@@ -3897,6 +3897,8 @@ html:lang(kn) .header .nav a, html:lang(hi) .header .nav a {
 .specialty-content li + li { margin-top: 8px; }
 .specialty-content section p + ul { margin-top: 12px; }
 .specialty-content__urgent { border-left: 4px solid var(--clay); padding: 20px 24px; background: var(--surface); border-radius: 0 12px 12px 0; }
+.specialty-content__highlight { border-left: 4px solid var(--clay); padding: 20px 24px; background: var(--surface); border-radius: 0 12px 12px 0; }
+.specialty-content li.specialty-content__medicine-highlight { border-left: 4px solid var(--clay); padding: 16px 20px; background: var(--surface); border-radius: 0 12px 12px 0; }
 .specialty-content > .btn { margin-top: 32px; }
 
 .specialty-page__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(260px, 400px); gap: clamp(32px, 5vw, 72px); align-items: start; }

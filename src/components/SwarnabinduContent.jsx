@@ -15,12 +15,12 @@ const focus = ["Supporting healthy growth and development", "Encouraging healthy
 export default function SwarnabinduContent({ onBook }) {
   const { t } = useLanguage();
   const list = (items) => <ul>{items.map((item) => <li key={item}>{t(item)}</li>)}</ul>;
-  const labelledList = (items) => <ul>{items.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>;
+  const labelledList = (items) => <ul>{items.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>;
   return (
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Traditional Ayurvedic Care for Children's Growth and Well-being")}</p>
       <p>{t("Swarnabindu, also known as Swarnaprashana, is a traditional Ayurvedic practice described in classical texts such as the Kashyapa Samhita. It is traditionally associated with nourishment, digestion, physical strength, memory and intellectual development.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, Swarnabindu consultations are available for children up to 16 years of age, with personalised guidance based on the child's age, body constitution, health condition and developmental requirements.")}</p>
+      <p>{t("At Koti Ayurvedalaya, Swarnabindu consultations are available for children up to 16 years of age, with personalised guidance based on the child's age, body constitution, health condition and developmental requirements.")}</p>
       <section><h2>{t("Common Health Concerns")}</h2>{list(concerns)}</section>
       <section><h2>{t("Ayurvedic Perspective")}</h2><p>{t("Swarnabindu is traditionally associated with the following Ayurvedic concepts:")}</p>{labelledList(concepts)}</section>
       <section>

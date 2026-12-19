@@ -18,8 +18,8 @@ export default function KneeContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Joint Health and Mobility")}</p>
       <p>{t("Knee and joint pain are common concerns among adults, particularly between the ages of 35 and 75. Age-related degeneration, joint inflammation and injuries can lead to pain, stiffness and reduced mobility.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, knee and joint pain management is a major area of focus, combining personalised Ayurvedic care with physiotherapy guidance, suitable exercises and lifestyle recommendations.")}</p>
-      <p>{t("Knee joint pain is treatable, but a 100% permanent cure may not always be possible. As age increases, the body naturally undergoes changes in bone strength, cartilage, ligaments and cellular function. Therefore, age-related knee joint conditions require lifelong care and maintenance. With appropriate treatment and guidance, the doctor focuses on managing pain, maintaining joint strength and improving mobility for a better quality of life.")}</p>
+      <p>{t("At Koti Ayurvedalaya, knee and joint pain management is a major area of focus, combining personalised Ayurvedic care with physiotherapy guidance, suitable exercises and lifestyle recommendations.")}</p>
+      <p className="specialty-content__highlight">{t("Knee joint pain is treatable, but a 100% permanent cure may not always be possible. As age increases, the body naturally undergoes changes in bone strength, cartilage, ligaments and cellular function (Vaata Vrudhi Lakshanas). Therefore, age-related knee joint conditions require lifelong care and maintenance. With appropriate treatment and guidance, the doctor focuses on managing pain, maintaining joint strength and improving mobility for a better quality of life.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes")}</h2>{list(causes)}</section>
       <section>
@@ -31,7 +31,7 @@ export default function KneeContent({ onBook }) {
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides personalised care based on the patient's age, joint condition and individual requirements.")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">

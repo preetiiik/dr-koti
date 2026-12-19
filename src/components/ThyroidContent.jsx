@@ -18,13 +18,13 @@ export default function ThyroidContent({ onBook }) {
     <div className="specialty-content">
       <p className="specialty-content__intro">{t("Personalised Ayurvedic Care for Thyroid Health")}</p>
       <p>{t("The thyroid gland plays an important role in regulating metabolism, energy levels, body temperature and hormonal functions. An underactive or overactive thyroid can affect body weight, energy levels, menstrual health and overall well-being.")}</p>
-      <p>{t("At Dr. Koti Ayurvedalaya, the focus is on understanding the patient's thyroid condition, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
+      <p>{t("At Koti Ayurvedalaya, the focus is on understanding the patient's thyroid condition, body constitution, dietary habits and lifestyle to provide personalised Ayurvedic supportive care.")}</p>
       <section><h2>{t("Common Symptoms")}</h2>{list(symptoms)}</section>
       <section><h2>{t("Possible Causes and Contributing Factors")}</h2>{list(causes)}</section>
       <section>
         <h2>{t("Our Ayurvedic Approach")}</h2>
         <p>{t("With 23 years of experience in Ayurvedic practice, Dr. Manjunath Koti provides personalised care based on the patient's thyroid reports, body constitution and individual health requirements.")}</p>
-        <ul>{approach.map(([label, text]) => <li key={label}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
+        <ul>{approach.map(([label, text]) => <li key={label} className={label === "Personalised Medicine Preparation" ? "specialty-content__medicine-highlight" : undefined}><strong>{t(label)}:</strong> {t(text)}</li>)}</ul>
       </section>
       <section><h2>{t("Our Focus")}</h2>{list(focus)}</section>
       <section className="specialty-content__urgent">
